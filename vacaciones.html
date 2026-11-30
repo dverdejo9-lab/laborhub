@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Vacaciones y Horas de Convenio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                        mono: ['Space Grotesk', 'monospace'],
+                    },
+                    colors: {
+                        salvia: '#4A695E',
+                        'salvia-claro': '#EAF0EE',
+                        arcilla: '#C16C45',
+                        lino: '#F6F5F2',
+                        arena: '#E6E3DB',
+                        carbon: '#1F201E',
+                    },
+                    boxShadow: {
+                        organic: '0 8px 30px rgba(0,0,0,0.02), 0 1px 4px rgba(0,0,0,0.01)',
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: #F6F5F2; /* Color Lino */
+            color: #1F201E;            /* Color Carbón */
+            min-height: 100vh;
+        }
+        .glass-card { 
+            background: rgba(255, 255, 255, 0.95); 
+            backdrop-filter: blur(10px);
+            border: 1px solid #E6E3DB; /* arena */
+            border-radius: 20px; 
+            box-shadow: 0 8px 30px rgba(0,0,0,0.02), 0 1px 4px rgba(0,0,0,0.01); /* organic shadow */
+        }
+        .tab-active { 
+            background-color: white;
+            color: #4A695E; /* salvia */
+            box-shadow: 0 4px 12px rgba(74, 105, 94, 0.15);
+            font-weight: 700;
+        }
+        input, select { 
+            border-radius: 10px; 
+            border: 1px solid #E6E3DB; /* arena */
+            padding: 0.6rem; 
+            width: 100%; 
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            font-size: 0.9rem;
+            background-color: #fcfcfd;
+            color: #1F201E; /* carbon */
+        }
+        input:focus, select:focus { 
+            outline: none; 
+            border-color: #4A695E; /* salvia */
+            box-shadow: 0 0 0 4px rgba(74, 105, 94, 0.1);
+            background-color: white;
+        }
+        .btn-primary { 
+            background: linear-gradient(135deg, #4A695E 0%, #354D44 100%); /* salvia gradients */
+            color: white; 
+            padding: 0.75rem 1.5rem; 
+            border-radius: 12px; 
+            font-weight: 600; 
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .btn-primary:hover { 
+            transform: translateY(-2px);
+            box-shadow: 0 8px 15px rgba(74, 105, 94, 0.25);
+        }
+        .btn-add { 
+            background-color: #EAF0EE; /* salvia-claro */
+            color: #4A695E; /* salvia */
+            padding: 0.5rem 1rem; 
+            border-radius: 10px; 
+            font-size: 0.875rem; 
+            font-weight: 600;
+            border: 1px solid rgba(74, 105, 94, 0.2);
+            transition: all 0.2s;
+        }
+        .btn-add:hover { background-color: #dbe7e3; }
+        .btn-danger { 
+            background-color: #fef2f2; 
+            color: #dc2626; 
+            padding: 0.5rem 0.8rem; 
+            border-radius: 10px; 
+            font-size: 0.8rem;
+            border: 1px solid rgba(220, 38, 38, 0.14);
+        }
+        .btn-danger:hover { background-color: #fee2e2; }
+        .result-card {
+            border-radius: 16px;
+            padding: 1.25rem;
+            transition: transform 0.3s;
+        }
+        .result-card:hover { transform: scale(1.02); }
+        .bg-indigo-soft { background-color: #EAF0EE; border-left: 5px solid #4A695E; } /* Salvia style */
+        .bg-emerald-soft { background-color: #F6F5F2; border-left: 5px solid #C16C45; border: 1px solid #E6E3DB; border-left-width: 5px; } /* Arcilla/lino style */
+        .bg-amber-soft { background-color: #E6E3DB; border-left: 5px solid #1F201E; } /* Arena/carbón style */
+    </style>
+</head>
+<body class="p-4 md:p-8">
+    <div class="max-w-5xl mx-auto">
+        <!-- BOTÓN DE RETORNO AL ÍNDICE -->
+        <div class="mb-6 flex items-center justify-start">
+            <a href="index.html" class="inline-flex items-center gap-2 px-4 py-2 bg-white text-carbon hover:text-salvia font-semibold text-xs rounded-xl border border-arena shadow-sm hover:shadow transition-all duration-200 group">
+                <i data-lucide="arrow-left" class="w-4 h-4 text-salvia group-hover:-translate-x-0.5 transition-transform"></i>
+                <span>Volver al Índice</span>
+            </a>
+        </div>
+
+        <header class="mb-10 text-center">
+            <div class="inline-block p-2 px-4 bg-salvia-claro text-salvia rounded-full text-xs font-bold uppercase tracking-widest mb-4">LaborHub</div>
+            <h1 class="text-4xl font-extrabold text-carbon tracking-tight">Portal de Gestión <span class="text-arcilla font-serif italic">Tiempo</span></h1>
+            <p class="text-carbon/70 mt-3 text-lg">Cálculo de vacaciones y excesos de jornada por convenio.</p>
+        </header>
+
+        <div class="glass-card mb-8 overflow-hidden">
+            <div class="flex p-2 bg-arena/30 space-x-2">
+                <button onclick="switchTab('vacaciones')" id="tab-vacaciones" class="flex-1 py-3 px-4 rounded-xl text-center transition-all duration-300 tab-active flex items-center justify-center gap-2">
+                    <i data-lucide="palm-tree" class="w-5 h-5"></i>
+                    <span>Cálculo Vacaciones</span>
+                </button>
+                <button onclick="switchTab('convenio')" id="tab-convenio" class="flex-1 py-3 px-4 rounded-xl text-center text-carbon/60 transition-all duration-300 hover:bg-white/50 flex items-center justify-center gap-2">
+                    <i data-lucide="clock" class="w-5 h-5"></i>
+                    <span>Horas Convenio</span>
+                </button>
+            </div>
+
+            <!-- PESTAÑA VACACIONES -->
+            <div id="content-vacaciones" class="p-6 md:p-8 space-y-8 animate-in fade-in duration-500">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+                    <div>
+                        <h2 class="text-2xl font-bold text-carbon">Periodos de Actividad</h2>
+                        <p class="text-carbon/60 text-sm">Indica los rangos de fechas para calcular la proporcionalidad.</p>
+                    </div>
+                    <button onclick="addVacationPeriod()" class="btn-add">
+                        <i data-lucide="plus" class="w-4 h-4 inline mr-1"></i> Añadir Tramo
+                    </button>
+                </div>
+                
+                <div id="vacation-periods-container" class="space-y-4"></div>
+
+                <div class="mt-10 pt-8 border-t border-arena/40">
+                    <h3 class="text-lg font-bold text-carbon mb-6 flex items-center gap-2">
+                        <i data-lucide="pie-chart" class="w-5 h-5 text-salvia"></i>
+                        Resumen de Totales
+                    </h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="result-card bg-indigo-soft">
+                            <p class="text-xs text-salvia font-bold uppercase tracking-wider mb-1">Días Laborales</p>
+                            <div class="flex items-baseline gap-2">
+                                <span id="res-vac-laborales" class="text-4xl font-black text-carbon">0</span>
+                                <span class="text-salvia font-medium">días</span>
+                            </div>
+                            <p class="text-[10px] text-salvia/80 mt-2 font-medium">Base 22 días/año</p>
+                        </div>
+                        <div class="result-card bg-emerald-soft">
+                            <p class="text-xs text-arcilla font-bold uppercase tracking-wider mb-1">Días Naturales</p>
+                            <div class="flex items-baseline gap-2">
+                                <span id="res-vac-naturales" class="text-4xl font-black text-carbon">0</span>
+                                <span class="text-arcilla font-medium">días</span>
+                            </div>
+                            <p class="text-[10px] text-arcilla/80 mt-2 font-medium">Base 30 días/año</p>
+                        </div>
+                        <div class="result-card bg-amber-soft">
+                            <p class="text-xs text-carbon font-bold uppercase tracking-wider mb-1">Horas Totales</p>
+                            <div class="flex items-baseline gap-2">
+                                <span id="res-vac-horas" class="text-4xl font-black text-carbon">0</span>
+                                <span class="text-carbon/80 font-medium">horas</span>
+                            </div>
+                            <p class="text-[10px] text-carbon/60 mt-2 font-medium">Base 176h/año (100%)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PESTAÑA HORAS CONVENIO -->
+            <div id="content-convenio" class="hidden p-6 md:p-8 space-y-8 animate-in fade-in duration-500">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 bg-salvia-claro/40 p-6 rounded-2xl border border-arena">
+                    <div>
+                        <label class="block text-xs font-bold text-salvia mb-2 uppercase tracking-wide">1. Seleccionar Localidad</label>
+                        <select id="conv-localidad" onchange="updateConvenioOptions()" class="font-medium">
+                            <option value="guissona">📍 Guissona</option>
+                            <option value="epila">📍 Épila</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-salvia mb-2 uppercase tracking-wide">2. Tipo de Personal</label>
+                        <select id="conv-colectivo-tipo" onchange="updateConvenioOptions()" class="font-medium">
+                            <option value="gestion">💼 Personal de Gestión / Oficinas</option>
+                            <option value="produccion">🏭 Personal de Producción</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="flex justify-between items-end border-t border-arena/40 pt-8">
+                    <div>
+                        <h3 class="text-xl font-bold text-carbon">Cronología de Jornada</h3>
+                        <p class="text-sm text-carbon/60">Define los cambios de turno o jornada durante el año.</p>
+                    </div>
+                    <button onclick="addConvenioPeriod()" class="btn-add">
+                        <i data-lucide="plus" class="w-4 h-4 inline mr-1"></i> Nuevo Periodo
+                    </button>
+                </div>
+
+                <div id="convenio-periods-container" class="space-y-4"></div>
+
+                <div id="convenio-results" class="space-y-6 pt-4">
+                    <!-- Los resultados se inyectan aquí -->
+                </div>
+            </div>
+        </div>
+
+        <footer class="text-center text-carbon/40 text-sm pb-10">
+            <p>©LaborHub - dverdejo</p>
+        </footer>
+    </div>
+
+    <script>
+        const VIGILIAS_GUISSONA_BASE = ["01-05", "04-02", "04-23", "04-30", "06-23", "08-14", "09-07", "12-07", "12-24", "12-31"];
+        const VIGILIAS_EPILA_BASE = ["01-05", "04-01", "04-22", "04-30", "08-14", "09-16", "12-24", "12-31"];
+
+        let vacationPeriods = [];
+        let convenioPeriods = [];
+
+        function switchTab(tab) {
+            document.getElementById('content-vacaciones').classList.toggle('hidden', tab !== 'vacaciones');
+            document.getElementById('content-convenio').classList.toggle('hidden', tab !== 'convenio');
+            
+            const vTab = document.getElementById('tab-vacaciones');
+            const cTab = document.getElementById('tab-convenio');
+            
+            if(tab === 'vacaciones') {
+                vTab.className = 'flex-1 py-3 px-4 rounded-xl text-center transition-all duration-300 tab-active flex items-center justify-center gap-2';
+                cTab.className = 'flex-1 py-3 px-4 rounded-xl text-center text-carbon/60 transition-all duration-300 hover:bg-white/50 flex items-center justify-center gap-2';
+            } else {
+                cTab.className = 'flex-1 py-3 px-4 rounded-xl text-center transition-all duration-300 tab-active flex items-center justify-center gap-2';
+                vTab.className = 'flex-1 py-3 px-4 rounded-xl text-center text-carbon/60 transition-all duration-300 hover:bg-white/50 flex items-center justify-center gap-2';
+            }
+        }
+
+        function addVacationPeriod() {
+            const id = Date.now();
+            vacationPeriods.push({ id, inicio: '', fin: '', jornada: 100 });
+            renderVacationPeriods();
+            lucide.createIcons();
+        }
+
+        function removeVacationPeriod(id) {
+            vacationPeriods = vacationPeriods.filter(p => p.id !== id);
+            renderVacationPeriods();
+        }
+
+        function updateVacationValue(id, field, value) {
+            const period = vacationPeriods.find(p => p.id === id);
+            if(period) { period[field] = value; calculateVacations(); }
+        }
+
+        function renderVacationPeriods() {
+            const container = document.getElementById('vacation-periods-container');
+            container.innerHTML = vacationPeriods.map(p => `
+                <div class="flex flex-wrap items-end gap-4 p-5 bg-white rounded-2xl border border-arena/50 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="flex-1 min-w-[140px]">
+                        <label class="block text-[10px] font-bold text-carbon/40 mb-1 uppercase tracking-wider">Fecha Inicio</label>
+                        <input type="date" value="${p.inicio}" onchange="updateVacationValue(${p.id}, 'inicio', this.value)">
+                    </div>
+                    <div class="flex-1 min-w-[140px]">
+                        <label class="block text-[10px] font-bold text-carbon/40 mb-1 uppercase tracking-wider">Fecha Fin</label>
+                        <input type="date" value="${p.fin}" onchange="updateVacationValue(${p.id}, 'fin', this.value)">
+                    </div>
+                    <div class="w-28">
+                        <label class="block text-[10px] font-bold text-carbon/40 mb-1 uppercase tracking-wider">Jornada %</label>
+                        <div class="relative">
+                            <input type="number" value="${p.jornada}" min="1" max="100" oninput="updateVacationValue(${p.id}, 'jornada', this.value)" class="pr-8">
+                            <span class="absolute right-3 top-2 text-carbon/40 text-xs">%</span>
+                        </div>
+                    </div>
+                    <button onclick="removeVacationPeriod(${p.id})" class="btn-danger">
+                        <i data-lucide="trash-2" class="w-4 h-4"></i>
+                    </button>
+                </div>
+            `).join('');
+            calculateVacations();
+            lucide.createIcons();
+        }
+
+        function calculateVacations() {
+            let totalLaborales = 0, totalNaturales = 0, totalHoras = 0;
+            vacationPeriods.forEach(p => {
+                const start = new Date(p.inicio), end = new Date(p.fin);
+                if (isNaN(start) || isNaN(end) || start > end) return;
+                const diffDays = Math.ceil(Math.abs(end - start) / (1000 * 60 * 60 * 24)) + 1;
+                const factor = diffDays / 365.25;
+                const jF = (parseFloat(p.jornada) || 100) / 100;
+                
+                // Días independientes del % de jornada (se devengan completos por tiempo en el año)
+                totalLaborales += 22 * factor;
+                totalNaturales += 30 * factor;
+                
+                // Las horas sí se ponderan según el porcentaje de jornada
+                totalHoras += 176 * factor * jF;
+            });
+            document.getElementById('res-vac-laborales').innerText = Math.round(totalLaborales);
+            document.getElementById('res-vac-naturales').innerText = Math.round(totalNaturales);
+            document.getElementById('res-vac-horas').innerText = Math.round(totalHoras);
+        }
+
+        function updateConvenioOptions() {
+            renderConvenioPeriods();
+        }
+
+        function getConvenioDropdownHTML(localidad, colectivo, selectedValue, periodId) {
+            let options = [];
+            if (localidad === 'guissona') {
+                if (colectivo === 'gestion') {
+                    options = [
+                        { v: 'gest_car_gui', t: 'Cárnicas (68h: Vigilias + 28h Libre)' },
+                        { v: 'gest_pie_gui', t: 'Piensos (56h: Vigilias + 16h Libre)' }
+                    ];
+                } else {
+                    options = [
+                        { v: 'prod_car_gui_lv', t: 'Cárnicas L-V (68h: 4d Emp + 4d Trab + 4h)' },
+                        { v: 'prod_pie_gui_lv', t: 'Piensos L-V (56h: 3d Emp + 4d Trab)' },
+                        { v: 'prod_car_dj', t: 'Turno Domingo a Jueves (100h)' },
+                        { v: 'prod_car_md', t: 'Taller Closa Mié-Dom (100h)' }
+                    ];
+                }
+            } else if (localidad === 'epila') {
+                if (colectivo === 'gestion') {
+                    options = [
+                        { v: 'gest_car_epi', t: 'Cárnicas (60h: Vigilias + 28h Libre)' }
+                    ];
+                } else {
+                    options = [
+                        { v: 'prod_car_epi_lv', t: 'Cárnicas L-V (60h: 3.5d Emp + 3.5d Trab + 4h)' }
+                    ];
+                }
+            }
+
+            if (!options.find(o => o.v === selectedValue)) {
+                selectedValue = options.length > 0 ? options[0].v : '';
+                const p = convenioPeriods.find(x => x.id === periodId);
+                if(p) p.convenio = selectedValue;
+            }
+
+            return `
+                <select onchange="updateConvenioValue(${periodId}, 'convenio', this.value)" class="text-sm font-semibold text-salvia bg-salvia-claro/50 border-salvia/20">
+                    ${options.map(o => `<option value="${o.v}" ${o.v === selectedValue ? 'selected' : ''}>${o.t}</option>`).join('')}
+                </select>
+            `;
+        }
+
+        function addConvenioPeriod() {
+            const id = Date.now();
+            convenioPeriods.push({ id, inicio: '', fin: '', jornada: 100, convenio: '' });
+            renderConvenioPeriods();
+        }
+
+        function removeConvenioPeriod(id) {
+            convenioPeriods = convenioPeriods.filter(p => p.id !== id);
+            renderConvenioPeriods();
+        }
+
+        function updateConvenioValue(id, field, value) {
+            const period = convenioPeriods.find(p => p.id === id);
+            if(period) { period[field] = value; calculateConvenio(); }
+        }
+
+        function renderConvenioPeriods() {
+            const container = document.getElementById('convenio-periods-container');
+            const loc = document.getElementById('conv-localidad').value;
+            const col = document.getElementById('conv-colectivo-tipo').value;
+
+            container.innerHTML = convenioPeriods.map(p => `
+                <div class="flex flex-col gap-4 p-6 bg-white rounded-2xl border border-arena/50 shadow-sm hover:shadow-md transition-all">
+                    <div class="flex flex-wrap items-end gap-4">
+                        <div class="flex-1 min-w-[140px]">
+                            <label class="block text-[10px] font-bold text-salvia mb-1 uppercase tracking-wider">Inicio</label>
+                            <input type="date" value="${p.inicio}" onchange="updateConvenioValue(${p.id}, 'inicio', this.value)">
+                        </div>
+                        <div class="flex-1 min-w-[140px]">
+                            <label class="block text-[10px] font-bold text-salvia mb-1 uppercase tracking-wider">Fin</label>
+                            <input type="date" value="${p.fin}" onchange="updateConvenioValue(${p.id}, 'fin', this.value)">
+                        </div>
+                        <div class="w-28">
+                            <label class="block text-[10px] font-bold text-salvia mb-1 uppercase tracking-wider">Jornada %</label>
+                            <input type="number" value="${p.jornada}" min="1" max="100" oninput="updateConvenioValue(${p.id}, 'jornada', this.value)">
+                        </div>
+                        <button onclick="removeConvenioPeriod(${p.id})" class="btn-danger">
+                            <i data-lucide="trash-2" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                    <div class="bg-salvia-claro/30 p-3 rounded-xl border border-salvia-claro/50">
+                        <label class="block text-[9px] font-black text-salvia mb-2 uppercase tracking-widest">Turno o Convenio para este tramo:</label>
+                        ${getConvenioDropdownHTML(loc, col, p.convenio, p.id)}
+                    </div>
+                </div>
+            `).join('');
+            calculateConvenio();
+            lucide.createIcons();
+        }
+
+        function calculateConvenio() {
+            const container = document.getElementById('convenio-results');
+            if (convenioPeriods.length === 0) {
+                container.innerHTML = `<div class="p-10 text-gray-400 text-center italic glass-card border-dashed">Añade periodos para ver el cálculo acumulado.</div>`;
+                return;
+            }
+
+            let totalSaldoNetoGlobal = 0, totalPropBrutoGlobal = 0, detailHtml = "";
+
+            convenioPeriods.forEach((p, idx) => {
+                const start = new Date(p.inicio), end = new Date(p.fin);
+                if (isNaN(start) || isNaN(end) || start > end) return;
+
+                let baseAnual = 0, vigiliasBase = [], configProduccion = null;
+                const type = p.convenio;
+
+                switch(type) {
+                    case 'gest_car_gui': baseAnual = 68; vigiliasBase = VIGILIAS_GUISSONA_BASE; break;
+                    case 'gest_pie_gui': baseAnual = 56; vigiliasBase = VIGILIAS_GUISSONA_BASE; break;
+                    case 'gest_car_epi': baseAnual = 60; vigiliasBase = VIGILIAS_EPILA_BASE; break;
+                    case 'prod_car_gui_lv': baseAnual = 68; configProduccion = { a: 4, b: 4, c: 4 }; break;
+                    case 'prod_pie_gui_lv': baseAnual = 56; configProduccion = { a: 3, b: 4, c: 0 }; break;
+                    case 'prod_car_epi_lv': baseAnual = 60; configProduccion = { a: 3.5, b: 3.5, c: 4 }; break;
+                    case 'prod_car_dj': baseAnual = 100; configProduccion = { a: 6, b: 6, c: 4 }; break;
+                    case 'prod_car_md': baseAnual = 100; configProduccion = { a: 6, b: 6, c: 4 }; break;
+                }
+
+                if (baseAnual === 0) return;
+
+                const diffDays = Math.ceil(Math.abs(end - start) / (1000 * 60 * 60 * 24)) + 1;
+                const factor = (diffDays / 365.25), jF = (p.jornada / 100);
+                const propTramoBruto = baseAnual * factor * jF;
+                
+                let vigEnEsteTramo = [], horasRestarTramo = 0, prodDesglose = "";
+                const esGestion = type.startsWith('gest');
+
+                if (esGestion && p.jornada >= 100) {
+                    const startYear = start.getFullYear(), endYear = end.getFullYear();
+                    for (let y = startYear; y <= endYear; y++) {
+                        vigiliasBase.forEach(vMD => {
+                            const vd = new Date(`${y}-${vMD}`);
+                            if (vd >= start && vd <= end) {
+                                vigEnEsteTramo.push(vMD.split('-').reverse().join('/'));
+                                horasRestarTramo += 4;
+                            }
+                        });
+                    }
+                }
+
+                if (configProduccion) {
+                    const dEmp = Math.round(configProduccion.a * factor * jF);
+                    const dTrab = Math.round(configProduccion.b * factor * jF);
+                    const hAjuste = Math.round(configProduccion.c * factor * jF);
+                    prodDesglose = `
+                        <div class="mt-4 grid grid-cols-3 gap-3 text-[11px] font-bold bg-white/50 p-3 rounded-lg border border-arena/40">
+                            <div class="flex flex-col"><span class="text-carbon/50 font-medium uppercase tracking-tighter">Empresa (A)</span><span class="text-salvia text-sm">${dEmp} d</span></div>
+                            <div class="flex flex-col"><span class="text-carbon/50 font-medium uppercase tracking-tighter">Trabajador (B)</span><span class="text-arcilla text-sm">${dTrab} d</span></div>
+                            ${configProduccion.c > 0 ? `<div class="flex flex-col"><span class="text-carbon/50 font-medium uppercase tracking-tighter">Ajuste (C)</span><span class="text-carbon text-sm">${hAjuste} h</span></div>` : ''}
+                        </div>`;
+                }
+
+                const saldoNetoTramo = Math.max(0, propTramoBruto - horasRestarTramo);
+                totalSaldoNetoGlobal += saldoNetoTramo;
+                totalPropBrutoGlobal += propTramoBruto;
+
+                detailHtml += `
+                    <div class="bg-white p-5 rounded-2xl border border-arena/40 shadow-sm relative overflow-hidden group">
+                        <div class="absolute top-0 right-0 p-3 text-[10px] text-arena font-black group-hover:text-salvia/30 transition-colors">TRAMO ${idx+1}</div>
+                        <div class="flex justify-between items-center mb-3">
+                            <div class="flex items-center gap-2">
+                                <div class="w-2 h-2 rounded-full bg-salvia"></div>
+                                <span class="text-sm font-extrabold text-carbon">${p.inicio.split('-').reverse().join('/')} ➔ ${p.fin.split('-').reverse().join('/')}</span>
+                            </div>
+                            <span class="bg-lino px-2 py-1 rounded text-[10px] font-bold text-carbon/60">${p.jornada}% jornada</span>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="flex flex-col">
+                                <span class="text-[10px] text-carbon/40 font-bold uppercase tracking-widest">Prop. Bruto</span>
+                                <span class="text-lg font-bold text-carbon/80">${propTramoBruto.toFixed(1)}h</span>
+                            </div>
+                            <div class="flex flex-col text-right">
+                                <span class="text-[10px] text-salvia font-bold uppercase tracking-widest">Saldo Neto</span>
+                                <span class="text-lg font-black text-salvia">${Math.round(saldoNetoTramo)}h</span>
+                            </div>
+                        </div>
+                        ${prodDesglose}
+                        ${vigEnEsteTramo.length > 0 ? `
+                        <div class="mt-4 text-[10px] bg-rose-50 p-3 rounded-xl text-rose-800 border border-rose-100">
+                            <div class="font-black flex items-center gap-1 mb-1"><i data-lucide="alert-circle" class="w-3 h-3"></i> VIGILIAS (-${horasRestarTramo}h)</div>
+                            <div class="opacity-80">${vigEnEsteTramo.join(' · ')}</div>
+                        </div>` : (esGestion && p.jornada < 100 ? `<div class="mt-3 text-[10px] font-semibold text-salvia flex items-center gap-1"><i data-lucide="info" class="w-3 h-3"></i> Jornada parcial: No se descuentan vigilias.</div>` : '')}
+                    </div>`;
+            });
+
+            container.innerHTML = `
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="result-card bg-white border border-arena/40 shadow-sm">
+                        <p class="text-xs text-carbon/50 font-bold uppercase tracking-widest mb-1">Bruto Proporcional</p>
+                        <p class="text-3xl font-black text-carbon/80">${Math.round(totalPropBrutoGlobal)}<span class="text-lg font-bold ml-1">h</span></p>
+                    </div>
+                    <div class="result-card bg-salvia text-white shadow-xl shadow-salvia-claro">
+                        <p class="text-xs text-salvia-claro font-bold uppercase tracking-widest mb-1">Saldo Neto Acumulado</p>
+                        <div class="flex items-baseline gap-2">
+                            <span class="text-4xl font-black">${Math.round(totalSaldoNetoGlobal)}</span>
+                            <span class="text-xl font-bold opacity-70">horas</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-10">
+                    <h4 class="text-xs font-black text-carbon/40 mb-4 uppercase tracking-[0.2em] flex items-center gap-2">
+                        <div class="h-px bg-arena flex-1"></div>
+                        Desglose Cronológico
+                        <div class="h-px bg-arena flex-1"></div>
+                    </h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        ${detailHtml}
+                    </div>
+                </div>`;
+            lucide.createIcons();
+        }
+
+        window.onload = () => {
+            addVacationPeriod();
+            addConvenioPeriod();
+            updateConvenioOptions();
+            lucide.createIcons();
+        };
+    </script>
+</body>
+</html>
