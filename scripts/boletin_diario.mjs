@@ -8,6 +8,11 @@ const dd = String(hoy.getDate()).padStart(2, '0');
 const fechaStr = `${yyyy}${mm}${dd}`;
 const fechaLegible = `${dd}/${mm}/${yyyy}`;
 
+// Lunes (1): cubre las últimas 72h (viernes-domingo). Resto de días: últimas 32h (desde el último aviso).
+const esLunes = hoy.getDay() === 1;
+const ventanaHoras = esLunes ? 72 : 32;
+const filtroWhen = esLunes ? 'when:3d' : 'when:1d';
+
 const BLOQUES_TEMATICOS = [
   {
     id: 'it_545',
@@ -63,6 +68,14 @@ function limpiarTextoXml(str) {
     .replace(/&gt;/g, '>')
     .replace(/<[^>]+>/g, '')
     .trim();
+}
+
+function esReciente(pubDateStr, maxHoras = ventanaHoras) {
+  if (!pubDateStr) return false;
+  const fechaPub = new Date(pubDateStr);
+  if (isNaN(fechaPub.getTime())) return false;
+  const diffHoras = (hoy.getTime() - fechaPub.getTime()) / (1000 * 60 * 60);
+  return diffHoras >= -2 && diffHoras <= maxHoras;
 }
 
 function clasificarTema(texto) {
@@ -139,52 +152,26 @@ async function rastrearNoticiasRED() {
   const boletines = [];
   const vistos = new Set();
 
-  try {
-    const urlTgss = `https://www.seg-social.es/wps/portal/wss/internet/InformacionUtil/5300/7855/5304/${yyyy}`;
-    const res = await fetch(urlTgss, {
-      headers: { 'User-Agent': 'Mozilla/5.0 (compatible; LaborHubRadar/1.0)' }
-    });
-    if (res.ok) {
-      const html = await res.text();
-      const pdfRegex = /<a[^>]+href="([^"]+\.pdf[^"]*)"[^>]*>([\s\S]*?)<\/a>/gi;
-      let m;
-      while ((m = pdfRegex.exec(html)) !== null) {
-        const href = m[1].startsWith('http') ? m[1] : `https://www.seg-social.es${m[1]}`;
-        const texto = m[2].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
-        if (/bolet[ií]n|bnr|noticias red/i.test(texto) && !vistos.has(href)) {
-          vistos.add(href);
-          boletines.push({
-            referencia: extraerReferencia(texto) || 'BNR TGSS',
-            titulo: texto,
-            url: href,
-            origen: 'TGSS Directo',
-            fecha: fechaLegible
-          });
-        }
-      }
-    }
-  } catch (e) {
-    console.log('Aviso TGSS directo:', e.message);
-  }
-
-  const rssUrl = `https://news.google.com/rss/search?q=${encodeURIComponent('("Boletín Noticias RED" OR "Noticias RED" OR "BNR") ("Seguridad Social" OR "SILTRA" OR "CASIA") when:7d')}&hl=es&gl=ES&ceid=ES:es`;
+  // Solo avisos/noticias RED publicados en las últimas horas (evita repetir el último PDF fijo del año)
+  const rssUrl = `https://news.google.com/rss/search?q=${encodeURIComponent(`("Boletín Noticias RED" OR "Noticias RED" OR "BNR") ("Seguridad Social" OR "SILTRA" OR "CASIA") ${filtroWhen}`)}&hl=es&gl=ES&ceid=ES:es`;
   const resRss = await fetch(rssUrl);
   if (resRss.ok) {
     const xml = await resRss.text();
-    const itemRegex = /<item>[\s\S]*?<title>([\s\S]*?)<\/title>[\s\S]*?<link>([\s\S]*?)<\/link>[\s\S]*?<\/item>/g;
+    const itemRegex = /<item>[\s\S]*?<title>([\s\S]*?)<\/title>[\s\S]*?<link>([\s\S]*?)<\/link>[\s\S]*?<pubDate>([\s\S]*?)<\/pubDate>[\s\S]*?<\/item>/g;
     let m;
     while ((m = itemRegex.exec(xml)) !== null) {
       const titulo = limpiarTextoXml(m[1]);
       const link = limpiarTextoXml(m[2]);
+      const pubDate = limpiarTextoXml(m[3]);
       const clave = titulo.slice(0, 45).toLowerCase();
-      if (!vistos.has(clave)) {
+      if (!vistos.has(clave) && esReciente(pubDate)) {
         vistos.add(clave);
         boletines.push({
-          referencia: extraerReferencia(titulo) || 'Alerta RED',
+          referencia: extraerReferencia(titulo) || 'Noticias RED',
           titulo,
           url: link,
-          origen: 'Alerta RED',
-          fecha: fechaLegible
+          origen: 'TGSS / RED',
+          fecha: new Date(pubDate).toLocaleDateString('es-ES')
         });
       }
     }
@@ -195,10 +182,10 @@ async function rastrearNoticiasRED() {
 
 async function rastrearJurisprudenciaWebs() {
   const queries = [
-    '(site:confilegal.com OR site:economistjurist.es OR site:elderecho.com OR site:iberley.es OR site:noticias.juridicas.com) ("Tribunal Supremo" OR "TSJ" OR "sentencia") (despido OR laboral OR "Seguridad Social" OR convenio) when:7d',
-    '(site:cincodias.elpais.com OR site:expansion.com OR site:elconfidencial.com) ("Tribunal Supremo" OR "TSJ" OR "sentencia") (despido OR laboral OR trabajadores OR convenio) when:7d',
-    '("Tribunal Supremo" OR "TSJ" OR "sentencia") ("incapacidad temporal" OR "545 días" OR "incapacidad permanente" OR "alta médica" OR "ineptitud sobrevenida" OR "adaptación de puesto") when:7d',
-    '("Tribunal Supremo" OR "TSJ" OR "sentencia") ("despido nulo" OR "audiencia previa" OR "registro horario" OR "permiso retribuido" OR "jubilación parcial" OR "modificación sustancial") when:7d'
+    `(site:confilegal.com OR site:economistjurist.es OR site:elderecho.com OR site:iberley.es OR site:noticias.juridicas.com) ("Tribunal Supremo" OR "TSJ" OR "sentencia") (despido OR laboral OR "Seguridad Social" OR convenio) ${filtroWhen}`,
+    `(site:cincodias.elpais.com OR site:expansion.com OR site:elconfidencial.com) ("Tribunal Supremo" OR "TSJ" OR "sentencia") (despido OR laboral OR trabajadores OR convenio) ${filtroWhen}`,
+    `("Tribunal Supremo" OR "TSJ" OR "sentencia") ("incapacidad temporal" OR "545 días" OR "incapacidad permanente" OR "alta médica" OR "ineptitud sobrevenida" OR "adaptación de puesto") ${filtroWhen}`,
+    `("Tribunal Supremo" OR "TSJ" OR "sentencia") ("despido nulo" OR "audiencia previa" OR "registro horario" OR "permiso retribuido" OR "jubilación parcial" OR "modificación sustancial") ${filtroWhen}`
   ];
 
   const sentencias = [];
@@ -217,7 +204,9 @@ async function rastrearJurisprudenciaWebs() {
       const link = limpiarTextoXml(m[2]);
       const pubDate = limpiarTextoXml(m[3]);
       const clave = titulo.slice(0, 50).toLowerCase();
-      if (!vistos.has(clave) && PALABRAS_CLAVE.test(titulo) && !EXCLUIR.test(titulo)) {
+
+      // Filtro estricto: solo noticias publicadas dentro de la ventana de las últimas 32h (o 72h los lunes)
+      if (!vistos.has(clave) && esReciente(pubDate) && PALABRAS_CLAVE.test(titulo) && !EXCLUIR.test(titulo)) {
         vistos.add(clave);
         const temaObj = clasificarTema(titulo);
         sentencias.push({
@@ -249,9 +238,7 @@ async function rastrearJurisprudenciaWebs() {
         const titulo = limpiarTextoXml(m[1]);
         const link = limpiarTextoXml(m[2]);
         const pubDate = limpiarTextoXml(m[3]);
-        const fechaItem = new Date(pubDate);
-        const haceDias = (hoy - fechaItem) / (1000 * 60 * 60 * 24);
-        if (haceDias <= 7 && !vistos.has(titulo.slice(0, 50).toLowerCase())) {
+        if (esReciente(pubDate) && !vistos.has(titulo.slice(0, 50).toLowerCase())) {
           vistos.add(titulo.slice(0, 50).toLowerCase());
           const temaObj = clasificarTema(titulo);
           sentencias.push({
@@ -260,7 +247,7 @@ async function rastrearJurisprudenciaWebs() {
             temaId: temaObj.id,
             tema: temaObj.nombre,
             url: link,
-            fecha: fechaItem.toLocaleDateString('es-ES')
+            fecha: new Date(pubDate).toLocaleDateString('es-ES')
           });
           count++;
         }
@@ -306,7 +293,7 @@ async function ejecutar() {
       sentenciasCENDOJ.length ? 'JURISPRUDENCIA Y DOCTRINA LABORAL:\n' + sentenciasCENDOJ.map(s => `- [${s.tema}] ${s.referencia ? `[${s.referencia}] ` : ''}${s.titulo}`).join('\n') : ''
     ].filter(Boolean).join('\n\n');
 
-    const prompt = `Eres un experto en Relaciones Laborales, Sistema RED (TGSS) y Compliance Socio-Laboral en España. Resume de forma ejecutiva para un departamento de RRLL las novedades del BOE, Boletines Noticias RED y sentencias sociales recientes (${fechaLegible}), organizando el resumen por bloques temáticos (IT/545 días, Incapacidad Permanente, Despido, Adaptación de puesto, Convenios, etc.) y citando siempre el número de sentencia o referencia oficial cuando aparezca:\n\n${resumenEntrada}`;
+    const prompt = `Eres un experto en Relaciones Laborales, Sistema RED (TGSS) y Compliance Socio-Laboral en España. Resume de forma ejecutiva para un departamento de RRLL las novedades del BOE, Boletines Noticias RED y sentencias sociales publicadas hoy (${fechaLegible}), organizando el resumen por bloques temáticos y citando siempre el número de sentencia o referencia oficial cuando aparezca:\n\n${resumenEntrada}`;
 
     const aiRes = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent?key=${process.env.GEMINI_API_KEY}`, {
       method: 'POST',
@@ -328,9 +315,10 @@ async function ejecutar() {
     sintesisIA: analisisIA
   };
   fs.writeFileSync('radar_data.json', JSON.stringify(payloadWeb, null, 2), 'utf8');
-  console.log(`radar_data.json guardado -> BOE: ${hallazgosBOE.length} | RED: ${boletinesRED.length} | Sentencias: ${sentenciasCENDOJ.length}`);
+  console.log(`radar_data.json guardado (ventana ${ventanaHoras}h) -> BOE: ${hallazgosBOE.length} | RED: ${boletinesRED.length} | Sentencias: ${sentenciasCENDOJ.length}`);
 
   if (hallazgosBOE.length === 0 && boletinesRED.length === 0 && sentenciasCENDOJ.length === 0) {
+    console.log(`Hoy (${fechaLegible}) sin novedades nuevas en las últimas ${ventanaHoras}h.`);
     return;
   }
 
@@ -355,11 +343,11 @@ async function ejecutar() {
 
   const bloqueCENDOJ = sentenciasCENDOJ.length
     ? `<h3 style="color: #C16C45; margin-top: 24px;">⚖️ Jurisprudencia y Doctrina Social por Temas (${sentenciasCENDOJ.length})</h3>${renderizarGruposHtml(agruparPorBloques(sentenciasCENDOJ), false)}`
-    : '<p style="color: #666;">Sin resoluciones sociales nuevas detectadas hoy.</p>';
+    : '<p style="color: #666;">Sin resoluciones sociales nuevas publicadas desde el último aviso.</p>';
 
   const cuerpoHtml = `
     <div style="font-family: sans-serif; color: #1F201E; max-width: 700px;">
-      <h2 style="color: #4A695E; border-bottom: 2px solid #E6E3DB; padding-bottom: 8px;">LaborHub · Radar Temático BOE, Noticias RED y Jurisprudencia (${fechaLegible})</h2>
+      <h2 style="color: #4A695E; border-bottom: 2px solid #E6E3DB; padding-bottom: 8px;">LaborHub · Radar Diario BOE, Noticias RED y Jurisprudencia (${fechaLegible})</h2>
       ${bloqueBOE}
       ${bloqueRED}
       ${bloqueCENDOJ}
@@ -373,7 +361,7 @@ async function ejecutar() {
   await transporter.sendMail({
     from: `"LaborHub Radar" <${process.env.GMAIL_USER}>`,
     to: process.env.GMAIL_USER,
-    subject: `⚖️ LaborHub (${fechaLegible}): ${hallazgosBOE.length} BOE · ${sentenciasCENDOJ.length} Sentencias por temas`,
+    subject: `⚖️ LaborHub (${fechaLegible}): ${hallazgosBOE.length} BOE · ${sentenciasCENDOJ.length} Sentencias nuevas`,
     html: cuerpoHtml
   });
 }
