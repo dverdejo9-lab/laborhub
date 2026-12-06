@@ -1,16 +1,8 @@
 {
-  "actualizado": "2026-12-06T19:31:41.321Z",
+  "actualizado": "2026-12-06T19:39:37.682Z",
   "fechaLegible": "06/12/2026",
   "boe": [],
-  "noticiasRed": [
-    {
-      "referencia": "Alerta RED",
-      "titulo": "Horas complementarias canceladas por la empresa: se pagan y también cotizan - Cuestiones Laborales",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHVTRjlrWXRMOTNEX3VLVjhoTjk4SUFsRUNLbTRGMTdMSm1QaEtnVkdrZ1hpTE82OHNyZHNHMGZFMXZvN1pNeVFDUS11aWczbzdnY3NXRWQwTDR0Vjhrd2FVNDJNcHlhSFBGOWxNbVNNZ0NHSlQwc1BCN0gzcXFpNnc2MEp6RUFPSU1fUk1jSmk?oc=5",
-      "origen": "Alerta RED",
-      "fecha": "06/12/2026"
-    }
-  ],
+  "noticiasRed": [],
   "jurisprudencia": [
     {
       "referencia": "",
@@ -22,155 +14,131 @@
     },
     {
       "referencia": "",
-      "titulo": "Improcedente el despido de un trabajador acusado de absentismo porque el sistema de fichajes que lo incriminaba no era fiable - Economist & Jurist",
-      "temaId": "despido",
-      "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPaGhMMkVvZmhiMzVpOXJrbGJlX2hMUEhDNHBqd1RtaVhxbFlMYUtKSVJDMnljMGZUV0tCMmtZc1Mzb3J0bzNnRnlkV3dvaDRFOUE0WlF0ZjFCNUFRbnhxVkgzajlPQy1NVk5acWtUaXJlRXpFOTR3ODJrSndGeUQ0VkZKN1NESHhGYkxRNVZZSHd5eXFOT24wUjZjVEZaVjNQNWlVMWpLYlVvcGUwUUtPMXRwRUNKSF9NTFl0OEpxd19qR2FVZThnd0RMZXZsMjBwX0dra2hNR3puR254SDRJWlFkdkdpTWtYQ3IySGlfUFBOcEJjMmJEZ0Y3dzAtQW9HR1BxcTRxSFFDWDVjTWxiS1NtVzVKQk5qUjhzSA?oc=5",
-      "fecha": "1/12/2026"
+      "titulo": "La Seguridad Social le retira la incapacidad permanente a un trabajador y la Justicia se la devuelve: las claves de la sentencia - Expansión",
+      "temaId": "ip_evi",
+      "tema": "♿ Incapacidad Permanente, EVI y Reserva de Puesto",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWmFvMW01cGhycWxwNkhrLWZ5bnd1c3pJTU0zcDZPYnhWT3lhTXFEOE1rSHlyMGtyb1psMFFWZ015bmEyTS1zT00tYVNfU01OQ1I3Tm5nSi03eG1WNVNLRWFYSjZyb1UyRHFwT0g4RUdjeXpwYjFJa2FhYy1LRGNCek9PX0VoS055V1RTWUxudGROZzRLLV9aZTBnaFhvVHFWWTFPdmJzUldBYW1OV3lQNnN1QnhfcVFsTnJVZFhXdWtEUU1UdndQblhIYndPUFpZZ1ZDakdqV0RVNUVEZUZN0gHfAUFVX3lxTE1fdE1TOGljZEV3VDVrQ3Q2NFVHc3FMNXppYXN5VWRqUzg0UllWanpyZnpsTUhPTWhKX1BPLUVlVF8yZGFrTHhuWDFBcV9uRElHZkllNndoZTFZc1pUclV5a1FPYS1oWmJVdUFwTTJuaTlXcExObDFNaXJLZ1M5UWsxWTQzXzNyTFN5OXpOTkxfUjJIdUFqTjNlNjI5VUFPMndOeG5qdGppNHVPOU03Q0lzMUdDdEhlMVdSRWduLVhIS0FCc0Uza3llWHNpclRiWDEwNnJsT0Z3eHhZOUN2TFk?oc=5",
+      "fecha": "6/12/2026"
     },
     {
       "referencia": "",
-      "titulo": "El TSJ de Extremadura declara que no existe relación laboral entre Glovo y sus repartidores - El Derecho",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0hVOVYtczZOcWQ5UE96MjVKUDJVZnhqQmtER3VQWjBmaEtpTGJmcXJ2Q0Ewemtmb3pocTRCT1dIb1J3LWFJYmRla2FHWl9wRDdiSHVScVFfX1ZpcFB1ZzR1X1o1dE5fbG1MNnNmWFViMnlCUWtqc3FHRFpZUFRZYWIxcThHNVlxYVJXTmJ1X21OalRNZGdHYV80RXh1UFVfYzNaWUs1S2F4TGpoM09wd2ZyTQ?oc=5",
-      "fecha": "12/11/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "El Supremo obliga a reflejar las excedencias por hijos en la vida laboral - Iberley",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQekw0ZE01TXdOSVR2N2M2cEtTdUYtNGRIRm9rUDF1S19BWWxfV25xNWVNZ1JOaDN5Y0tSYnBuSFhORkdsdXU0R2lmME0wMGE1eWZveVJacjRoRmg1U0dQenNzRVJkTHlMazR6bU13SFpkYTNxOVlrRHhhczI0RmgyZmprelA5blM0RUp4b2lkZkx1UDRTUF83eTd6Vl9MZUt0?oc=5",
-      "fecha": "3/3/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "El TSJ de la Región de Murcia anula el despido de un trabajador tras coger la baja por ansiedad - El Derecho",
-      "temaId": "despido",
-      "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNWhZY0hrVDlnODNza21RdjJSX2pieFZaa0JKaTFXckd5NlFaaHhXV0NpVE9JOFlpNUNyTzkxU3VpcnliM2tlRzA3bmlNdGF1UWVTbmNwQnN6TGJsMGgyS2I2QmpSZVMtNnphc3MtTzVxNDRnTEl2aUd2d2I2VVpIR3FwY0VQMVUtWEs2ZDBjUzJSU09TOFVjeGVlMENQc2JZT203NkdfOGpnaXVMcUVUbUE1UFhMbjhT?oc=5",
-      "fecha": "14/7/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "El Tribunal Supremo rechaza elevar la indemnización por despido improcedente más allá de la cantidad legalmente tasada - Iberley",
-      "temaId": "despido",
-      "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM3ZVNUpkYnROcjlhdFFlRVpTeUU2NzUtV1NYbk1HZXUyM1R6STRZMFEzTFNXN3RkVE9ya3dyMFA4c29ORDY3S2JyY1JTUE1iZlotMDBwZDJkNDlWdGFlMm5JSTJQdjZSTGdzVU9aWDZYY2xlQTVxczRDaXd5enJaQzBaaTR4bDFlQ2lFVjhLbGZNTFk0TnJPcXZPdjJ6TmhJeTNWOWZTVnhid0xYeDFlcHVFQ1MzMTNWY2oxZUJNdWFhN3FRbHU1SkhQdk9CUjJ0SElhNFY5Nnl5RHc?oc=5",
-      "fecha": "17/7/2025"
-    },
-    {
-      "referencia": "",
-      "titulo": "Sentencia del Tribunal Supremo sobre la contratación de autónomos TRADE frente a trabajadores por cuenta ajena - El Derecho",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MMHJyd2tydGVhRXpSOVYwTUU5dUVCcU91VWZXeHgzNHBic1BTR3p0QjZEVkJDVkMtcVJKdDkzTEYtVUtKMW56dmh5cnlIZmFTMHNrQVhsZE5qRGh3ckxIdlJQSnhnb2ZBVm1wOHFNR3M0M216dno0?oc=5",
-      "fecha": "7/3/2023"
-    },
-    {
-      "referencia": "",
-      "titulo": "Baja en la Seguridad Social tras agotar IT y despido tácito - El Derecho",
-      "temaId": "despido",
-      "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeEtBaDduS2p4VzJGNWs3cER0VFhfQW9uYUdFQzM4YjBEU1N4NU05X3g1YUx5WlNncEdPWWR1Y3N3dWNSVHVVY1gxZ1NJZk9QcEZzbHRCNWxFcVpFUnBULUp1UFNyWnZVNW9xRnVnVl9wcW1Rd1gweW93UDMwaFN1ejRBYjZzV0JP?oc=5",
-      "fecha": "19/1/2026"
-    },
-    {
-      "referencia": "REC. 4669/2024",
-      "titulo": "Sentencia Social 1157/2025 Tribunal Supremo. Sala de lo Social, Rec. 4669/2024 de 27 de noviembre del 2025 - Iberley",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ3REY0JHd1lhN2xteFp6TlRuQTRhOVdoYTNYSjhoR0VGdUlUZFJVd29rUkUxWWRlLTRraU1zUnFYTWNUVmRnUlljTnF2dzhWUEROQVNGR0VtU2pnYUxkVEZIWGk2ZlFqTVpCdUtrU0h6VldmNzBTamZRaUk0Q0QyOWY4by1GZEQ1djFCTVFqazFpNWwxbmNaM2NBbDUyTmY0LTZtWENXZw?oc=5",
-      "fecha": "18/12/2025"
-    },
-    {
-      "referencia": "REC. 3575/2020",
-      "titulo": "Sentencia Social 966/2023 Tribunal Supremo, Rec. 3575/2020 de 14 de noviembre del 2023 - Iberley",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQnBqSHJncVI0VEpsdk4waHlOT3N1S0hkWjBqeHZKZlRYTkdNc1JNci1waUxEb0lLZkJ3eUNxdV9sdEJwUFdDczBSX2dONUIzTXBRU0Nnb2RuLTF6ZU9qeE9uc1lUMXFDbzhqbDdtY1d0Nk94akNkU1U0M1RxUktpTDRrVEM5eW9LZWFUR0RLWUJ1SXM?oc=5",
-      "fecha": "30/11/2023"
-    },
-    {
-      "referencia": "REC. 7273/2023",
-      "titulo": "Sentencia Contencioso-Administrativo 52/2026 Tribunal Supremo. Sala de lo Contencioso-Administrativo. Sección Tercera, Rec. 7273/2023 de 26 de enero del 2026 - Iberley",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMF9PZW85SU9hem8wSTVkQjBqelltUlNhUHFmQ21oQ1IxdkNRSjRyWlhXX3NmZ1k2UlU4V3BnWklOX1Z0MFozQ092dm9hdWpPU09NcU5hTnFtZUVPVlQxQnV0VURlLXpWYks1WVV0REEzOVBRZjhhcnVCWDExZUlVY1FJb3RlLXAtWkdRc21nc1BlYXBfNFVGSEM4SGtlRi1BWkREUVF4RmVmbGFVVnRaNFhpQlE2TUJlYTRDVkoyZ1ZydV8yVUdQamZ2V0xvR0VWNkJXWk1JdE9tRHFLOXFuVG9MRDhGTHFWa3BXY0RkcFZ1QQ?oc=5",
-      "fecha": "26/1/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "Sentencia SOCIAL Nº 985/2017, TS, Sala de lo Social, Sec. 1, Rec 860/2016, 12-12-2017 - Iberley",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZkJxc05ud1ZIektvdmZKYWpQV01EN2hWbkRiVXM5Z1p3bUpGdEVBcURGTGNnUTljVUxmREVsakExQWZjTGJTc3lvSHpYUUMtQU9WWW1DbDhlaW10WFZYeTVYQ19Ub2lveXBCTXFuYkp1V0x5ckl6dTRiS09jSFNadXJCcE1IRmszODhmZVlleFk0d1NMU1JpT1ZBOHVNMWNYXzU1dEpqVUJJT3J4aDNqenp2X0dIb0N2ZXJN?oc=5",
-      "fecha": "25/1/2018"
-    },
-    {
-      "referencia": "REC. 281/2025",
-      "titulo": "Sentencia Social 344/2025 Tribunal Superior de Justicia. Sala de lo Social, Rec. 281/2025 de 05 de mayo del 2025 - Iberley",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdmF1RVBTdmNzMHcwQTlCcW9TWWowSG1qbXB6X08zOVZlMVFlNTJ2T0MtUjYyTVYyWG5nN2FVRm1GSnV3bUxEcDlKbUxQODR6dGJzdklfQUxZTGp5cU5kMjNWUVByclJfREhPTUR3eG1vaXpPNWxNSi05ZG1ZTklaLWZIRzVDT2x6SV80V1BwcmJxbVdEc3VKNHlWVkM3WFJIMU1BcmFtek1BLUJOYjZuVlpR?oc=5",
-      "fecha": "6/8/2025"
-    },
-    {
-      "referencia": "REC. 232/2023",
-      "titulo": "Sentencia Social 1349/2024 Tribunal Supremo. Sala de lo Social, Rec. 232/2023 de 17 de diciembre del 2024 - Iberley",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUmNxU3g5Q25IOTA1QXd1YXhCVEQ5QzNKYW9YUDQxelRCaFY5UVdHQTBReGNNRE01TnJNODdudHozOGRyUWdrcHVqcjZJekFTU1V3Z05OdG9WWWZ4cTdfODFFU2dlRGstYXVBWmU4ZmpOWkEwX091TktVUnlmY29wVTF2WmxVRmlaN2FOcXlySmcyVXNUMk9IV01wX1R6UGUxa29YVnI2UQ?oc=5",
-      "fecha": "23/1/2025"
-    },
-    {
-      "referencia": "",
-      "titulo": "Tres magistrados del TS defienden la indemnización adicional por despido improcedente en determinados casos - El Derecho",
-      "temaId": "despido",
-      "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSW5Ycm5KTlZEU21oRHRxVjRCbkdwMmVIQ211TmQydWFZTDlyYkZKWENWN1dHSWZZU0VuZXlYSlBaRm9tc0FsY1AzendsOWFqcE1Zc3FYZ3FHSjlSSTdoNW9vYkR4TFZfRkhTVVhRa3RuQ1dtdUNIRFlJYVZzY2hTWjBGamN5b3pTOHNSakJud19LN01RSW00UEdsdy1XdXZaS1JSS0JSaDlXeUZKNFpDa0ZvZnRMTzZkVy1sVVRBM05Ob3diYkhEaQ?oc=5",
-      "fecha": "22/7/2025"
-    },
-    {
-      "referencia": "",
-      "titulo": "Considerado accidente laboral un desprendimiento de retina mientras la trabajadora está trabajando delante del ordenador. Sentencia SOCIAL Nº 661/2018, Tribunal Supremo, Sala de lo Social, Sección 1, Rec 3144/2016 de 21 de Junio de 2018 - Iberley",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOWmRmV1BKazd6blZDeTA2aV83ckNVSENNbTJQY0pPUnVxTzZ2czZBYWZ2Nkd2dFhkMGpuTTRvUzk2Q1VKc193bFktWjJIZ1lfeW4tQzJtVTQwM1FaRFM3bmFXdjQxVk52SFU5YlBkTVJTWmpYWHdBalYzQXRlelVWVUNtTmVQczRoSkhWd2taZ09sR1lfSHJoa3ZaMWFzcGgyUHJfbXFQSENDSk9OQmNQNF9fVnRIaGE0WUVEQ0NwUEc2WTVfV1gwYV9MSXJZcUtlck9lWlRlaGY1dW9ZSW05bFBvVmhXRmYwRktQY3FoU0FkeWdYY2VYNTdHNkFNRmx6dEpzM29KV0JkNDRXV1NUWlJLb29fYU1yRXgzV09YUE9ValFFSVNzMWQ4Z2ZXenkwc3hXQWJjOEF4VjJIZXVFNjh6SlR5NE1DTy1aUThJYzh5dVF0LUE?oc=5",
-      "fecha": "21/6/2018"
-    },
-    {
-      "referencia": "REC. 8375/2021",
-      "titulo": "Sentencia Contencioso-Administrativo 504/2025 Tribunal Supremo. Sala de lo Contencioso-Administrativo. Sección Tercera, Rec. 8375/2021 de 05 de mayo del 2025 - Iberley",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQajRLS3NseDJmb1RoZEdab3NUVGVNUFA0VFJPUWprTDB3RVNXV25UTkZXT190Zk54LWJFcXJIQ0pkZHc3TTRaWU5UdEMyTDlyaXRfNkJmQm11WmNNVnB4Y2lwLUpMdHhGQnZtVFI0NTd1MThXclZ5QldlWVdTM2wzYzZQTE1FN0IzUTlWRzdIUXhDemNCazFzdGFURk1WbC1URnV1ZERZRkJaV0J3MFN2bk9oaWV3VXZHRUFDZ2RWQk5QVjBxRlZVekxhUnZwVEM1d0RJMmdsRVZPUDI5c1pjMWJpcjJ2WDRIcFVVSFB6WQ?oc=5",
-      "fecha": "22/5/2025"
-    },
-    {
-      "referencia": "",
-      "titulo": "Discriminación por sexo en despido de una vigilante de seguridad - El Derecho",
-      "temaId": "despido",
-      "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOblBZUE9idnJ4Y0R3bUNSanE2NnJrYXVhbUE3dm9aRU1wbVpIZzB5eE9Cd2hkdFVGMVNseGNNYl9ZMzFtMWhCYWtBOW5OODBWRndlS3BaZGFFRF9WNU53eUt1S1hxUGh2VjI3RzNtMVJILVJWdWxHZ2hvSGctRnpMMlpNcWkyTy1vUjN1dWZuQQ?oc=5",
-      "fecha": "16/7/2024"
-    },
-    {
-      "referencia": "",
-      "titulo": "Acumulación de jornada laboral del jubilado parcial (reitera doctrina). Sentencia SOCIAL Nº 265/2017, TS, Sala de lo Social, Sec. 1, Rec 2142/2015, 29-03-2017 - Iberley",
+      "titulo": "El Estatuto de los Trabajadores lo confirma: si te pones de baja durante las vacaciones, la empresa tiene que dejarte disfrutarlas después, aunque haya terminado el año - Expansión",
       "temaId": "jornada_registro",
       "tema": "⏱️ Tiempo de Trabajo, Jornada y Registro Horario",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQeFd6QXZqS1pvTmdqQ1ZBY0NvOTRWS3JtaDU1SWs1STRoN05iTElnWU9KcUNRN0E4VTBqTnNDeTNYaHVSangzbWctMW5EaV9ZTmxtSER5aV9WVllCQ0Jlb2R3dkFoaVVUSHFQYmtnck9YQ3h0ek5INklTVGdTcFowa2lkRkV5V3Fsem11YWdoeTJ2S2U0UHZyT3VpbHh2V2VrcDZVbXU2R0VWdHRfYnE1dnNYakZnMEZfdFlsT0dPQ0pWbmloVDFoU3N2ZnFpS2xHbXFBTDI0aFM2cEdMbVRTTUUzTDYxbHlKTjFZREFyQzNpanlOT1RfazZJbXlIY241QmV1aUFZZlI1N2lxa2xF?oc=5",
-      "fecha": "29/3/2017"
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOYXF1a1dyeUQ5RWp1YThiOTZDbzk0alJCeFUyM0dKQkJwaF9rcTlabzR4U0pEUk03MWt1WkxfTUtJV1UydzlvTmU4azBMRHVodnhWVmNrdGQ5M1hRdnF4TmI4YlVkMDVacS13elE4ZG5FNTRNSDhUbW9kTlpLNUxWR2tONWlncFBkMUpqWmNIOTRlQUdzNGJ5M3RjM0J0Sjg3T3NlQ3g4N2hyc2JYTHNNTktSM2QwNHYzdExFam85aTdqTlppU0Uwam90cDBJVGllNUxyWjRrdzQ1eXZmWjFGc0JfU0pCWnhhRlVCMzk3eUlldTVIMGNKRS1fRTZMVlh3TXJlS0JiYUUtQdIBigJBVV95cUxOVHNtaURoNVhvcm1lSmpXM2ZNLXZXcGtmQ0QxR3dkM1JIdzN4RUJieFRtTkhGR3p6Z1dnanVsR0FMaTNYTlZHT2JnTjhNMG5pMjl0Q1VnOEdaWi1nM0xYb0tQYl83X1lndTNoMFlBWTg5aTJwM0g5MFNubDR5MGFPak9IS2Y0ZjlheThDUld1MC1xcWhYMk53SGpVZVZvM0JsTzllRk5rRW5EbWtXOW9pRjRmUUg5SzNZZFR1a0o0cXVVdElPRmNlRXA5alRVcGZrX1gyMWJkcDJJMmF0VTcyNWMydDh1NFNvV3NnSFRvRHJTeGFyZGJ1Q0tDa2VsX3B4Wm9fTUFjMllNdw?oc=5",
+      "fecha": "6/12/2026"
     },
     {
       "referencia": "",
-      "titulo": "El Supremo ratifica el despido disciplinario de un vigilante de seguridad tras ser condenado por conducir con un carnet sin puntos - Confilegal",
+      "titulo": "La Ley de Propiedad Horizontal sentencia: el artículo al que podemos recurrir si un vecino generar ruido y molestias debido a su condición de teletrabajo - El Confidencial",
+      "temaId": "adaptacion_conciliacion",
+      "tema": "🤝 Adaptación de Puesto, Conciliación y Permisos",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNblg3TjlTZ19mbVNJLXU4amE3aF91RkZIcDlOYVh1RDFGcWVac0JWMkw1dWF6V25HY2tRNnNIbHhHYU12dnVVRE1namdCdnhOVFFHSlVWalVtaU1HUFp1LXd4b2pOR2VLbDBPSVY1M3lJX3JHNEtVazg3M1ZLNkNVY0x0LUVBOE5kVzN4MG5jemxkclBYVjEzcUkzdzFWUFQ4c3RkV24tRVhjWHRzX1hWZ202ZUhRa3M?oc=5",
+      "fecha": "6/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Su jefe le reclama puntualidad en el trabajo y las redes aplauden su respuesta - El Confidencial",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR2NJUGE0ZFZsQk5vckx4aENLdS1ER042ZHl0SVU3bVlENXlmbHJQblJVYWE3VmwyS0JhYUVESGVmTjlvRkg5VzNxWXl6YjNjM09LNnBPNUZFNEh6eU4tWVNUM3RYUTgyc1h1QVRpbU42alZoR0hpOU5VdmEycTd3YXU0VVN0N0JYODBlUDQ5eFNtR2NKVF9fYk5sNzlLd244V0ZacUJWeFQ?oc=5",
+      "fecha": "6/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Una cajera de Mercadona consigue una indemnización de 24.739 euros por incapacidad permanente parcial - Andalucía Informa",
+      "temaId": "ip_evi",
+      "tema": "♿ Incapacidad Permanente, EVI y Reserva de Puesto",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSGQ3T3YxelVvLTJxZ3djZ1g3YU51cURhZ3BwM200cjZIYy1wY3AyZTBIdTRKYnNvdVFhY3JFYUYxeVFKalJUZVkxYTVmeklrMWdmTmo1UHZfV1pIam81aXBYUjd1bE5XbDJqUlBKeUp5YVc4NlQ0cDFPZU9Va1NXbzNPd25NeEZzVllvUVJvYVpObDRCTzZuU05KS0tNRVRabEozVDhOVXdvVUNrZS1TSGJiUXRQU2R3Z3VtcDRDa0N2YWdTY3ZGOG5rMlN5eWJHNHlqT0k3X1lTcFk?oc=5",
+      "fecha": "6/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Una empleada de hogar debe devolver 11.864 euros que cobró de baja por no informar a la mutua de que la Seguridad Social le había denegado la incapacidad permanente - Noticias Trabajo",
+      "temaId": "it_545",
+      "tema": "🩺 Incapacidad Temporal, Altas Médicas y 545 Días",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQMWdreklRZjVzbUw2U0ZkeGxlUW5EQ1o5aHJMVG8zSlVLdlFHSFc4YnNNU0dacUVtcmVBd0Uta3ktaTZKWjhmMVpFZ2FvUzMyVXhRTmVlNzRFaXZNSlVzd3JCZTUwazA5NGhNTGt3NkhhUUp6YVlIRXJVNWRHVWpXY2hZaDBxSTRLT1NWOUFtTFo1U2poUUxiT1RLMHI1MEtQYlhDSjV3N1FjdU9lUmV6TWRkYzBRVmpfYnNWUVdnSjQtdnQxbHEwLVU3anozNnFncnNnY3J4SVExVG9fWDNFa0pvRmQ4cXpSd1pBWi1pQ0g3aUJoc24wb0ZKZ0k4VldzcUlqNVN3eldoeUZLblVMSmx6Z21WSTdGZE9qVm9XR29iZTh0SmgyX3Z2c0PSAbICQVVfeXFMTm1RaFBJbmpfRWlaNFY1Sk5aS3NzSnZ1eUtQQzRxd1lSa01fTXZQcldfNWc2YzU2WHRFdHYwY25JTzZpSFJCY0xMeHBXdXplWm10czYwamVBY3RJT1Ztcm5xV1lWSVRLZjhqWk1DbVRyZm9TZC1wMmpNZWpkX2x3bVAwbkZHT2F1U25CUjhwREFvSUhHUmhGLWFqMVQxRkhDQzBibGQyeGRpWjk5VUZjaGZmMFZhS1BsOUVUVE1NLWp6cXpKZl95b3h4TWJvcHU3MXdYU2tIa1V0REJDS002bU82TlRUYWFYOHYyejZMWEJ2SEVrLXA0U3ByYTJiLWpDelUtREFiNnNxSWEzQ2RMWEt3MUpzM0RaaXRiZHpLdW5NTS1sSnRqU0JxWW93UDJlUk9n?oc=5",
+      "fecha": "6/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "La Justicia confirma el despido de un peón de baja por lumbociática que dio una clase de kizomba a dos detectives - Madridinforma",
       "temaId": "despido",
       "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNS1ZFbzBNc2VNeS1jeV9ta3A1UVJOWDlTYU5aUTVLeDFISU9SaFUzeWFUdHI2X3ZfTUpLT2xZd2Rjb21Ed1FiZXBDb01vMGxBa29vcGFneFNJWTQtRkJHY2dSZVE0ejM2aTdhcjloc1puaFlZOXVaVW5YeWU3Z1k0ajhEem1DZGN2dWR6YzFhWWRHbjY5Q3pvOGZDR3NfV0VVdHVCZklyWjZFMXFyMVBTT0wxLU9nU0ZxVlZZdnRyN1UyRlVNTmhWLTJuOThhNEFDWVpqNmJjRlJJR0YzNUlYSFNKSWxrWS12OVRxeUJ30gHzAUFVX3lxTE02QlVLUzN0b1A5VmR6TEduNWU5eXBQVFB0WnlEYTdRbEc2cVhVQzlfQXk2TEFnUUhwQzFPR0N6UGZjbXBEMmRNNlpWaGcxSnNOM2ZsRnZRcDJrQVByajE4VDJRQTJpeWNrbVhFWmhiWGY4YUFEbkFUS1VqRTFiczVCcVFxVG1IMDBvQlpPUE41Vk50V3lPeGxFT2hoM3AzT1BsUF9DZUd2eDgxdFJoczVDV3FHdGRUbmpDZGVjN0loRDZuLUNTR2tGRmxZNWVQaUVyZk1IN3BORHFCOFhZSnc1MDJSLUlCeUdKNEVwX3hZQkx1cw?oc=5",
-      "fecha": "5/12/2022"
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM3RyZzZVTWstZEo5bTh3QTgtQkpDaUxQeTYyQlo4UC1KQVNDYlpYc0FLTDNtWGEtSXZSWUNFZTVHTXRLaUJiR1lWajR6LU1tMFFHaXFkOHEyOFVpQVRNbl8zSU9LckNxcllmckpad2UyZ0swWEJIX0xVNXNxalRzaU80aUlfODktcm9GRHp1aXNHRmNNbnV4dWJxdkUxQUJKWDVaMDJTRktSellDb3dBTzVpLVp0YkprMWlqTWVyY1pXaThSal8zUkNrT1JSdDRneWJoZ0xB?oc=5",
+      "fecha": "6/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Jair Bolsonaro recibe el alta médica y vuelve a prisión domiciliaria en Brasil - teleSUR",
+      "temaId": "it_545",
+      "tema": "🩺 Incapacidad Temporal, Altas Médicas y 545 Días",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN0NTU3Z6aHJUYWNaYm91LTQzZ282aHc5MXRxZGxTUGpDcHpvZWN2ekUzRFdRZW5WMjNhQkUwXzYyVnYxalZ5U0s4d2JfdHI5S2dQam9FN0tFNW9EZHFlMk1pMmVueDFQZkNyOWl1SUljb2EtMUwtQUtSR3JELXFMQll0ZWtmWWVVUktWLUh0TXFRc3VmbHJfRFVUc19Kakp3eTZVemhZNGc?oc=5",
+      "fecha": "6/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Lo confirma la doctrina del Tribunal Supremo: la obligación de reincorporarse tras una baja médica solo nace cuando el INSS notifica el alta - El Cronista",
+      "temaId": "it_545",
+      "tema": "🩺 Incapacidad Temporal, Altas Médicas y 545 Días",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQaWV6eWNiOERRbWNPREZBZmRMSi00Y0cyZnZvTWI5WmhpV1k0Wl9tVXI3X3puSHRQTklyNlNsejVQNW9iNG1abHppRDBuQUFSZVpCaTJlam5Md0M1QUdhbkRuWnhITG8teXlQd2tOYmpEOEQxVC1JRHpzbjFTRE9XdlYzdWVqRENOX3g5UmFEOF9Sd3ZQU3hWRzVDcUdMTGZBczdxOGN0ME9obS1WaHZmVUF1ekMtXzNFbEZxa3JsN3ZfNEt4aHpkUXg1QnlIMS1hZ0lHS1NRdmFnMU5zZmJlX1ludmVKZjdDSkJzSl9acFkyczZMb25QUm5pQmFXUDFnVnZMbVBmUUZvRmJTRk95V0NiN0_SAa8CQVVfeXFMTjZQQWhFYnVVOWZWekZHVFU2NzlrMGV6bHh1QXd0SklielR5VEFVU3VCMWI3VEhSRXdVMkRoQXFUb0dnSGNBcHlaaGNFLXBFVmpTRi0wc08wMmFzSjh0RFB2SnpnUjFsR3J0dHVwNkQtdDRjNWc0Q0hJakduUHpoemp3WVpsSmlKZFRORmR3QW44dkpVRFNEUXU2UnFfd091TFJmWF9LOExtWm80ZlcwR3NhMEZkdmtJRGgtRTFEeUMxRXFMaDhnTVpRNk9CRmpXQ2VrS1pLR3RqRUthWkRQbmt3ZHhudEUxV3pkRkVtb0Jwa01tZXUzMmZIT2h4Vk1sUWZQN093Vm9BbFZzS0FUQ1haSTNMWTA2aGRuY0docG1rb1FHOXZEc280MnNvN1gw?oc=5",
+      "fecha": "5/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Jair Bolsonaro recibe alta médica y regresa a prisión domiciliaria tras 16 días hospitalizado - Nuevo Poder",
+      "temaId": "it_545",
+      "tema": "🩺 Incapacidad Temporal, Altas Médicas y 545 Días",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYTl5Snd6cXVhSkpfb0ZVeHlpZmZUWkFfdU9pTGtpM0NwWGJWT2J4emRpQTJXMTF0VDAwUDhscU4xTVQ3T3VtWnlPYkI0dEdKMVo0OFB6ZXpyWFdtX3dvVjFBOWVwUW9sa2pGZTR0bW11Z2xUaWxSQzJFWF9WVUppbDgwWUVPaWkyNTNiRUhvMGxHeUxPdXVEbFNjQ1N3ckdiYlVxNFkxWGVXRG1xN0VmekU3dVZtcmJNRjRIcA?oc=5",
+      "fecha": "6/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Jair Bolsonaro recibe el alta médica y regresa a prisión domiciliaria en Brasilia - Sin Embargo",
+      "temaId": "it_545",
+      "tema": "🩺 Incapacidad Temporal, Altas Médicas y 545 Días",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOVU0Z1Faa1FvUTkwR2QxZElLd1U0N0VFSGxxYS1Xbmh3ajhJQzNTR2pwd3N3VEdzYkxBeFhCR2hGcHhRMDRTM0ZKN3FQaC1hRVJfeE1aV3J1SmNzY2lNWUVxWDdvR2IzZE5kQzd5RktUbXZGMjhybGljWGYtSDN0X3d2VVk0OGdJYXZRb2cyTWdpUkdraXhCX21VMXhNdm5JUmhaRXlabHN1V1VlZHg4Y0dhcGp6dU0?oc=5",
+      "fecha": "6/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Máximo Belotti recibió el alta médica y ya descansa en su hogar tras casi dos semanas de internación - Alerta Urbana",
+      "temaId": "it_545",
+      "tema": "🩺 Incapacidad Temporal, Altas Médicas y 545 Días",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUXVEcHdGeUNibjNyUDJZUEp6YWotMmdJakR2OFZkVlJ1dW9ITHJYdk9tLTh5TGUzdFN5cFFid1FYZUJNVXVZYlBrSWQ2WU5XRXRraXFuOG1fMnh5WEJUSDZXdGNISzNZSHh4a2l2RzhDM1RXYll0eXRKMmxJMGJsb182M3hIT0RqR3NUak5GaUdrWmJldDk0Mkh0WGhmRlE0UjlCdUVnWmFyRHhFYjBZS0VKQjRSeS1OeDU2TDlQRXJKN2F0M29uZURFXzdaeWxfRmFUSVVn?oc=5",
+      "fecha": "5/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Jair Bolsonaro recibe el alta médica y vuelve a su arresto domiciliario - Asere Noticias",
+      "temaId": "it_545",
+      "tema": "🩺 Incapacidad Temporal, Altas Médicas y 545 Días",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOW9pWFVQNENuM1ozTEVtZksxYXVwM0otVk1XMmtoWVhqVU1xS2dRZGJxR0pDamtHeUZIQ2t0V2FuSUdHU2w4T1ZmOEFGM0xzNThhc2xaOEw3YlZvcDZpbzJOUEZ5TngtTWZ3U3lULTc3bXI3OGtQeEtCOFVjbEx0UVhkTkxvb1FnR195UG9nU1VlWWdUVzN6ZlRR?oc=5",
+      "fecha": "6/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Expresidente brasileño recibe alta médica; continuará bajo prisión domiciliaria - NotiGAPE",
+      "temaId": "it_545",
+      "tema": "🩺 Incapacidad Temporal, Altas Médicas y 545 Días",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZUtOaWg2YzBITlNQQ2QwOFFMQ3ZRYnhCZUN3UFRMUU9sVnhVMzN6Tk95UWpmZjJEdTZzcjZFdjc4bzZCaGd6RFJQWWdNRDI0ejVfdjVINXdRUE5pY1FueTlGVHJOeDN0aGktaFMwaUMwNTl4YUdINmZodDRoUnRHWWJHd29zenlwZlQ1WGxHQWZ1UlNfV1JKSjA1X2phbDluTWJ4cWtzR19RM0FHT25Z?oc=5",
+      "fecha": "6/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Bolsonaro recibe el alta médica y regresa a prisión domiciliaria tras dos semanas hospitalizado - El Buen Tono",
+      "temaId": "it_545",
+      "tema": "🩺 Incapacidad Temporal, Altas Médicas y 545 Días",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQjFwdkNvVXM1YTV2UjEyMFZzb0hWX1ZXVGtPU19kYnpjYWp0S3dTQVpJbVBuMlZCb2UtQ1JQZDBPTFVKd0hqQlVpRHRFM01pV1BQNmtLN3FnbC1adlppOTh1OTZRVlZ4U3dzam92T0RxQ0xoMVUyZ3BXWjEyNDhmZGptSTJIeTNUZmlMNmZhSU1FX19sMUYtVzl1VzMzS0VJUDlrOXc3by1iQzRQVWJRZHJ0ZVJTb0MwZi0xVi00MlFQaVJs?oc=5",
+      "fecha": "6/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "\"No soy un héroe\": a la espera de sentencia, Luigi Mangione pide disculpas y le quita épica a su relato - France 24",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOYXA0RjhibWs2cTVNcFRKTnljbVBCYjg3dFhxV3ZTQjdmZWlLNGZLbm1iSDAxLXE1b0RGdU9JWHdrb2ZpUTdRb3VRSWxYb284Ynh1OHk4T1NqT2J2NHZaS3lxa3BOaXZRYVRYeE0xVERabERFZGYtWWQ2X3RTeHVabDFsYmJ0OVYxb3VQRGJKZ1hMMFRjYk5ueDhFakxjajlXLVgxTFRLNWRtYm8xQVdHRVJzNURtR01pRi1YUlAxOHU1Ymg5Q09fbV9ZRHhOQzFkeHg3OTI5RWx1cEZhckljOU9adXFQVDZ1MWZ5WVAzd3JQcHM3czhfTzN3?oc=5",
+      "fecha": "5/12/2026"
     }
   ],
   "sintesisIA": ""
