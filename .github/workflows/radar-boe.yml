@@ -1,21 +1,39 @@
 name: Radar Diario BOE LaborHub
+
 on:
   schedule:
-    - cron: '30 7 * * 1-6'
+    - cron: '30 6 * * 1-5'
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
-  rastrear-boe:
+  rastrear-y-enviar:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - run: npm init -y && npm install nodemailer
-      - name: Ejecutar Radar BOE y enviar Gmail
+
+      - name: Instalar dependencias
+        run: npm install nodemailer
+
+      - name: Ejecutar boletín diario
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node scripts/boletin_diario.mjs
+
+      - name: Publicar radar_data.json en el repositorio
+        run: |
+          git config user.name "LaborHub Bot"
+          git config user.email "bot@laborhub.es"
+          git add radar_data.json
+          git diff --staged --quiet || git commit -m "Actualizar radar_data.json diario"
+          git push
