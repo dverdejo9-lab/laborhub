@@ -8,7 +8,6 @@ const dd = String(hoy.getDate()).padStart(2, '0');
 const fechaStr = `${yyyy}${mm}${dd}`;
 const fechaLegible = `${dd}/${mm}/${yyyy}`;
 
-// Lunes (1): cubre las últimas 72h (viernes-domingo). Resto de días: últimas 32h (desde el último aviso).
 const esLunes = hoy.getDay() === 1;
 const ventanaHoras = esLunes ? 72 : 32;
 const filtroWhen = esLunes ? 'when:3d' : 'when:1d';
@@ -56,7 +55,11 @@ const PALABRAS_CLAVE = new RegExp(
   'i'
 );
 
-const EXCLUIR = /oposici[oó]n|concurso de traslado|libre designaci[oó]n|tribunal calificador|lista de admitidos|personal funcionario|cuerpo superior|escala t[eé]cnica|nombramiento|bolsa de empleo p[uú]blico/i;
+// Obliga a que las noticias de prensa tengan contexto jurídico-laboral real en España
+const CONTEXTO_JURIDICO_LABORAL = /tribunal supremo|\btsj\b|audiencia nacional|juzgado de lo social|sentencia|fallo|doctrina|despido|laboral|trabajador|empresa|seguridad social|\binss\b|\btgss\b|mutua|convenio colectivo|estatuto de los trabajadores|inspecci[oó]n de trabajo/i;
+
+// Bloquea oposiciones y noticias ajenas al ámbito laboral español (ej. altas hospitalarias de políticos/deportistas)
+const EXCLUIR = /oposici[oó]n|concurso de traslado|libre designaci[oó]n|tribunal calificador|lista de admitidos|personal funcionario|cuerpo superior|escala t[eé]cnica|nombramiento|bolsa de empleo p[uú]blico|bolsonaro|telesur|prisi[oó]n domiciliaria|brasil|argentina|m[eé]xico|colombia|chile|per[uú]|venezuela|f[uú]tbol|la liga|champions|hospitalizado|ingresado en el hospital|alta hospitalaria/i;
 
 function limpiarTextoXml(str) {
   return str
@@ -152,7 +155,6 @@ async function rastrearNoticiasRED() {
   const boletines = [];
   const vistos = new Set();
 
-  // Solo avisos/noticias RED publicados en las últimas horas (evita repetir el último PDF fijo del año)
   const rssUrl = `https://news.google.com/rss/search?q=${encodeURIComponent(`("Boletín Noticias RED" OR "Noticias RED" OR "BNR") ("Seguridad Social" OR "SILTRA" OR "CASIA") ${filtroWhen}`)}&hl=es&gl=ES&ceid=ES:es`;
   const resRss = await fetch(rssUrl);
   if (resRss.ok) {
@@ -164,7 +166,7 @@ async function rastrearNoticiasRED() {
       const link = limpiarTextoXml(m[2]);
       const pubDate = limpiarTextoXml(m[3]);
       const clave = titulo.slice(0, 45).toLowerCase();
-      if (!vistos.has(clave) && esReciente(pubDate)) {
+      if (!vistos.has(clave) && esReciente(pubDate) && !EXCLUIR.test(titulo)) {
         vistos.add(clave);
         boletines.push({
           referencia: extraerReferencia(titulo) || 'Noticias RED',
@@ -184,8 +186,8 @@ async function rastrearJurisprudenciaWebs() {
   const queries = [
     `(site:confilegal.com OR site:economistjurist.es OR site:elderecho.com OR site:iberley.es OR site:noticias.juridicas.com) ("Tribunal Supremo" OR "TSJ" OR "sentencia") (despido OR laboral OR "Seguridad Social" OR convenio) ${filtroWhen}`,
     `(site:cincodias.elpais.com OR site:expansion.com OR site:elconfidencial.com) ("Tribunal Supremo" OR "TSJ" OR "sentencia") (despido OR laboral OR trabajadores OR convenio) ${filtroWhen}`,
-    `("Tribunal Supremo" OR "TSJ" OR "sentencia") ("incapacidad temporal" OR "545 días" OR "incapacidad permanente" OR "alta médica" OR "ineptitud sobrevenida" OR "adaptación de puesto") ${filtroWhen}`,
-    `("Tribunal Supremo" OR "TSJ" OR "sentencia") ("despido nulo" OR "audiencia previa" OR "registro horario" OR "permiso retribuido" OR "jubilación parcial" OR "modificación sustancial") ${filtroWhen}`
+    `("Tribunal Supremo" OR "TSJ" OR "Juzgado de lo Social") ("incapacidad temporal" OR "545 días" OR "incapacidad permanente" OR "impugnación de alta" OR "ineptitud sobrevenida" OR "adaptación de puesto") ${filtroWhen}`,
+    `("Tribunal Supremo" OR "TSJ" OR "Audiencia Nacional") ("despido nulo" OR "audiencia previa" OR "registro horario" OR "permiso retribuido" OR "jubilación parcial" OR "modificación sustancial") ${filtroWhen}`
   ];
 
   const sentencias = [];
@@ -205,8 +207,13 @@ async function rastrearJurisprudenciaWebs() {
       const pubDate = limpiarTextoXml(m[3]);
       const clave = titulo.slice(0, 50).toLowerCase();
 
-      // Filtro estricto: solo noticias publicadas dentro de la ventana de las últimas 32h (o 72h los lunes)
-      if (!vistos.has(clave) && esReciente(pubDate) && PALABRAS_CLAVE.test(titulo) && !EXCLUIR.test(titulo)) {
+      if (
+        !vistos.has(clave) &&
+        esReciente(pubDate) &&
+        PALABRAS_CLAVE.test(titulo) &&
+        CONTEXTO_JURIDICO_LABORAL.test(titulo) &&
+        !EXCLUIR.test(titulo)
+      ) {
         vistos.add(clave);
         const temaObj = clasificarTema(titulo);
         sentencias.push({
