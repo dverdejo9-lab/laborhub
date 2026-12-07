@@ -1,7 +1,53 @@
 {
-  "actualizado": "2026-12-06T19:48:53.169Z",
-  "fechaLegible": "06/12/2026",
-  "boe": [],
+  "actualizado": "2026-12-07T08:12:37.317Z",
+  "fechaLegible": "07/12/2026",
+  "boe": [
+    {
+      "id": "BOE-A-2026-25666",
+      "referencia": "BOE-A-2026-25666",
+      "titulo": "Resolución de 1 de diciembre de 2026, del Ayuntamiento de Ronda (Málaga), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "07/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25666"
+    },
+    {
+      "id": "BOE-A-2026-25695",
+      "referencia": "BOE-A-2026-25695",
+      "titulo": "Resolución de 27 de noviembre de 2026, de la Universidad de Cádiz, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de personal laboral de la categoría de Técnico Auxiliar de Laboratorio.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "07/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25695"
+    },
+    {
+      "id": "BOE-A-2026-25697",
+      "referencia": "BOE-A-2026-25697",
+      "titulo": "Resolución de 27 de noviembre de 2026, de la Universidad de Cantabria, por la que se corrigen errores en la de 5 de noviembre de 2026, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plazas de personal laboral de la Escala A.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "07/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25697"
+    },
+    {
+      "id": "BOE-A-2026-25704",
+      "referencia": "BOE-A-2026-25704",
+      "titulo": "Resolución de 1 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría de Estado de Seguridad y la Asociación Síndrome de Down de Granada, para la realización de actividades formativas y otras orientadas a la inserción laboral y a la plena inclusión social de las personas con síndrome de Down y otras discapacidades intelectuales.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "07/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25704"
+    },
+    {
+      "id": "BOE-A-2026-25729",
+      "referencia": "BOE-A-2026-25729",
+      "titulo": "Resolución de 25 de noviembre de 2026, de la Presidencia de la Agencia Estatal Consejo Superior de Investigaciones Científicas, M.P., por la que se publica el Convenio con la Universidad Antonio de Nebrija, para el desarrollo de Programas de Máster Universitario, prácticas académicas externas y trabajos fin de máster.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "07/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25729"
+    }
+  ],
   "noticiasRed": [],
   "jurisprudencia": [
     {
@@ -14,11 +60,35 @@
     },
     {
       "referencia": "",
+      "titulo": "Opinión | La Sala Segunda debería rectificar su doctrina sobre los aforados - Confilegal",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb2pEcDIyNEV3eGRKSm82ZE40cTlxdXZfNUxlbk55aUtaMHJXMUtZdXVJaHI2UUJQbVdKdWRXODNodUtqWkREUlVDZFdyeXp2VWN3OGpCdjhiQWFjdlZsa2ZIcU0wVHlpaXh6S2FUT1o1VUZuaE9aa1I3Z05TSENGc1JOZ0FqR1NBdEZpNV84SUhuNE1jbFHSAZsBQVVfeXFMUDBPQkE1dTRvSmIyam90bDJHbmRHNnFjalBhRGNvSXVIV2gwRmFUY0FOS2poRmVpTHRPekI0cmFuYzVBZFQtNkRtZTBfOC1fQ195MVpQdlpBY0N2dUIzS3V0M2VCQmFEVUx3MWNraTBYaVRSbHV2RnpIYjZFUGVJQUZHdGd2NWZkeWMySTFkZG45RGZ0Y3E2S3ROVU0?oc=5",
+      "fecha": "7/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Jerónimo García San Martín, autor de «Doctrina Penal actualizada»: «Se está sobredimensionando la potencialidad del derecho penal» - Confilegal",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQktTNUc2V0dxa1VwaXpuSzNteEI3THNDbEdTQXQ1LVUtcHduLTZIWkx6endsZC03bko2Q2IyUGo2dUw1aUdQcnVOU2Y0Vk5LN25WZjNxbGE2X1JQcFJtV3NTZXdMSHBZekFfeTcwR2NQRWJoOHhORHBKR0E4T3ZLcjIwX3RJc0RPMjNkRlAtOGVISzNpX0stYjl3Nk1NaGFqZjZfWFNwWF_SAa4BQVVfeXFMUE9nd2w3SGxFNE90dXV5b3RydGJUMTc2UzBoYnl3a0lpWWZHY24tVzVMeVRmQ0l5S2h6WlBBMnFBY3B6eEJnNFNabllsRUFxcjhRTFdxTms0ZEhhRDVWT0s1R0JfNzhEeFVGbC1ZQ1RMRU1YODhWUlJjTkN6ajFJdDRSM3VNOGVlNUN6UjFBa0F5d0QxUDN0SW05NTVJNHlHeFFVM3gxRDVSLXFLTzlB?oc=5",
+      "fecha": "6/12/2026"
+    },
+    {
+      "referencia": "",
       "titulo": "La Seguridad Social le retira la incapacidad permanente a un trabajador y la Justicia se la devuelve: las claves de la sentencia - Expansión",
       "temaId": "ip_evi",
       "tema": "♿ Incapacidad Permanente, EVI y Reserva de Puesto",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWmFvMW01cGhycWxwNkhrLWZ5bnd1c3pJTU0zcDZPYnhWT3lhTXFEOE1rSHlyMGtyb1psMFFWZ015bmEyTS1zT00tYVNfU01OQ1I3Tm5nSi03eG1WNVNLRWFYSjZyb1UyRHFwT0g4RUdjeXpwYjFJa2FhYy1LRGNCek9PX0VoS055V1RTWUxudGROZzRLLV9aZTBnaFhvVHFWWTFPdmJzUldBYW1OV3lQNnN1QnhfcVFsTnJVZFhXdWtEUU1UdndQblhIYndPUFpZZ1ZDakdqV0RVNUVEZUZN0gHfAUFVX3lxTE1fdE1TOGljZEV3VDVrQ3Q2NFVHc3FMNXppYXN5VWRqUzg0UllWanpyZnpsTUhPTWhKX1BPLUVlVF8yZGFrTHhuWDFBcV9uRElHZkllNndoZTFZc1pUclV5a1FPYS1oWmJVdUFwTTJuaTlXcExObDFNaXJLZ1M5UWsxWTQzXzNyTFN5OXpOTkxfUjJIdUFqTjNlNjI5VUFPMndOeG5qdGppNHVPOU03Q0lzMUdDdEhlMVdSRWduLVhIS0FCc0Uza3llWHNpclRiWDEwNnJsT0Z3eHhZOUN2TFk?oc=5",
       "fecha": "6/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "La Seguridad Social paga el 60% de la base reguladora desde el día 15 de baja y el 75% desde el día 21: cuánto cobra un trabajador en cada tramo - Expansión",
+      "temaId": "jubilacion_ss",
+      "tema": "🏛️ Jubilación Parcial, Cotización y Seguridad Social",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMmdZeW9yc3NOUGUwRUVYdUFvOE9qd3U1Rm1lcHZxek9hSUFrUUdxRVVwZDhWNEx6QnA1UG5tOXFnQk9tdUtOQjhsVmpTeGRLNms1QkNLU0NndUR3clFMZDRIRzFSdE5vWml5WVJPMzMwSDV2bG9KRjRiV2FMMVRfUFNpZW84MzdSa0FhODZtQmtydEIzZGxvend1bS1JMnFSdTVFV3QySUp1TnR3WldYV0ZMeFp1REtmNnpTMjVVT0JORzdaalZWWGdHM0dYVXEydjBoaGM3bm83VFnSAdsBQVVfeXFMTWdVTTdrZVF2MUZTcW9EMjZEWTF0Vmt1Vy1GYkNEWTFvLTd2MTBUdDhMcXpvcms3cUZ1QlRPT3VGRldsbXZrUjJteEtmXzdZZndRT01ZOEdZS2hLR0JHbDNxa1hMdi1uZnJwX2FfN2o0UEhsMWFHdXBpdXZ5WWV3OEdIbmExX2ViQnE5R0I4LVpxOVlrd0dmZThSeEpYZVdWNUV0ZjFIMjBrQWRadGR3V2hBemhSaC1UbDdaYVBXNmdfTWIya1Qxdl9jaWh4Y3NMQ2VmejhONU9SSGs0?oc=5",
+      "fecha": "5/12/2026"
     },
     {
       "referencia": "",
@@ -30,11 +100,51 @@
     },
     {
       "referencia": "",
-      "titulo": "La Ley de Propiedad Horizontal sentencia: el artículo al que podemos recurrir si un vecino generar ruido y molestias debido a su condición de teletrabajo - El Confidencial",
+      "titulo": "El mercado laboral de EEUU sorprende a la baja con la pérdida de 6.000 empleos - Expansión",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUWt2SXlDUkk3YkpoeUNoU2VCUEJ2YmlXendiR0lWbGZ2eDdxbnFLOUg1YnR6b3dQVXZaazBiaHViWkxzZlhWZGdfdnpjTEg4bHV1ZENhaXJLTHdoYjhtOXhsX0ZiYVdnRFUtNlQ5ZVA2SDZlVFV1MVl6aGYtd18yLVYyb3hGeVlZUnVMWTBmOVhIN2F5djVaaEZSUlRGZVRpSnAwY3dGS0FGbkZWV2psdzhqMmpUZDRvZ2pBenM5MNIBrAFBVV95cUxNSjV0RkRCNXJ3OXBDM3ZpZGs0N25MTkZ4andwckgwcWcxSzBDWjlRQndoYV9MVEdYSnAtaTl6Vy0wRlhtcnJkQjJ6bi0wNVRIbkwzWnF6T19JWUszR0cxMEJjVTFWeU9KQ05RQ2U3RlR5bFNHLXlHc1JBdVBiWTMwWmZfT2t4NWJxelB4SUk0YUZiZ2FJcUlLNl9ObUxRVFFoTVVCOHZUSWEzQkdf?oc=5",
+      "fecha": "4/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "La Ley de Propiedad Horizontal sentencia: el artículo al que podemos recurrir si un vecino genera ruido y molestias debido a su condición de teletrabajo - El Confidencial",
       "temaId": "adaptacion_conciliacion",
       "tema": "🤝 Adaptación de Puesto, Conciliación y Permisos",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNblg3TjlTZ19mbVNJLXU4amE3aF91RkZIcDlOYVh1RDFGcWVac0JWMkw1dWF6V25HY2tRNnNIbHhHYU12dnVVRE1namdCdnhOVFFHSlVWalVtaU1HUFp1LXd4b2pOR2VLbDBPSVY1M3lJX3JHNEtVazg3M1ZLNkNVY0x0LUVBOE5kVzN4MG5jemxkclBYVjEzcUkzdzFWUFQ4c3RkV24tRVhjWHRzX1hWZ202ZUhRa3M?oc=5",
       "fecha": "6/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "El mercado laboral de EEUU se estanca inesperadamente en noviembre y pierde 6.000 puestos de trabajo - El Confidencial",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY1NVaC1lYW4wcDZtN2oyYWVGd09ya3lodlNfenhrdW1oT1lwUnE4SVM1ejI2Q1o2VG5Obll4YVNMdkVwMFNnc2hFbVg2NnN4ZkduM2NQaHZGM05xRE9jYTJmcWoySWhfRmJqUWxqdUpoUVUzaFZPbXljYWduaE0xRXRWWjJOVlVlWFFPcjl4NG9RUG0xNHhsNVBjYUtwa0VRMFFz?oc=5",
+      "fecha": "4/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Alfonso Muñoz Cuenca, funcionario de la Seguridad Social: “Cuando estás cobrando una incapacidad temporal o una prestación por nacimiento de hijo, la cotización no sigue sumando” - El Confidencial",
+      "temaId": "it_545",
+      "tema": "🩺 Incapacidad Temporal, Altas Médicas y 545 Días",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVE9pRTNsQXQ1bW9vc3pYeW5kcUU5dWlSQUJvbzh0NUZnbnQzMGFEZ3NYVlpoS2k0YU5VT3hiRmdwSzN0MDQ4M05yNjhxVjVoMlpVVVFnMDJLWU5fQWF6RUNKRXRiWTkwRmxOeVNBX1dQZENPS0JaQTdCOVZ1X2hTWmo5ZEZFTG5TZ2k0b185NjZRUXNsU21DRTRHRVdFMTl5czNPY0tfUldsdmhic1RFZ3d1YzhDcmNYd1B3?oc=5",
+      "fecha": "5/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Por disposición del Tribunal Supremo, las empresas pueden exigir la baja médica para conceder el permiso retribuido por reposo domiciliario de un familiar - El Cronista",
+      "temaId": "it_545",
+      "tema": "🩺 Incapacidad Temporal, Altas Médicas y 545 Días",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPdTcyVlVQVDlpR2hXS2J0U0taMFJoYnYzSml5NjlRdzhZdjQ0OW04Y1hzV2c5c0F1WHN0NEh4eWwxcTR6Y1F6YzdLWWUzZnExYjJ0UDdZLUFubmpiSEJlVnZpZ1BIZGxQZzJ6MVdLVUlLV0FSYm5jTkFfN3ZMemllMFl3WHRKdWExbXBsUFVJNDk3TW5iQUhMUDhFbTJ0a3FkM01LSDNsN055THYyTWtEc25RWjRZMjJxY2RNWFc2d0Y2enpReWhrdFo0M0dzcjBuYlNyTkVHQTRXdTdlczFSbGFLcTlQSDRUbzh6WWhESGpTSGJqRlJVQWVVRzdBdUdOMjBQemdScHRiaDlnZTNILUE3WnNoUnNmbi1GRjVTaDJkQTNqa3hj0gHCAkFVX3lxTE5BUnR0M3paVjdORzUxUzhYcnd3cWdQNmJUcFB6Y3JkRmhQQlBYSXNqSHJVTmpDSk5JYlRHZ1VkLUFiUVRnamxfc2phU0Z2dGRzamNfZHlIRkxIV2xrWnpmM1RQS2FRUF9fSG9QRTJ4bTd3c1NvdGZvanZFR09yeTZDdGotZ2d6cDJVdlRvRUEtQW1RX0hfUzg3UkNRdUJ6YVZvYlJ1VWRRd3Y3ZXdYTjYtVGFCUUotdUJueWdsS1p1WmpSOHpydkFaSTV6THpYOVlOMFk1b0taTE9XQlBvSVN6cDdCbkozTXBnMFctWmw2SFVkSzZFRklCdzNFY29xeVp4TmFadllVSGNLMkViZjhwUDdrRlRveVNjelU4WjFPRjBzWFlMYTN1RHljYWNyd3F0bkIyODc1NVFCYVVEZGh1Ync?oc=5",
+      "fecha": "6/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "El TSJ da un mazazo a la caza en Castilla y León y mantiene la prohibición de cazar becadas y otras cuatro aves en Castilla y León - Revista Jara y Sedal",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZYVpDOUVQc3VDMVZwRnZsSHctcDM0WTQxTjFKWnRYU0Z6NWhJTy1fdnZKaUR5VHo1LTNGVjZVM21JRE80Qk91dkpQb3dCMkZtakNUTXpENEx4Sm43Z2kycGFqVzdlZV8wS2JmWVJ4UGZwQdIBckFVX3lxTFBZYVpDOUVQc3VDMVZwRnZsSHctcDM0WTQxTjFKWnRYU0Z6NWhJTy1fdnZKaUR5VHo1LTNGVjZVM21JRE80Qk91dkpQb3dCMkZtakNUTXpENEx4Sm43Z2kycGFqVzdlZV8wS2JmWVJ4UGZwQQ?oc=5",
+      "fecha": "4/12/2026"
     }
   ],
   "sintesisIA": ""
