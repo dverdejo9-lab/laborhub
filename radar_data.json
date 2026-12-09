@@ -1,179 +1,79 @@
 {
-  "actualizado": "2026-12-08T07:52:38.159Z",
-  "fechaLegible": "08/12/2026",
+  "actualizado": "2026-12-09T08:28:56.000Z",
+  "fechaLegible": "09/12/2026",
   "boe": [
     {
-      "id": "BOE-A-2026-25763",
-      "referencia": "BOE-A-2026-25763",
-      "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Xàbia/Jávea (Alicante/Alacant), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+      "id": "BOE-A-2026-25849",
+      "referencia": "BOE-A-2026-25849",
+      "titulo": "Acuerdo de 1 de diciembre de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se convoca concurso para la provisión de puestos de trabajo en sus órganos técnicos.",
       "temaId": "general",
       "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "08/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25763"
+      "fecha": "09/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25849"
     },
     {
-      "id": "BOE-A-2026-25764",
-      "referencia": "BOE-A-2026-25764",
-      "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Cangas (Pontevedra), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+      "id": "BOE-A-2026-25853",
+      "referencia": "BOE-A-2026-25853",
+      "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Avilés (Asturias), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
       "temaId": "general",
       "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "08/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25764"
+      "fecha": "09/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25853"
     },
     {
-      "id": "BOE-A-2026-25803",
-      "referencia": "BOE-A-2026-25803",
-      "titulo": "Resolución de 24 de noviembre de 2026, de la Universidad Carlos III de Madrid, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plazas de personal laboral.",
+      "id": "BOE-A-2026-25890",
+      "referencia": "BOE-A-2026-25890",
+      "titulo": "Resolución de 27 de noviembre de 2026, de la Universidad de Salamanca, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, con reserva de plazas para personas con discapacidad, de plazas de personal laboral del Grupo IVA.",
       "temaId": "general",
       "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "08/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25803"
+      "fecha": "09/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25890"
     },
     {
-      "id": "BOE-A-2026-25819",
-      "referencia": "BOE-A-2026-25819",
-      "titulo": "Resolución de 30 de noviembre de 2026, de la Delegación del Gobierno contra la Violencia de Género, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 1113/2026, interpuesto ante la Audiencia Nacional, Sala de lo Contencioso-Administrativo, Sección Séptima.",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "08/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25819"
+      "id": "BOE-A-2026-25918",
+      "referencia": "BOE-A-2026-25918",
+      "titulo": "Orden ECM/1351/2026, de 27 de noviembre, de autorización administrativa de la fusión por absorción de Santander Pensiones, SAU, E.G.F.P., por Santander Seguros y Reaseguros, Compañía Aseguradora, SA.",
+      "temaId": "jubilacion_ss",
+      "tema": "🏛️ Jubilación Parcial, Cotización y Seguridad Social",
+      "fecha": "09/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25918"
     },
     {
-      "id": "BOE-A-2026-25820",
-      "referencia": "BOE-A-2026-25820",
-      "titulo": "Resolución de 30 de noviembre de 2026, de la Delegación del Gobierno contra la Violencia de Género, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 826/2026, interpuesto ante la Audiencia Nacional, Sala de lo Contencioso-Administrativo, Sección Séptima.",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "08/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25820"
+      "id": "BOE-A-2026-25923",
+      "referencia": "BOE-A-2026-25923",
+      "titulo": "Resolución de 19 de octubre de 2026, de la Presidencia de la Autoridad Independiente para la Igualdad de Trato y la No Discriminación, A.A.I., sobre delegación de competencias.",
+      "temaId": "adaptacion_conciliacion",
+      "tema": "🤝 Adaptación de Puesto, Conciliación y Permisos",
+      "fecha": "09/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25923"
     },
     {
-      "id": "BOE-A-2026-25821",
-      "referencia": "BOE-A-2026-25821",
-      "titulo": "Resolución de 30 de noviembre de 2026, de la Delegación del Gobierno contra la Violencia de Género, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 820/2026, interpuesto ante la Audiencia Nacional, Sala de lo Contencioso-Administrativo, Sección Séptima.",
+      "id": "BOE-A-2026-25924",
+      "referencia": "BOE-A-2026-25924",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 4/1358/2026, interpuesto ante la Audiencia Nacional contra la Resolución de 18 de septiembre de 2026, por la que se establece la retribución de las empresas titulares de instalaciones de distribución de energía eléctrica para el año 2023.",
       "temaId": "general",
       "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "08/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25821"
-    },
-    {
-      "id": "BOE-A-2026-25822",
-      "referencia": "BOE-A-2026-25822",
-      "titulo": "Resolución de 30 de noviembre de 2026, del Consejo de Seguridad Nuclear, por la que se publica la Adenda de modificación y prórroga del Convenio con el Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas, O.A., M.P., Enusa Industrias Avanzadas, Universidad de Sevilla y Tecnatom, para el desarrollo del proyecto de I+D «Estudio de Técnicas Analíticas para la determinación de emisores alfa por espectrometría de masas y otros métodos de ensayo. Aplicación a la dosimetría de la exposición interna mediante bioensayos y a la vigilancia de área en el lugar de trabajo» (ALMAS).",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "08/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25822"
-    },
-    {
-      "id": "BOE-A-2026-25830",
-      "referencia": "BOE-A-2026-25830",
-      "titulo": "Pleno. Sentencia 72/2026, de 3 de noviembre de 2026. Recurso de amparo 7762-2024. Promovido por don Jordi Turull i Negre en relación con los autos dictados por la Sala de lo Penal del Tribunal Supremo denegando el archivo definitivo de la ejecutoria de la sentencia dictada en causa especial. Alegada vulneración de los derechos a la participación y representación políticas, a la tutela judicial efectiva, a un proceso con todas las garantías y a la legalidad penal: extinción del recurso de amparo por pérdida sobrevenida de su objeto.",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "08/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25830"
-    },
-    {
-      "id": "BOE-A-2026-25831",
-      "referencia": "BOE-A-2026-25831",
-      "titulo": "Pleno. Sentencia 73/2026, de 3 de noviembre de 2026. Recurso de amparo 8514-2024. Promovido por don Oriol Junqueras Vies y don Raül Romeva Rueda en relación con los autos dictados por la Sala de lo Penal del Tribunal Supremo denegando el archivo definitivo de la ejecutoria de la sentencia dictada en causa especial. Alegada vulneración de los derechos a la participación y representación políticas, a la tutela judicial efectiva, de defensa y a la legalidad penal: extinción del recurso de amparo por pérdida sobrevenida de su objeto.",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "08/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25831"
-    },
-    {
-      "id": "BOE-A-2026-25832",
-      "referencia": "BOE-A-2026-25832",
-      "titulo": "Pleno. Sentencia 74/2026, de 3 de noviembre de 2026. Recurso de amparo 1894-2025. Promovido por la Unión Sindical Obrera respecto de la sentencia de la Sección Cuarta de la Sala de lo Contencioso-Administrativo del Tribunal Supremo que confirmó en casación la legalidad de la resolución de la Secretaría de Estado de Transportes, Movilidad y Agenda Urbana en la que se fijaron los servicios mínimos esenciales de prestación obligatoria en el marco de una huelga del personal de servicios de asistencia en tierra de dos compañías aéreas. Vulneración del derecho de huelga: resolución administrativa carente de la concreción necesaria de los criterios aplicables para la determinación del personal encargado de cubrir los servicios mínimos (STC 62/2026). Voto particular.",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "08/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25832"
+      "fecha": "09/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25924"
     }
   ],
   "noticiasRed": [],
   "jurisprudencia": [
     {
       "referencia": "",
-      "titulo": "Grande-Marlaska renuncia a su escaño y pasará dos años adscrito a la Presidencia del Tribunal Supremo antes de volver a la Audiencia Nacional - Confilegal",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWXBqWjlLMWtrUW5hbDBKX0lrMjgyYmZIRFVaYTRJQjZpVzZyRnNSSkhyQW1keEIwMUMwSlVUa19UUG9xYmg4enloR0JnOG1odkhobkVJWWNyb1lrVHp6eTNEV0l2bGV4Wks5S2xoZE1LVkg0RWFQSC1rT09yZWgyeDVpbUNMMlB5RjNNbk9TSEw2Tk4zVmRiQ0hGUGNGamFwWmfSAacBQVVfeXFMTjVxbWRPUi0wTmdUVWtUN1lXWHNSRHBEMGFERnNIVV9yRll3NVdpTUZfSl9KaDVRRERYMmFSSEo0dVJmNFMwQlNyOUxVMUdBOTFwWnFtNklMT1psMHNPUjFMRm9LT3pzLTlnZElNWXZQcmxQc1dSRTVoYWJrNGtNRExTY05GYmN2VUY0MjJ6LVdfUl9KZUltS1N3MlVlU3dySmJpTllNd0k?oc=5",
-      "fecha": "7/12/2026"
+      "titulo": "Ignacio de la Calzada, abogado laboralista: \"Por lo general, un despido se puede practicar aunque haya alguien de baja médica\" - El Confidencial",
+      "temaId": "it_545",
+      "tema": "🩺 Incapacidad Temporal, Altas Médicas y 545 Días",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdkxaY3FtLWF5aXBZaWZScEsxandQQS0tRjBYSk5JWHdXcDNtSl9KM09OaU1Zc0Q2VnNkSnFjM1JMUHl4Wmg4RG1lNEEyS3I3OEgwcEJhbkJZY2VnUjlsSzItUldYN0U5bE5ucWR6N2dSbVYyYjM1TjdHMTd3TDJiTjdMSERNYUVPWC1ibE1QQ3FWRlFpTlVDNGZFc3NScHdfR05v?oc=5",
+      "fecha": "8/12/2026"
     },
     {
       "referencia": "",
-      "titulo": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo - El Confidencial",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQejA4STRRcDFSSmtvWlRwVDZhblNMdVM2R3RnU3QzblJKV0thZUlBaXlHUVZaRW9VSTQtMzRKblpqWTNpVDZyWW5LX1pyRVJ6WktpMENxbkJieHktbVJMSmdWZVRNVXJia1dmUGh2bnVkaEpaZHhHVElWRTh4cnVkb2d4T3VsbEtVUGlfTFQxcUZvSXZfVGtwX1NieWtCczJzbXY2X1hCRVg0cDQ?oc=5",
-      "fecha": "7/12/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "La Ley de Propiedad Horizontal sentencia: si hay un desperfecto en las zonas comunes que ponga en riesgo la identidad de los vecinos, podrá repararse sin celebrar una junta previa - El Confidencial",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOWE2aFBaZUI0Vy1NVzViWDg2U0dkSDhMb0pveFdSbjVEczdWa2NkZW1acVhWVHNZOWR4MXA5cmFNdzJNMGZfYnNOX0M1LThnenh2dDlROWoxLTAwc0Vsa3lrRmI4YXM2NzJGM2dkRm12VXZ3U05lMjN5aFR6UDVEQnZBVkJKajJmXzVkYkhSRmFnd1FKWDFLU2Q5WnY0Q3NSclFGZHJKQzE2OUhtVUY5VnRhQzd2Zw?oc=5",
-      "fecha": "7/12/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "Jeff Bezos, sobre el impacto de la IA en el mercado laboral: \"La IA hará que los humanos sean redundantes\" - El Confidencial",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV1U4amdmelBkQVVlTmo0enQ5Y1VILUhNY3Jfc0Z3WEdvTW4wMVVIVEhEeVBiRGprM2N3dm9JeWRkYklZOTZZWGhqREd1Vy00dExmMHUtTUprRm95MHVsYlo3dnJxT0NCaXNuTjk3T2EzQ2MxNWh5Nl9OZUNuUk5hdjBOYWtuWGtZcVQwNUMwZUU2WXR0OXAwVGRBZ1BSa1ktMnNlU2RVQ2dfUVdr?oc=5",
-      "fecha": "7/12/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "Meg Ryan, demandada por su antiguo asistente: del accidente de bicicleta a la conversación que terminó en despido - Vanitatis",
+      "titulo": "El TSJ de Baleares anula el despido de una coordinadora de Mercadona: no probar el acoso no convierte la denuncia en falsa - Confilegal",
       "temaId": "despido",
       "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQXVDR25HUW1KRldBQ092ejhaLXh0Q0FYck9xYVFVdERhanNjSUtIdjRMRFVhNVZ1UnNqWW55UzY0UFdQSGZEUENJOW5XX0pObDBKRjcxSjhkeUlPbnNFeDVrZDJINW5zQjA0ZWxoamlqQzQwdll2endWUEtjU1pWaTZCUzlVXzZVY3ZvaWRiWjFkUmcxSFpCanFFYzhDZk5ROURuamNvSW5PZHlWNXFDWjg5ejVSSF9ubzFWNEdobExyQmR6ck5fNENfNUxFMEFkLWc?oc=5",
-      "fecha": "7/12/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "Una enfermera española en Noruega: \"Casi 5 años después, he normalizado cosas que me parecían increíbles: estabilidad laboral, un buen salario...\" - El Confidencial",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTXRKdFVtWk1tMWFfZDFoVl9LSWU1V1hyYTF2OUFCRGg5TTNNbmpDeXJDSzJkdU83NGxacVNsX2JYVHdCTi16Y1lsVnd5Q1lyN1A1S3ZEZGhiRVg5UjdxOEpxV1o1MUhKcDR4bWhweS03STU0anhlOVZ0MjZnTFRPd1NBZjhUdERscDZURkFDaGtxcnVUT3hsR05HUUE3RzhOWW5MU180S1JtWFdUcjRkZTdBSTUxUUxpamxnRDZ1ZjM0dHdnakQwcWQ1MzNqTU5xTURJ?oc=5",
-      "fecha": "7/12/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "La Seguridad Social cambiará el cálculo de las pensiones de los jubilados españoles en 2027 - El Confidencial",
-      "temaId": "jubilacion_ss",
-      "tema": "🏛️ Jubilación Parcial, Cotización y Seguridad Social",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaGNZVmdWejRCOUIxTElMbEJEQ2FSb0ptbHI3WGZGWGRGWjJCSmhGanRJYTJvVmRIaGR0ZTdMLWdZS3R0V0hwbmJuWHhQM2N6bkNBMHpWel9pMWNIVGZBOHh3WHVrbEFuRUNZaUtXbzBQTTlVa1lOcWRKNTFWT1VCSHVEN3pxTFYwTHFkeGxkTTdhdEd0dGVTQmJZXzVvc2dCb0xB?oc=5",
-      "fecha": "7/12/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "El TSJ de Cataluña anula un despido por fichajes tolerados durante años tras una baja - Cuestiones Laborales",
-      "temaId": "despido",
-      "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZHhqbGhnanJDeHN1VVBMbldNRy1UNGUyRVhUcVJPVVpVSEFjc1NwUmIxLW5MTjJ6NHZ0OFlDTWxWR1B5S2ZKMHVOcDIxUTQtUUo2U2Uwa25ndW1BMW90M3Fua0p2Wm1xVnVYU3BxbDV4b0luR2ZZaFVnYVV0REZzN0hVcmlNb01WNW80TzRMcXZzZ2Y0?oc=5",
-      "fecha": "7/12/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "Justificantes diarios en el permiso por operación de un familiar: un Tribunal Superior dice que no hacen falta - Cuestiones Laborales",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRm9jLXZuRnJDb2RBOWk5VUV6ZkxxeXVvcERtQjVxNktNMGQ2ZzJjWU5qS2JNUHZZVVhBYmc3U3pWTm5zd1B4eVl5TXJSc1FRYVVQSHZhSUc0MUZOZmxycmtfWVdvUXlJd2ZrbTkxOTExenRJUFNkaVhhSEVVTl9ZRkg3aVlkV3RjVnowLXFWTWhjS3JEY0NMbjFJV014eTJQcFZGWFIzRGIxa3FTS1BYWg?oc=5",
-      "fecha": "7/12/2026"
-    },
-    {
-      "referencia": "SENTENCIA 4691/2026",
-      "titulo": "Por disposición de la sentencia 4691/2026 del Tribunal Supremo y la Ley 14/2006, qué límite rige para reclamar la paternidad de un hijo nacido con semen de donante anónimo - El Cronista",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOdnBQd1Rma0JwazJsaWt0aDZxRlNfTWlDNUtQREtxXzNNMHZQZ0dHaFg0S2dzV2xSREVMajJCWEFpVFE0d0RzaW11UUxFVjhKbWU1R2oyVjhKZTB1UDRsYUsxUU1xN3c5dnRFNFptdm1TVHBhUFlnLVRSLXRoS3NPVkl5R2U0bFZWWlFUTEZGUjJ4U0NMUEZjN0I3dDE1b1JWZTJ0Qi1jSWl2V2lFVGdGVDdEekNMVzd3Nm9JWEU0aGI5SkZ2WTllYnJFb05acDNpVkJkZllvc05iRXZ5S0FWdGRKZVhZc2g1STE1QzJkY1VMXzFyN3lGT2c4cVAwdERDb0J1aDNBUnNoc1hZTVFxY0VRdGx1T3VsZndwWXNncWM5UmxOeFJhZHRuQlZuNDZ6SzZ4cUlidjJNazRMSGppb3VrQ3BlbHFvN2pGd2ZvSUVQenFRaUHSAdYCQVVfeXFMTnZwUHdUZmtCcGsybGlrdGg2cUZTX01pQzVLUERLcV8zTTB2UGdHR2hYNEtnc1dsUkRFTGoyQlhBaVRRNHdEc2ltdVFMRVY4Sm1lNUdqMlY4SmUwdVA0bGFLMVFNcTd3OXZ0RTRabXZtU1RwYVBZZy1UUi10aEtzT1ZJeUdlNGxWVlpRVExGRlIyeFNDTFBGYzdCN3QxNW9SVmUydEItY0lpdldpRVRnRlQ3RHpDTFc3dzZvSVhFNGhiOUpGdlk5ZWJyRW9OWnAzaVZCZGZZb3NOYkV2eUtBVnRkSmVYWXNoNUkxNUMyZGNVTF8xcjd5Rk9nOHFQMHREQ29CdWgzQVJzaHNYWU1RcWNFUXRsdU91bGZ3cFlzZ3FjOVJsTnhSYWR0bkJWbjQ2eks2eHFJYnYyTWs0TEhqaW91a0NwZWxxbzdqRndmb0lFUHpxUWlB?oc=5",
-      "fecha": "7/12/2026"
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTlY5VWpPYnhOVXdjUHR2UDBRWnZFTFRVSUF4ckxvTnhPa2FhaE55eXFFTm1hNmZFOEdMWU40ZFl6OUo0aFhhSjVCaG14LXYwdVViREFtLURsY2JDNTB2bzBtOW5tWjNJZlFySEg1Nk5qbzM3T0hIUUR0LV9oLXFUSElhQlRVSTdSRXpQdWZrQ2JXNFd0TWd5ek5BTUJCOWFISUZfeXU5bDRVLVJkMHZJ0gGvAUFVX3lxTFBOVjlVak9ieE5Vd2NQdHZQMFFadkVMVFVJQXhyTG9OeE9rYWFoTnl5cUVObWE2ZkU4R0xZTjRkWXo5SjRoWGFKNUJobXgtdjB1VWJEQW0tRGxjYkM1MHZvMG05bm1aM0lmUXJISDU2TmpvMzdPSEhRRHQtX2gtcVRISWFCVFVJN1JFelB1ZmtDYlc0V3RNZ3l6TkFNQkI5YUhJRl95dTlsNFUtUmQwdkk?oc=5",
+      "fecha": "8/12/2026"
     }
   ],
   "sintesisIA": ""
