@@ -1,177 +1,184 @@
 {
-  "actualizado": "2026-12-11T08:26:21.350Z",
-  "fechaLegible": "11/12/2026",
+  "actualizado": "2026-12-14T09:04:23.141Z",
+  "fechaLegible": "14/12/2026",
   "boe": [
     {
-      "id": "BOE-A-2026-26053",
-      "referencia": "BOE-A-2026-26053",
-      "titulo": "Resolución de 4 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso general para la provisión de puestos de trabajo.",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "11/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26053"
-    },
-    {
-      "id": "BOE-A-2026-26056",
-      "referencia": "BOE-A-2026-26056",
-      "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso general para la provisión de puestos de trabajo.",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "11/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26056"
-    },
-    {
-      "id": "BOE-A-2026-26058",
-      "referencia": "BOE-A-2026-26058",
-      "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se corrigen errores en la de 19 de octubre de 2026, por la que se convoca concurso para la provisión de puestos de trabajo en el Organismo Estatal Inspección de Trabajo y Seguridad Social.",
-      "temaId": "jubilacion_ss",
-      "tema": "🏛️ Jubilación Parcial, Cotización y Seguridad Social",
-      "fecha": "11/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26058"
-    },
-    {
-      "id": "BOE-A-2026-26062",
-      "referencia": "BOE-A-2026-26062",
-      "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Catarroja (Valencia/València), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "11/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26062"
-    },
-    {
-      "id": "BOE-A-2026-26071",
-      "referencia": "BOE-A-2026-26071",
-      "titulo": "Resolución de 16 de noviembre de 2026, de la Universitat Politècnica de València, por la que se convocan pruebas selectivas de acceso, por el sistema general de acceso libre, a la Escala de Técnico Superior de Prevención de Riesgos Laborales.",
-      "temaId": "jubilacion_ss",
-      "tema": "🏛️ Jubilación Parcial, Cotización y Seguridad Social",
-      "fecha": "11/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26071"
-    },
-    {
-      "id": "BOE-A-2026-26075",
-      "referencia": "BOE-A-2026-26075",
-      "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre el Ministerio de Agricultura, Pesca y Alimentación y el Instituto Social de la Marina, para el fomento de la visibilidad y mejora de las condiciones laborales de los profesionales del sector pesquero, especialmente de las mujeres, el relevo generacional y la lucha contra el fraude.",
-      "temaId": "convenios_salario",
-      "tema": "📑 Convenios Colectivos, Subrogación y Salarios",
-      "fecha": "11/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26075"
-    },
-    {
-      "id": "BOE-A-2026-26085",
-      "referencia": "BOE-A-2026-26085",
-      "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Estatal de Administración Digital y el Ministerio de Igualdad, para la prestación de los servicios asociados a la utilización de la «Gestión Integrada de Servicios de Registro» como aplicación integral de registro.",
-      "temaId": "adaptacion_conciliacion",
-      "tema": "🤝 Adaptación de Puesto, Conciliación y Permisos",
-      "fecha": "11/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26085"
-    },
-    {
-      "id": "BOE-A-2026-26093",
-      "referencia": "BOE-A-2026-26093",
-      "titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se publica el Acuerdo de encomienda de gestión entre la Mutualidad General de Funcionarias y Funcionarios Civiles del Estado, O.A., y el Instituto Nacional de la Seguridad Social.",
+      "id": "BOE-A-2026-26176",
+      "referencia": "BOE-A-2026-26176",
+      "titulo": "Resolución de 27 de noviembre de 2026, de la Mutualidad General de Funcionarias y Funcionarios Civiles del Estado, O.A., por la que se habilita la expedición y tramitación por medios electrónicos de los partes médicos para las situaciones de incapacidad temporal, riesgo durante el embarazo y riesgo durante la lactancia natural mediante el sistema repositorio electrónico de partes médicos de MUFACE (eParteIT).",
       "temaId": "it_545",
       "tema": "🩺 Incapacidad Temporal, Altas Médicas y 545 Días",
-      "fecha": "11/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26093"
+      "fecha": "14/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26176"
+    },
+    {
+      "id": "BOE-A-2026-26177",
+      "referencia": "BOE-A-2026-26177",
+      "titulo": "Real Decreto 1096/2026, de 10 de diciembre, por el que se adjudica en propiedad la plaza de Magistrada de la Sala Segunda del Tribunal Supremo correspondiente al turno de especialista a doña Susana Polo García.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "14/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26177"
+    },
+    {
+      "id": "BOE-A-2026-26190",
+      "referencia": "BOE-A-2026-26190",
+      "titulo": "Resolución de 4 de diciembre de 2026, del Consejo de Seguridad Nuclear, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "14/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26190"
+    },
+    {
+      "id": "BOE-A-2026-26191",
+      "referencia": "BOE-A-2026-26191",
+      "titulo": "Resolución de 2 de diciembre de 2026, de la Dirección General de Justicia, de la Consellería de Presidencia, Justicia y Deportes, por la que se convoca concurso para la provisión de puesto de trabajo en el Instituto de Medicina Legal y Ciencias Forenses de Galicia.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "14/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26191"
+    },
+    {
+      "id": "BOE-A-2026-26215",
+      "referencia": "BOE-A-2026-26215",
+      "titulo": "Resolución 420/38485/2026, de 4 de diciembre, de la Secretaría General Técnica, por la que se publica la Adenda de modificación y prórroga del Convenio con la Universidad Rey Juan Carlos, para la realización de prácticas académicas externas y de trabajos de fin de Grado/Máster en unidades, centros y organismos de la Armada.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "14/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26215"
+    },
+    {
+      "id": "BOE-A-2026-26235",
+      "referencia": "BOE-A-2026-26235",
+      "titulo": "Resolución de 3 de diciembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 4/1393/2026, interpuesto ante la Audiencia Nacional contra la Resolución de 18 de septiembre de 2026, por la que se establece la retribución de las empresas titulares de instalaciones de distribución de energía eléctrica para el año 2023.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "14/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26235"
+    },
+    {
+      "id": "BOE-A-2026-26236",
+      "referencia": "BOE-A-2026-26236",
+      "titulo": "Resolución de 3 de diciembre de 2026, de la Comisión Nacional de los Mercados y la Competencia, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 4/1395/2026, interpuesto ante la Audiencia Nacional contra la Resolución de 18 de septiembre de 2026, por la que se establece la retribución de las empresas titulares de instalaciones de distribución de energía eléctrica para el año 2023.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "14/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26236"
     }
   ],
   "noticiasRed": [],
   "jurisprudencia": [
     {
       "referencia": "",
-      "titulo": "El TSJ de Andalucía avala el despido de un trabajador con 33 años de antigüedad por difundir acusaciones de corrupción sin pruebas - Confilegal",
-      "temaId": "despido",
-      "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM0JsRFcwcFNVbTk5VThWRjVtNDZHM1VlQjA2QUFyeHlwZkJvWlFnSHhHN0JJcTNNWnp2WUl1eV8wa25PRmIyRm5OaWI2RXAxX2N5amxkSlQ2bnBQdWlSVk1pU2xIMlRDZHZCTnBTNFduQ1hPVndPMjF2VWlnUGY3ejVVamw1aFctYlhHRVpfaHhLWUXSAZgBQVVfeXFMT1hGNGFCQXNBOEZET0RxYkJxUUJ2aEdOd2ZzallRU0MyTjM1UUppV2R4ajVXaW5pQ003cGp5RDA5bzRSbWVnUFVIUV9aSkxrTUgxT1pYWW5GRDllQlFjbXhISnBSc2Z4RnJfNWZGN1lPamZmeFItdEs0eDFGazlFcU0zNXhFMzU0T3FIbjhqR01tTUJEOGtHQ0k?oc=5",
-      "fecha": "10/12/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "El TSJ de Cataluña declara justificada la ausencia laboral para atender a un animal de compañía durante su eutanasia - Noticias Jurídicas",
+      "titulo": "La Seguridad Social dijo que podía volver al taller tras caerle un coche encima: el TSJ de Castilla y León discrepa - Economist & Jurist",
       "temaId": "general",
       "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPNS1feUQ4TEttSXVIbW53aXRTWEVIb0w2N2JhMVM5ajRWQTYtQmRYZkFXX0NTdFdsTlJtRURHNF9RNmpJYnR3bmZRZlRaSTM1Sk9USlFMR3ZoMlE2bGc1cEhmdW5keExCVWE1b1YwMUh2dFNmVXRpTERwMzYxVFpsUENVM0xWalZGV19lb2k0R3hOTDMxcm4ybmFqQktNRTZTTTJtcEZDTWthbXV1SjF2MUJpODNNU2xHNEtzYzNxYlFFVGFVRWNaS3hKUVNNcDVIOEJFS2RzX3duV0Z6QmU2Q3kzSUx0VzEyX1BXdDZiWXgxVkstVi0tbWV1aE1uS2paeGt2SFY5ck9MLTNK?oc=5",
-      "fecha": "10/12/2026"
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQM2k0R3gzeFlpUkpleW1iLXVJOE1RVGp2YmFnVzVJTGZqUWt3VXVQd3pmWk1XZE4yNXNic3hNd0xKZnFwTUFwcGx2eFpSUUc0cWx4c05YRTVwWHlOMUdoeVVwVlJPOXAyZE0tT0VpZFVSZlk0TUl5bWJ4cTVnaVlXVW5BelFjOU9tRkRVYUg1OVdCakNWR1dST09FVUpJcXgxT19UOHN3WVktM2F5VGR1dWVFYVFDcDJmRkpSc1dGb1NDZWhsdHN3bDk2OWpidWhlUVk0b2xLWGFlYmdmY1VCMVdYV0I5bHFyTnk1b3BYNnhVSDBFNFVqbzdzTnhRV2JKQnNPSEh3SURmcUxHMWc?oc=5",
+      "fecha": "12/12/2026"
     },
     {
       "referencia": "",
-      "titulo": "Eulen, condenada a contar en días laborales el permiso de cinco días por hospitalización de un familiar - Economist & Jurist",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNRTJuaV9rTThvTjk1WllmNDV3cnhja0Q4RE5PdUFCSUFhVG1EdjhkU2pXdm45MnBsd3J0eFJNZk12QTlDVmhTTEtvQXl4MzRoN2RzY0oyaDc3amotM3ZiSTh3SHRPRmV5U0hrcjAxUXdiTUZUaVhVYmRTeFZHMFYyU0lfSmRXTTNZM3ZSakhLcVpFemZCNTRiLVVTNEZXVnRtTkJmc3BuTVlwWGVIVnZla0lsYmpEQWFhcWVHNXdDN09kZ09vcEE5RTJRZ0FWU3pSZjZIdDVRTVI2SHZVXzNCOUZDN3RPT3V2bGtZVTN4d1E1eFpRSE0yTVJPT1NjZkczYmlrZEhSWWJaT1NXaFZHUEtSWlRxTEhL?oc=5",
-      "fecha": "10/12/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "Una arquitecta de Mercadona extrae 26.558 archivos secretos: el TSJ avala su despido, pero obliga a pagarle 29.509 euros de prima - El Confidencial",
+      "titulo": "El TSJ de Madrid avala el despido disciplinario de un celador por maltratar reiteradamente a un paciente psiquiátrico - Noticias Jurídicas",
       "temaId": "despido",
       "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOVN2Nlg2eF9TX18tdGt5WnMxREpEanpONW5VazBIWWk2V0QtOFlTNnpCMUdVNEVhUmNRVU9NYTNEdE00VUhkVjhnbko4eFNVWTA1bzNhZmcwelpPVWtLdDlQSUVPZzZvVnNlbVprWFN5Z2JqQjB4NzVSamM2ME5HQ1pTNXFFeXlzdnhKS0ZySk5reVlXOUR1aFB3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQWEd1NnJsTXFsSHpCQVl5MlhKSXhKNk1EamRnWngxeHpWWUNYRXlLRkFhMEVpOER1MXo3QlRZdG1qSXdmc1pjbTN4MWlFNzNBcDA2eFJRNTkzT1k1VFpMenA5S3VyWFlwVHpWS05TajFCQ1o3cUppWkJFbWZxUW9mVGNrNnB2ZnNTLXd2ZjNmSW15NkpGaU5JSGpGdjlyOWlZcUgtYjVJc0JLUEJmdUZSTjY2dzZ5b001aGlDRXhlREJ1WjBPTllPMDNUQWFKLWFwSF9ydmRQRGFIZVpvQzQ1bnVVLV9TOUd0Z05FMHFPdnVoSWV0aGF2QmIwbWRoRm40VjV1ZEluallqRkVTc2c?oc=5",
+      "fecha": "12/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "El TSJ de Cataluña declara improcedente el despido de una trabajadora que faltó al trabajo para eutanasiar a su perro - Confilegal",
+      "temaId": "despido",
+      "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNURWbVNMQk9FNHN3eWVSR1pBUHY4eFZON2FTLXY3R2VncEpXQTJ4dEtVZnoxc3ZraWZsdTlSbU9DMnJ6OFhseTdyUnJHNjlLQkUtWDJpdk5LSEszV08tR0luR1dCY04zMVQwSnEtWGVKUkxNREVuY0tJQjl3X3JFbGN4TTlIU2lnZmFoS29vMNIBlAFBVV95cUxOMW1ZNnBrQlgxSFBlUVV5cUF3M2x4QVB3X1NfblYxcjZfYjZMdWJEZERaYWRUTmNOUzdCcEQ3dktURDRldUUzSUtvS1VSanRFRUt6amZBX2NZc0lhMUwySU1fQmRrdzltcWdYaEU2MjI5N2M1bmV3bFFsQ194Z3Y4aFRyT3JkLTRvTnpWcGpQZDRwUzFC?oc=5",
+      "fecha": "14/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Fallece a los 89 años Joaquín Delgado García, magistrado jubilado del Supremo y ponente de la histórica sentencia de los GAL - Confilegal",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTDFxbkNIVURrV2RLQlVoSEFTcFZKQTFPQXg0ZFpveFdiVWdLWGt6bUtvVWk0WUpGNWhQUDlGNWtFZnFzNjRnVlhRSmpoS2VoMGtGOGFhQkg1TmJZajBEbzAzRW0xeU9YSEI5WW9SVTV1dFVQb3NONklHX0t4cy1UTlV1ZDB4aTRqRG5kRGFLSWQzaFJ2Z21sWkNqa9IBoAFBVV95cUxQNEVJYTJhc3lfd01naGdrOFlpc2J5aEstb3RMbUE1Y3AxNjFja2NpT1dMcWdNVzI4a1pHdlVtMWRFQV9saXhmZjk1d0FlVE9YTWIxLXpDLWI2bG85SmUxNFJOQWJQVktLTFBpRUUzWlpBVUhlMlJKNDVKZmJUZG5IRWNpa1JWRTQzUEoyNllPU3Z1dnJMNkppbXNfdW1EV3NJ?oc=5",
+      "fecha": "12/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Opinión | ¿Puede la UCO investigar a Pedro Sánchez sin autorización del Tribunal Supremo? - Confilegal",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSERudmpkN0w2ZDExYlBVZkNvb1dzX3lyZ0Z6OFRPamxWSDNmNm5lWFIxczBiNEpYZzdkeUZLTXpYcUVwMXk0SURjVzNaMXVoSmNIRnhUMmozSnVTam1CUVJxaHBEczJBd0FGZEhqNTNBY2Q4c3pvZWZMVlhuRkNCWUJmQ29GSHJ0NkppcTh1N3hJVl9zenBj0gGcAUFVX3lxTE5OQnAxWEJ3WkFCYkF3YmJOX19sY0Ywd004eDJZWjBzM05rV2ctYjl5eTQzdGJ4Mzl6bGZYTEUzRElFUlJGTkI3ekJfWDAxQm1VRFJiY3EwOHExb29RUFctYURmOXdJZUk2V2pvYS1vbGZDOUtjVXdxV1JDNnd2TEo5eWJteGJlQnA5M1dlWFBDN3o1OEdzaVFwVlNHQg?oc=5",
+      "fecha": "13/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "CCOO Aragón denuncia posibles deficiencias de seguridad en el accidente laboral del trabajador de la CHE - El Confidencial",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQajBPSmFzajMzZ01VYmZZSWZTbVhFSW5YMGtiR3hwWkZfaVZnam9nZmNmVFdGTkRsdks2SVh0Q1JpTm11TDNBZEh4MDJyVDNMVnJCdzAtcXU2OVFCSWJOM3prOUwzM25JRktETC02WUpzRjYxOWFYc1ltZTEySlAtOUFPVDV5NDJ4cmcyLUxMLTRwc2Zrd3FNLW02U0ZLX3o3MXM2czlGaWw?oc=5",
       "fecha": "11/12/2026"
     },
     {
       "referencia": "",
-      "titulo": "Belén Esteban sentencia la actitud de Cristina Porta con 'GH VIP 9', con dardo directo desde Telecinco - El Confidencial",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRTNRckM0aXhCZHR3ZmdJV3ZXRDY1MGs3Q2NsNjhZWDFsRTE1RFZTWnhMaGVDYmdVaVg0dWlFRUE2ZmdoTGx6YmtPUzQ4N29BcTZFM3pXaHM3RlZuZzJXdGNRcUJhenlKazBnOGtUc19vdlQ2UndKRUthUkRGZmRyMDhiRjVRWFE0Nl9NLS13VTNvakpBZF96M1JRTGh4TUxDSVZpMGxlTFp5Q3BJTjMwUnNLX2tJbDFzZklSUw?oc=5",
-      "fecha": "10/12/2026"
+      "titulo": "Si la empresa te traslada a otra ciudad, puedes irte con una indemnización de 20 días por año trabajado, lo confirma el art. 40 del Estatuto de los trabajadores - Expansión",
+      "temaId": "despido",
+      "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOeVRtUktHdWtyZXQyOGoyMHhTTFVha1ZwdEJSRDZwOFhOWFlybVBiMzZMTUktTWV5U1dyeEVzRVNnaG9iM3RvOXk1b0pvdEJMSWtlMWprVmFIV2QyZnhlWDNuR2JDNjdpbGZjOUs4N0pNVWpPb0JHVEYtX2FuUk15Q2tsalpfZlRLTVNqTndwUUVUNUhxeVZETHNXZGNiNHdZLWZrWmQ3YnpmRDVJZFpXVndxb3k3NnJhekJOeDd3SUFUSGNZTlFIMm5Lakx2M0FmRW41TkcteVRRa1AtUlFtZmdWS29QSFNZVGRuVkx6YlY5UUxyZEJ3b0czVzJKREha0gGAAkFVX3lxTE1zMm1WQ2JOY3JMZ1JLb3p2YlgxaU5Eb01pSU5aNTUycUFhTUFlSDNSMzU0c3pGQzhYRnBsdTZBSWx3Sm1kRDZGSjRhY2pkclBSRnF0bkRsZG5FT3p2anZWdlZuWE12aUk1UEJBdHRWZ1ZUSHF0dUlmaTRXTi1vTUpfbDRVOG5hbU8ydDRjNEZLWXRJSzNocjYyOE01YjdqeUFVOFR2WVZYTDlsMVhqbER3NWFzX0hSMGNfTXFKZUNLLWhjVmFQVDl5c3dKRlpWaHRia2ZaOEEzWE4ya2w5YnA2Y2ZrQ2lHdUlCSEF3R3h3cV9sUm80NUhWTGpKQ2hiM20?oc=5",
+      "fecha": "11/12/2026"
     },
     {
       "referencia": "",
-      "titulo": "El TSJ de Murcia reconoce la jubilación por incapacidad permanente a una profesora que sufrió una agresión de un alumno - Cartagena Actualidad",
+      "titulo": "Platos rotos en Sargadelos: el dueño dimite en plena guerra con Trabajo, pero sin soltar la empresa - El Confidencial",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMDJzZk13T1FRbXpObF9TZFc2RE5ROUsxZTZ6NHdMNWRHQlVkeS0wODZOeXRxMjJlN2FBcDRVTk5reUtWWVU2UFhES1djX1JDWGluWkhRTER4MXRreElacUxHX2xtNnpyTHNxc3k5VkRFS0dPcnZJaWJaLXBWZzJVSnM1S3VNQWpSbGhHdy1yYm1DQVl6Q1FTU1oyRkluUG0tNzluV0hZYXFodWtITkpiV1pmZw?oc=5",
+      "fecha": "12/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Un juzgado de lo social de Málaga restituye la incapacidad permanente absoluta a una profesora con secuelas de Covid-19 - MONCLOA.COM",
       "temaId": "ip_evi",
       "tema": "♿ Incapacidad Permanente, EVI y Reserva de Puesto",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMGdENVoxRHAwdVVLekNPMXhrZTNnSV8xWWNDV0lBMEtQNFFZcG1tdVh1UmZReVh2eGVNZU00WU9wRmpfWFpCQ2htblF4YURQc2l6blRSTWM0eUp4QTZWakMtOEpYUEdoend6TlZCVjVBdnJOQkg3RjBhdEJJbnRaRXlpamJ1X0tkdWdRX2g2OVl6VEVDb1hkT2xrS3BYcGhKV3VzdFhad0puNm52S3ZXWXY0bjdGaldJTnBnUUI5X3d2OGNRZFdYMkZrM01USHhHUzE1YVdsWGVnS2N0MF93S1NCbU1qb2NTVDNsRFZHa3ZfLU5BTlHSAfYBQVVfeXFMTzBnRDVaMURwMHVVS3pDTzF4a2UzZ0lfMVljQ1dJQTBLUDRRWXBtbXVYdVJmUXlYdnhlTWVNNFlPcEZqX1haQkNobW5ReGFEUHNpem5UUk1jNHlKeEE2VmpDLThKWFBHaHp3ek5WQlY1QXZyTkJIN0YwYXRCSW50WkV5aWpidV9LZHVnUV9oNjlZelRFQ29YZE9sa0twWHBoSld1c3RYWndKbjZudkt2V1l2NG43RmpXSU5wZ1FCOV93djhjUWRXWDJGazNNVEh4R1MxNWFXbFhlZ0tjdDBfd0tTQm1Nam9jU1QzbERWR2t2Xy1OQU5R?oc=5",
-      "fecha": "10/12/2026"
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZG5uNGVoY3diSU4tdHMwZUFjcjdtUEhkY3FCYUE2dHM4a1pUZ3h4MkhkUkRvQlFnS3Y0a3hFRXBZZVFEV3pBYVM3WTlkcVliUkQtdHFEOWZvTkNuVk5TcTJaLVZrN3ctX3l6LUlXS05JQnBpOWNWQ0ZtcXNuTUdfdzF1b3lEOHo2bndQbDlJcjNkdGJnbW1hNEs5bXFFdw?oc=5",
+      "fecha": "13/12/2026"
     },
     {
       "referencia": "",
-      "titulo": "El TSJ confirma que el permiso de cinco días por hospitalización de un familiar debe disfrutarse en días laborables - EL DECANO DE GUADALAJARA",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQZDFaWlBzRlVqYjZ0ekRoa0pFMVE5MXFwd3EwclBRRzZqQkxwS2k1VTBLQkRUNDN0SlpiS04tQWU5UXQwX1NvWW84dFZMd2NHTy1RczJOaENBTmViYXYtaGl4OXY4YXA2S2QwZmdpcFdFWFJ4OTlFd0JHMFE0bVNZZzMxY2UzQktIRk5Fa0lQZng2bWh6dXdFVjc4ZERkLUFZY3l6cFlpTk9zd2FHYnFWUzRKNHZFX1NFZXV5RDJwSGNLLURyeHRhb3VLNnQ2YV9xd09ibEJrYXFQcjRMUUE2Y1piR05xRmE4QUlLeXQ4dTYtdmlDQ1FFWjI3dlVUZGJIdE1iMWRVbUVBSVlScWRDYXFROFI?oc=5",
-      "fecha": "10/12/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "Los tribunales refuerzan las exigencias de audiencia previa y prueba en los despidos disciplinarios - Grant Thornton España",
+      "titulo": "Un Tribunal Superior confirma la nulidad del despido que llegó tres meses después de reclamar por burofax - Cuestiones Laborales",
       "temaId": "despido",
       "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQjVvdmdUWWRGeTk0WWtlNFhndlFGZEN2UjBKekRlYnVDdzlXRlBpcndnM2RmSUhOcDlIVWFJVUtBSU1Oa21ZcmhQWjg2TjhQeHVDRHNBYmNiQ3FyWi1qTXhuVjRPc1QzTUZEZjR2NDNpQkNPbENibnYwS2NPVi1TLWEyRVJ5TFB2dEtHazRDbTVGazFuTXBUajhYOHRwWXVjRV9iSlNMVXBGQnBzWEx6YnpGU29HV3hUWl9JUHlFNlNsa2w2dHg2amdsdEZvQ0Z3Q1FfU25wdGRXMXNJQ1dqTllmYw?oc=5",
-      "fecha": "10/12/2026"
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMzhyaTNrS3pROGNUa3lwQzZqTVVra0U2cDc0dUJuaUh0NUlaazlueUhGenVETlY4UXAtbkVwa1hiTW5KNmVMUG80RmFiNEdwaTU5M2xxa0VuVGR0RGhSZGVyLXJEZUQwbENtWjhwNjh3Z0FzalFuWEVMZzZHRW80RGFkSzNRVFFvX3hBN0lNdGRlQlpvTWFKX3pzbTJnWnJjcVBXWGNn?oc=5",
+      "fecha": "12/12/2026"
     },
     {
       "referencia": "",
-      "titulo": "LICENCIAS y PERMISOS: El TSJ CONDENA A EULEN - FeSMC - UGT",
+      "titulo": "El TSJ condena a Eulen por permiso de hospitalización familiar - La Tribuna de Guadalajara",
       "temaId": "general",
       "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUlhER2U5YTlTSXFSZDZQdnM5cFNaUW4xb3FMVW14X3lwQV9pRDdmNkx6WVlfY19KTnp2R25kbnBkLTVSV0xvR0Z1M3RkWkl0M3hhZWNHb256UmZkZkV3Q0Q1clJKbHFEN0FrTUthR3hLaGI3aUlhb2xPUlVIUTljLXVwcEt2QzNrQmdwcDRDem81dw?oc=5",
-      "fecha": "10/12/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "El TSJ de Baleares declara nulo el despido de una coordinadora de Mercadona acusada de 'falsa denuncia' de acoso - Economist & Jurist",
-      "temaId": "despido",
-      "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOUmV3RTJMRTBSSmdScWh4NTJzZ21oMUdwUXF0QjNOR1MwSWpsbHNURjhKbWhuN0VCNGVPMmgyOWktS190OHBybmQ4WGNLbmJGZjJaMXNmZlRnQ3A3QTdCWjlVcUZnYnYwTFczNzJQeUdpd28tMkcwVjdUQi1TdklHWmVhOS1XeGVZSkc0bE5VYkVoTkNSdmNGdEVuYnpSX0w0UmFEOWdfQm9rbXlVLUt5ZmdLZ3hJY19FZXAwMV9YUUdqMFJsb0EzNDZ2ZEVzWWNwN3I1a1VERnNoWE83Sk5yWHdZOTZzbHQ2RHhKSjVFSmVmcUphcXRET3pyWGhiQ1E0WHZ4OW5Ka3Y?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUHJmVEZkV0JwM3NGSDE5cnFGM0k3czczU0NWaVdta0dfM0FPR0pPWVlLNW9WV2JvLUVXb0NQRWZNUzR6V2pzTW01TVhqOEV0UFc0VUtlMUdWT3d6cXNtREVyNUJraVBsNzRhdUxaaWNlczBEQ3k5bkVoZVhqN1BXOUEwQXZrM05jOHpuOVRLU3llQXlvRk81UUtiRkVpQVJnVk54ZFBidDRIM1NnYWt5VTdyX1RrcXJoc1NjclJRb29jdmpVS1RWZTE4YWxGRmlHSlF5T0pKTXlLVHNxZlJ6RV9VOF9Ea28?oc=5",
       "fecha": "11/12/2026"
     },
     {
       "referencia": "",
-      "titulo": "El TSJ obliga a Eulen a contar en días laborables el permiso de cinco días por hospitalización en la central de Trillo - Liberal de Castilla",
+      "titulo": "La Audiencia Nacional suspende la retirada del monumento a Franco y da la razón al Ayuntamiento de Santa Cruz - El HuffPost",
       "temaId": "general",
       "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNR3d0Nk02aXJWd1lJOE9TeDN4dEM3VHJTMTZ4RC1vT1RTTW56OGhJbkZpcjRfT2xrS3hOYUVUcUIycXlCckg1MHRPLTJaQjV3RTBHREpwck5PbVhPQm9FWXBaYkV3RHhMdkk0LXV3cEVKclh4dERyYUxmRFpvQVJtVDdESXRGdUFxNzhxcVZQZHBmc1FiVERQNWFpN2R0VGZ3TXBseUtQak5xSmw4V3cyd1dEWWU0N3ptX2x3dFNIMm1nRDhpck9FS01ELUx2UjdpeDRJT3JaRy0yU3ZFNmZ1NmlLN0VqelFH?oc=5",
-      "fecha": "10/12/2026"
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMlIybDUtU3JWRThRUmYtWkVTdzJ0Ulh3eEdzM0ctc2dUUExmeVA4U1dHbWc1ZHcteC12aGhNYWVpQ0VCMER1b1lEeXVvTUVpYmU2bVJ2dktuOEV0aVVSRG9TWC1IWlhsWlh4c3JqZU9EZWcxV1NGR0N4U0YtZFN0ajlTaHFFdHBGUGpodURXWGJ1QU5XWTJ2dUFKVF9lOE9sNGJ1a3VXaVg3Qm1QbnpHVzd0VFJ5M0NXbWxaQktrbzh1R3JFYXNuRHFwcEk3b3NjRFlkeGs5U3R0ZmN0Y2ItdWJUT1dYRGdKbWtIcdIB7AFBVV95cUxOMlIybDUtU3JWRThRUmYtWkVTdzJ0Ulh3eEdzM0ctc2dUUExmeVA4U1dHbWc1ZHcteC12aGhNYWVpQ0VCMER1b1lEeXVvTUVpYmU2bVJ2dktuOEV0aVVSRG9TWC1IWlhsWlh4c3JqZU9EZWcxV1NGR0N4U0YtZFN0ajlTaHFFdHBGUGpodURXWGJ1QU5XWTJ2dUFKVF9lOE9sNGJ1a3VXaVg3Qm1QbnpHVzd0VFJ5M0NXbWxaQktrbzh1R3JFYXNuRHFwcEk3b3NjRFlkeGs5U3R0ZmN0Y2ItdWJUT1dYRGdKbWtIcQ?oc=5",
+      "fecha": "11/12/2026"
     },
     {
       "referencia": "",
-      "titulo": "Despido nulo y 50.000 euros de indemnización para un trabajador al que le exigían teletrabajar estando de baja al grito de \"los dueños somos nosotros\" y \"tu baja es tu problema\" - La Razón",
-      "temaId": "despido",
-      "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
-      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPNURXQVA2ZVVUSzBuS2FzREtqSUxOQXBoMTRWbXVIMkxMdGlGSFMtZ201ODBZRkNoMmxiQ0pSelItN2VXTlFLcV9JTy1NNUtvcEhHc1Fmd1FzbjFzVXUxYzBSbWYyeHh6ak92TkpDVTNmN2ZubDN3Q25MblBtcHZ1b1JSeWhxUUJWa3NybkV1bkh0LVZyWlZTeWNkMTV2RkNoSlZ6NDBJNHUtMnhncm1EQ2M4R2NwU1g4YXpzRjBYblk4RlhRRk9VZmdiQlJmV25fdmVEVDlHa1N0Nm5VM2lWb09OR3dXUWFTc0VoaGtYRE9mRndHbmtCUlVRZlBkVjcwMmhkZU04MUNnYjYtZTQ0NllPVC1rcC02TGFvNU5qX253dzluV2Y1U1dJS0ZhWmRwNEdCOHdSNl9zam5zY2lUUW5SQmlVVE5HUy1VUGlQN1ZiMG9HaktKRjVFb0FNVDVs0gH0AkFVX3lxTE5LR0tFU0NzU3hSeWJvOFhPN1ZicG5kby1kX05IbFRXeFZkVGJ0TS1La3RRZHhhV3dzQ3BhdldWUW9WQ2piTm14TjNya3VyNEVvZk96MG1Ca3NUaGhtUlVUNktWOHVSZk1hLXVfNFpWV1RDakx4N0FBLXlibmt2Yk5QZWcxSWQ0YjYxal9zSThUbnY4aDE0bmhFZTBPa3JTZ2MyQTVGX0R3X2ZOWjdlVnZKMFNlV0tSRjZNclhQQ05mc1FxYzU0T0l2bDdTdzBaQWRPeXI2MXlLaWhIVmpJZnVxZHk4eXd0bm9aUWk5TVRZNFB0XzczdnE5U2pFUDlReWh3ZXFjYnlkZS1WRGJrUlZsNnVoajI2bFFCXzRsdGZyNlp4NEZWSmNFZHctaGRMR2dCam9OTEh2REVJSVl1NV9IV08wRHI5YlBwenRlZ0prSjFFeEhKQkVVTndweEtwcTdJUkZaVWxWYy1qSzNfdHFObjBKRw?oc=5",
-      "fecha": "10/12/2026"
+      "titulo": "Acuerdos pactados en un ERE: se impugnan mientras estén vigentes, sin plazo de 20 días - Cuestiones Laborales",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX0t0TlRRLVY2S1U3eTdsMlFERS1kR3FQZkdUN3hKZVpOOWVUVC12Sl9rWGphb2s5WW9yS0NSTDdsVTFCZ09GdUxLRmZFdFJmSVBSc3Z4dmpzeWlNRVQwYnhqT1A0OTRtdjlVMjZNVDVXRWN4Y1lEZzdWNTFjUlBHSDlEaXAwcE9ybkZIQWU4MTFENzk2SVZPSmdDbFM1WWVqYms0?oc=5",
+      "fecha": "13/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "[Blog Ignasi Beltrán] Alucinaciones artificiales (y humanas)",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "url": "https://ignasibeltran.com/2026/12/12/alucinaciones-artificiales-y-humanas/",
+      "fecha": "12/12/2026"
     }
   ],
   "sintesisIA": ""
