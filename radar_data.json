@@ -1,58 +1,136 @@
 {
-  "actualizado": "2026-12-16T07:32:29.400Z",
-  "fechaLegible": "16/12/2026",
+  "actualizado": "2026-12-17T07:34:17.871Z",
+  "fechaLegible": "17/12/2026",
   "boe": [
     {
-      "id": "BOE-A-2026-26373",
-      "referencia": "BOE-A-2026-26373",
-      "titulo": "Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.",
-      "temaId": "jubilacion_ss",
-      "tema": "🏛️ Jubilación Parcial, Cotización y Seguridad Social",
-      "fecha": "16/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373"
+      "id": "BOE-A-2026-26428",
+      "referencia": "BOE-A-2026-26428",
+      "titulo": "Resolución 430/38486/2026, de 4 de diciembre, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, como personal laboral fijo en los grupos profesionales M1, E2 y E1, sujetos al IV Convenio colectivo único para el personal laboral de la Administración General del Estado.",
+      "temaId": "convenios_salario",
+      "tema": "📑 Convenios Colectivos, Subrogación y Salarios",
+      "fecha": "17/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26428"
+    },
+    {
+      "id": "BOE-A-2026-26432",
+      "referencia": "BOE-A-2026-26432",
+      "titulo": "Resolución de 24 de noviembre de 2026, del Ayuntamiento de Bárcena de Cicero (Cantabria), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "17/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26432"
+    },
+    {
+      "id": "BOE-A-2026-26433",
+      "referencia": "BOE-A-2026-26433",
+      "titulo": "Resolución de 9 de diciembre de 2026, del Consorcio para la Gestión de Servicios Medioambientales de la Diputación de Badajoz, referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "17/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26433"
+    },
+    {
+      "id": "BOE-A-2026-26434",
+      "referencia": "BOE-A-2026-26434",
+      "titulo": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Cuenca, referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "17/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26434"
+    },
+    {
+      "id": "BOE-A-2026-26435",
+      "referencia": "BOE-A-2026-26435",
+      "titulo": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Albacete, referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "17/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26435"
+    },
+    {
+      "id": "BOE-A-2026-26459",
+      "referencia": "BOE-A-2026-26459",
+      "titulo": "Resolución de 27 de noviembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio con la Comunidad Foral de Navarra, para el funcionamiento por medios electrónicos del Registro de Convenios Colectivos, Acuerdos Colectivos de Trabajo y Planes de Igualdad, el Depósito de Estatutos de las Organizaciones Sindicales y Empresariales y el Registro de Empresas de Trabajo Temporal.",
+      "temaId": "adaptacion_conciliacion",
+      "tema": "🤝 Adaptación de Puesto, Conciliación y Permisos",
+      "fecha": "17/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26459"
+    },
+    {
+      "id": "BOE-A-2026-26460",
+      "referencia": "BOE-A-2026-26460",
+      "titulo": "Resolución de 25 de noviembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre el Instituto Nacional de Seguridad y Salud en el Trabajo O.A., M.P., y la Asociación Española de Normalización, en el ámbito del asesoramiento técnico para el desarrollo de la normalización a nivel nacional, europeo e internacional.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "17/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26460"
     }
   ],
   "noticiasRed": [],
   "jurisprudencia": [
     {
       "referencia": "",
-      "titulo": "La Audiencia Nacional condena al exministro del Interior Fernández Díaz a 12 años y 3 meses de prisión por la Operación Kitchen - Confilegal",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMVlNeWk5NGc2Y2RKSWxRQXpnS21nMm4wTjR3anhVTVlwZDdWclo1TkE4X1p5Sm5JVDNKdXRWNUdCeWgwcDBfY28tYXREVFJZSEdnakV1ODR3U0kwUm5BV0hRUVo0Z0xqMUQ3c2FheDZoSnc1c2Zzc0dBZHBUdGtmSmZ6NGpETFIycFpfdXR3aTVoemtJMU9kU25nTU1WMHPSAaQBQVVfeXFMT0hhZWdUN0ZydmJsdUNlck44b3E5aWQ3bHZ6U2hCcXhfamRxR2xxMnJuN2lITFlzSGJqTjFtVmRwZnk2TlNRR3pEVUZXUktRUi1CMGNzUFF3RlltUjZNNU5CODljd1RuY3drME01ODZaTkJuZmVkTzI5bmt6TEFVTjd0dlN5X3g5dnFQZ2x2eWM3NmdvNjNZaGRRMVNSdFB0V0kxblE?oc=5",
-      "fecha": "15/12/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "Sin juicio no hay absolución: la doctrina del TJUE que dejaría a Puigdemont expuesto a una euroorden si se revocara la amnistía - Confilegal",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWXdPVkkyaGhxbHFJS09pM05uOVlfZkVYT3JVMm56VGFuV2xQdDdJM2pPVG1wUnR1TjJzODJzS1RBbVlYYmF5eWh4OUx3a0NnZUZTWk1pVUJhRE1EX1pKQW5vbjUzaE5jQTR6MEM5WDJOREViX2F6dFNheTMxNkNPb2w5N03SAYoBQVVfeXFMTTBvLXljZVpkSWQ5LXFvMTRnbnEzR19EbVhlS2EzUU81MTdBSDhIeGxpU3JGZmprVTJ6c0hrajNhSDlBb2Jmb1BEMkQ4bUhiYkE0WnZQZlZKckNySjlONmdSbmo2b0hRU2h6M3NzeWtqMDZ1UXo4UjQ0Y2FEYWN4d2tpcVQwMFVEUGxB?oc=5",
-      "fecha": "14/12/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "El Compliance financiero ante las nuevas consideraciones del Tribunal Supremo - El Confidencial",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeTR4TC1aaksxQmotQ0FtTGtITXVqUlVXWEp3SDYzVnZVM3lueVNLQVNVZTJnNWs5N2NmT1AyUmF5Y0NRRk9IWlVCUVduOHZ4MHRnOHRtYjZNM3ZkTWlDVENyZWZTV29ZRHhsQVFhWVR2WVdTN0ZaSUhpSzJwYVZkQjBKaTBTMFlJVG5EbDJMbHVNWmZVZWtnM2dvcm1EVHBfVkNaYUI1ZkZfbER1VmM0dGJyNjZxdVh2N0EzMmRDaDJpYjRFazNMRV9pYlBDaXZ3RTg5YnVtR3c3RDZPaXc?oc=5",
+      "titulo": "El TSJ de Madrid avala el despido disciplinario de un celador por maltratar reiteradamente a un paciente psiquiátrico - Noticias Jurídicas",
+      "temaId": "despido",
+      "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQWEd1NnJsTXFsSHpCQVl5MlhKSXhKNk1EamRnWngxeHpWWUNYRXlLRkFhMEVpOER1MXo3QlRZdG1qSXdmc1pjbTN4MWlFNzNBcDA2eFJRNTkzT1k1VFpMenA5S3VyWFlwVHpWS05TajFCQ1o3cUppWkJFbWZxUW9mVGNrNnB2ZnNTLXd2ZjNmSW15NkpGaU5JSGpGdjlyOWlZcUgtYjVJc0JLUEJmdUZSTjY2dzZ5b001aGlDRXhlREJ1WjBPTllPMDNUQWFKLWFwSF9ydmRQRGFIZVpvQzQ1bnVVLV9TOUd0Z05FMHFPdnVoSWV0aGF2QmIwbWRoRm40VjV1ZEluallqRkVTc2c?oc=5",
       "fecha": "16/12/2026"
     },
     {
       "referencia": "",
-      "titulo": "El TSJ de Madrid declara improcedente el despido de un alto directivo de Acciona: deberá readmitirlo o indemnizarlo con 1,85 millones - Confilegal",
-      "temaId": "despido",
-      "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPckQzUmFMbnlESkR4SFR6dU9iZDdWUXdlUXY5UkFhaDE5V09PYko4dTZzYkpta1NVTGw2UUxIQlQtTXQzMWM1eUx4UXI0MlpKNW02dGc3MnVyZjZoZjNuT0kwRkREYXNpLUZUZ0NkTGYydUxtN0RPaUFvbS1oRHRuWEY2RFZ1aWZBTmhTYW1B0gGTAUFVX3lxTFBaSHhrWG84Q2N5a2ppdHdPaWtfU3pUQlAwVmR0YktGUTlDSFFXTE9RVS0yT0xKSUlFZ0lmc1lhSTNzZ3NZYk5tQ3pGWGx4Y2NzMDAwNFpVNW8yTjNwbXowVTBDdGxKajJsRFZ6TmF5OC1hODhTbEhfMkZiZzBGZEYyQkN5cUZJUnNBYUpJbFlsUG80Zw?oc=5",
+      "titulo": "Rafa Mir anuncia recurso al TS contra la sentencia que le condena a siete años de prisión por agresión sexual - El Confidencial",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVG5tQXR1akR2aVVRdVBDeC12cG9ncjEyQnNkRzE3dkdMOEJsbUhrUWk1ZjVwb3JFV3NxeTdPakp2YXVuOFc2aFdfSkJHQ1JRYi15UU5uV3hrY3N1bUJEcDgtSXFtODR6NzFiX3FaMk54Um1FNXZ5RGp0c05mdnFNZlE2Q09IN3NRQnI5dXJocHNQX0J1cDFwSHBIRQ?oc=5",
       "fecha": "16/12/2026"
     },
     {
       "referencia": "",
-      "titulo": "Audiencia previa al despido: lo que contestas puede beneficiar a la empresa - Cuestiones Laborales",
+      "titulo": "Ignacio de la Calzada, abogado laboralista, sobre la cesta de Navidad: «Si cotiza en tu nómina, vas a cobrar menos» - Expansión",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRmdHYVdJVkE3UjJnbmVCMEo0R3A4cjhXakhidjB1RTltcFJWcVVRZ0dLNzdNM2JzWEpJemxITEhVUlllTm9zYjdLNW9JWTdDLTRDZ0I2YWo5WlVSNDdaTU50RG8xc3o5ZEJiN0NiWkZTWnFtc3BLM2VVdnpqSm56Y1hRS2Rnekk3ekdqZVdabkl0YWhuVG13czlCSVV0dVlTWGdiNnptc013WDdWLUxybnBWVm5PTTkwcGp2TDBRWElWdnNjNm54Zi1WTEZsNWhVbjdsWWFR0gHWAUFVX3lxTE1GZ0dhV0lWQTdSMmduZUIwSjRHcDhyOFdqSGJ2MHVFOW1wUlZxVVFnR0s3N00zYnNYSkl6bEhMSFVSWWVOb3NiN0s1b0lZN0MtNENnQjZhajlaVVI0N1pNTnREbzFzejlkQmI3Q2JaRlNacW1zcEszZVV2empKbnpjWFFLZGd6STd6R2plV1puSXRhaG5UbXdzOUJJVXR1WVNYZ2I2em1zTXdYN1YtTHJucFZWbk9NOTBwanZMMFFYSVZ2c2M2bnhmLVZMRmw1aFVuN2xZYVE?oc=5",
+      "fecha": "16/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Cataluña refuerza la prevención laboral ante el calor extremo y las lluvias torrenciales - El Confidencial",
+      "temaId": "jubilacion_ss",
+      "tema": "🏛️ Jubilación Parcial, Cotización y Seguridad Social",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUE9TRFY5RkNMOGEzbzRzb0cyT0FOLUd0eUJLV0VLT0VXc0RuU242bjNCZ2x0eUxILTZFb2Q0OF9CaGM2cnNwYkY3Zkw2WTBDbVEtSXdsVUprOWZSWmREb0NLdEw4ZE9PaElhb0M3RmdIcmthT29TbjZZM0lmdld4MUFMZjlMNHlDZkoteVJmNGhqUQ?oc=5",
+      "fecha": "17/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Miguel Benito Barrionuevo, abogado laboralista: \"Cuidado con las cenas de empresa. Algunas acaban en despido\" - El Confidencial",
       "temaId": "despido",
       "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdlhIY0JfYlB1RTlvQ3R4S0pyeHVqN2tjNzY2Y0NWcnhjSGlsdWQ2dUZLT05CbzhTVmN0X0QxT1FZOXh3cmRNczlTTXRfaER2eDlpZEdNSExlS2tieGxyUWI4bHJhYkhoZ1ctZjg2MnJVeXhENWZvMVdWQjRtei16S1RPMG9tNTNyREtv?oc=5",
-      "fecha": "15/12/2026"
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcmM4NFg4ZU05TVBrUnhJanRVQ2pxbzZDNWxaVEJBZ3VZNmpWNndIY0lxVVZwdUR2T3JoQmpUT3ZGMi1pYnc0d1pEUURhSVdsdEdZLWx1b0l2SWVYcURQaEdNdlZvVlFqeERFVlZvN1VHYXpDQTZjS1ZRV0k4MUdtd0llLUNVZUJvNlhaWV83Y3pQRTUwWWFaQmRWSklHQzZnckc4WFFlVEF1SXBPcGtTaXJsaE9vSXVzelBQMzVMUGM?oc=5",
+      "fecha": "16/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "El sueño de Farah Diba antes de convertirse en emperatriz de Irán sus estudios y su futuro laboral - Vanitatis",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNlcteTNaeDBINXZJR3NBQ01Mbmh6YVlneVJ6WmFjZldYZTZyb285ZXlyYmxGR3QzS1VKYzU2WERzYjRFcWE3eEhjeTlYdlFmWExrWXZlV1k3aWdRa2cxQWhJN1ZtYTgxRVJFQTh5OUxlRk1RUTRNcUNpZmtCQTNFb0l6Mjd3aVVKakUxaDNDcmpEeDByZVhqU18wSFcwZ1VFek1oV1U2V1RkUThYMlNydE5mbV9KMmJWUGdvS3gxTm1wT2Nnd2hHbGhCYk44ZmlzaldVaFE1d1NLVlZNREZxOWZoQmlQSGFLMjFEQ0hqSkxrcjhRWmZleHJzcFV5Y09IQ0E?oc=5",
+      "fecha": "16/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Los trabajadores deben seguir cobrando el 100% de su salario aunque hayan superado los 545 días de baja si el convenio no fija un límite al complemento, según el Supremo - Noticias Trabajo",
+      "temaId": "it_545",
+      "tema": "🩺 Incapacidad Temporal, Altas Médicas y 545 Días",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNOTFxY08yOHhoMWZabHczV0tuODlVRXFuZDVNS19RU1F3eGtRYnZzcmduazlTcVFBLWNKQ3hXTFdnVnJUOWxMbUo0WkZpR2RiRUNaOXRHazl3cW5rdW5JaGJlSVRVS19wUmMzdllCb1dCeFAyVEYzcHBLaF90SnZwZFJ0OFc2bFVwTklpQXpGQzFSa2phMExyZ3FqazJ0Q0tkZ2o4bzYxd2ppSnlEZ3prY19nUDE3RWpheXlRQXllSk5nd3pvUTNJNElZYWxUUGZ0NW1QT3ZhNTVGS1hXOU96WlVIbk5YRGtIVW9Ya0thYy1ZU0Z6UlZubzJMZHBvNVpkMmFlbzMxbUNPSlppTU95a3A3Y2lLUVo1YWpueW1Ia3lIbXBORXYtREo4UC05QTNsVmdhSmNGSC1rNEwzSGVCWjhDXzNRZDhQQVHSAc8CQVVfeXFMTy00RThWUm5OVTk4QkFESlM5QzFFSDdPOTY1aU5JVlpMNW9SdjQyeWY3SEdFTEJlUzY2NnRXWEZfUWl6eTRXU3c4Wm5GWG9fSVMxWDh3Z3RBQ09rT0Y3OUlRRHRXcTRiOUNLeFRUNWFJay1RT1QtSWFtSTY4c0dOeFFidXRDQmVnRFNSbzY5TDR6eXUtRzZTQ3pmanRxb2RxR1BVTzBtUWFfNjZYckxFMWZSdExxcV82dF96X3V4dmlaYmRweXNfUnNjNUFEa0xGbkxMRWZKUzdyQ0g1Ry1xQWQ1T0d2VW1hczJPRHVYMklGRmpqYl9WcFFGQ0xuSE5HaGNLVzdhUnBZZEdma0lqUzBEeXZJUl9RbzVwOFd5SUpkQ05EVGZleFlBcVlNeVhqYjE1amJybV9JeWFpWTBCQnpGTEhUaWI3eXRTVG5fNE0?oc=5",
+      "fecha": "16/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "[Blog Ignasi Beltrán] ¿Deben hacerse ajustes razonables en la incapacidad permanente si, suspendida la relación ex art. 48.2 ET, la resolución del INSS se produce superados los 2 años? (STSJ Can\\LPA 10/12/26)",
+      "temaId": "ip_evi",
+      "tema": "♿ Incapacidad Permanente, EVI y Reserva de Puesto",
+      "url": "https://ignasibeltran.com/2026/12/17/deben-hacerse-ajustes-razonables-en-la-incapacidad-permanente-si-suspendida-la-relacion-ex-art-48-2-et-la-resolucion-del-inss-se-produce-superados-los-2-anos-stsj-canlpa-10-12-26/",
+      "fecha": "17/12/2026"
     },
     {
       "referencia": "",
@@ -61,14 +139,6 @@
       "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
       "url": "https://ignasibeltran.com/2026/12/16/procesos-de-estabilizacion-masivos-y-despido-colectivo/",
       "fecha": "16/12/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "[Blog Ignasi Beltrán] ¿El asunto Obadal reabre el debate de la indemnización complementaria a la legal tasada en el despido improcedente?",
-      "temaId": "despido",
-      "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
-      "url": "https://ignasibeltran.com/2026/12/15/el-asunto-obadal-reabre-el-debate-de-la-indemnizacion-complementaria-a-la-legal-tasada-en-el-despido-improcedente/",
-      "fecha": "15/12/2026"
     }
   ],
   "sintesisIA": ""
