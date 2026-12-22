@@ -1,165 +1,95 @@
 {
-  "actualizado": "2026-12-21T07:53:01.008Z",
-  "fechaLegible": "21/12/2026",
+  "actualizado": "2026-12-22T07:40:36.819Z",
+  "fechaLegible": "22/12/2026",
   "boe": [
     {
-      "id": "BOE-A-2026-26663",
-      "referencia": "BOE-A-2026-26663",
-      "titulo": "Acuerdo de 15 de diciembre de 2026, del Pleno del Consejo General del Poder Judicial, por el que se designan los Magistrados y las Magistradas del Tribunal Supremo que han de integrar en el año 2027 la Sala de Conflictos de Jurisdicción prevista en los artículos 39 y 40 de la Ley Orgánica del Poder Judicial.",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "21/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26663"
-    },
-    {
-      "id": "BOE-A-2026-26665",
-      "referencia": "BOE-A-2026-26665",
-      "titulo": "Acuerdo de 15 de diciembre de 2026, del Pleno del Consejo General del Poder Judicial, por el que se publica la designación efectuada por la Sala de Gobierno del Tribunal Supremo de los Magistrados y las Magistradas del Alto Tribunal que han de constituir en el año 2027 la Sala Especial de Conflictos de Competencia entre juzgados y tribunales de distinto orden jurisdiccional, prevista en el artículo 42 de la Ley Orgánica del Poder Judicial.",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "21/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26665"
-    },
-    {
-      "id": "BOE-A-2026-26696",
-      "referencia": "BOE-A-2026-26696",
-      "titulo": "Resolución de 11 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala de Titulados Superiores del Instituto Nacional de Seguridad e Higiene en el Trabajo.",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "21/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26696"
-    },
-    {
-      "id": "BOE-A-2026-26701",
-      "referencia": "BOE-A-2026-26701",
-      "titulo": "Resolución de 15 de diciembre de 2026, de la Consejería de Hacienda, Justicia y Asuntos Europeos, por la que se convoca la provisión, por el sistema de libre de designación, de puesto de trabajo en el Instituto de Medicina Legal y Ciencias Forenses del Principado de Asturias.",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "21/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26701"
-    },
-    {
-      "id": "BOE-A-2026-26702",
-      "referencia": "BOE-A-2026-26702",
-      "titulo": "Resolución de 27 de noviembre de 2026, de la Diputación Provincial de Badajoz, referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "21/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26702"
-    },
-    {
-      "id": "BOE-A-2026-26703",
-      "referencia": "BOE-A-2026-26703",
-      "titulo": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de Palma (Illes Balears), referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "21/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26703"
-    },
-    {
-      "id": "BOE-A-2026-26704",
-      "referencia": "BOE-A-2026-26704",
-      "titulo": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de Don Benito (Badajoz), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "21/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26704"
-    },
-    {
-      "id": "BOE-A-2026-26737",
-      "referencia": "BOE-A-2026-26737",
-      "titulo": "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se publica la Adenda de prórroga del Convenio entre la Tesorería General de la Seguridad Social y el Organismo Autónomo Organismo Estatal Inspección de Trabajo y Seguridad Social, por el que se fija el marco de relaciones para intensificar y hacer más eficaz la colaboración recíproca.",
+      "id": "BOE-A-2026-26805",
+      "referencia": "BOE-A-2026-26805",
+      "titulo": "Resolución 430/38489/2026, de 11 de diciembre, de la Subsecretaría, por la que se publica la relación de personas aprobadas en el proceso selectivo de ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo, en plazas de las categorías de Ingeniero/a Superior, Técnico/a Titulado Superior, Ingeniero/a Técnico, Técnico/a Titulado Medio, Cocinero/a, Delineante, Técnico/a Especialista de Sistemas y Tecnologías de la Información, Técnico/a Nivel Intermedio Prevención Riesgos Laborales, Técnico/a Superior Oficios y Titulado/a Administrativo Administración Sanitaria, en la Red Sanitaria Militar, convocado por Resolución 430/38551/2025, de 9 de diciembre.",
       "temaId": "jubilacion_ss",
       "tema": "🏛️ Jubilación Parcial, Cotización y Seguridad Social",
-      "fecha": "21/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26737"
+      "fecha": "22/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26805"
     },
     {
-      "id": "BOE-A-2026-26753",
-      "referencia": "BOE-A-2026-26753",
-      "titulo": "Resolución de 14 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría General de Instituciones Penitenciarias y la Asociación Aspaym Balears, para el cumplimiento de la pena de trabajo en beneficio de la comunidad.",
+      "id": "BOE-A-2026-26817",
+      "referencia": "BOE-A-2026-26817",
+      "titulo": "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Sant Cugat del Vallès (Barcelona), referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
       "temaId": "general",
       "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "21/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26753"
+      "fecha": "22/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26817"
     },
     {
-      "id": "BOE-A-2026-26782",
-      "referencia": "BOE-A-2026-26782",
-      "titulo": "Sala Segunda. Sentencia 75/2026, de 16 de noviembre de 2026. Recurso de amparo 359-2023. Promovido por don Rubén Rodríguez Ortiz en relación con las sentencias de las salas de lo penal del Tribunal Supremo, el Tribunal Superior de Justicia y la Audiencia Provincial de Navarra, que le condenaron por varios delitos. Supuesta vulneración de los derechos a la intimidad, a la presunción de inocencia, a un proceso con todas las garantías y al juez imparcial: desconexión de la antijuridicidad de la prueba -acceso a los dispositivos de almacenamiento masivo de información- obtenida con vulneración del derecho a la intimidad al prestar consentimiento el investigado ante el juez de instrucción y con asistencia letrada; garantía de la imparcialidad judicial respetada por el tribunal que inicialmente había conocido del recurso de apelación sin tomar posición sobre el contenido y la prueba incriminatoria. Voto particular.",
+      "id": "BOE-A-2026-26818",
+      "referencia": "BOE-A-2026-26818",
+      "titulo": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Alcobendas (Madrid), referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
       "temaId": "general",
       "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "21/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26782"
+      "fecha": "22/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26818"
     },
     {
-      "id": "BOE-A-2026-26783",
-      "referencia": "BOE-A-2026-26783",
-      "titulo": "Pleno. Sentencia 76/2026, de 18 de noviembre de 2026. Recurso de inconstitucionalidad 4266-2026. Interpuesto por el Defensor del Pueblo respecto del artículo único de la Ley de la Asamblea Regional de Murcia 1/2026, de 2 de marzo, de modificación de la Ley 6/1995, de 21 de abril, de modificación de los límites del Parque Regional de Sierra Espuña. Competencias sobre medio ambiente y espacios naturales protegidos: nulidad de la modificación autonómica de la delimitación territorial de un espacio protegido llevada a cabo incumpliendo los requisitos establecidos en la normativa básica estatal, pues no está justificada por los cambios provocados por la evolución natural de ese espacio protegido, ni avalada por los preceptivos informes de carácter técnico o científico.",
-      "temaId": "despido",
-      "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
-      "fecha": "21/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26783"
-    },
-    {
-      "id": "BOE-A-2026-26784",
-      "referencia": "BOE-A-2026-26784",
-      "titulo": "Pleno. Sentencia 77/2026, de 19 de noviembre de 2026. Recurso de amparo 7286-2023. Promovido por don Alfonso Loaiza Pérez en relación con las sentencias de la Audiencia Provincial de Madrid y de un juzgado de lo penal de su capital que le condenaron por un delito de injurias graves a la Policía Municipal de Madrid. Vulneración del derecho a la libertad de expresión: condena penal pronunciada sin ponderar la débil protección penal de las instituciones frente a las injurias en temas propios del debate político y la irrelevancia del criterio de veracidad para valorar el ámbito de lo protegido en cuestiones de opinión y expresión del pensamiento. Votos particulares.",
+      "id": "BOE-A-2026-26819",
+      "referencia": "BOE-A-2026-26819",
+      "titulo": "Resolución de 16 de diciembre de 2026, del Ayuntamiento de Las Gabias (Granada), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
       "temaId": "general",
       "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "21/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26784"
+      "fecha": "22/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26819"
+    },
+    {
+      "id": "BOE-A-2026-26820",
+      "referencia": "BOE-A-2026-26820",
+      "titulo": "Resolución de 16 de diciembre de 2026, del Ayuntamiento de Boadilla del Monte (Madrid), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "22/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26820"
+    },
+    {
+      "id": "BOE-A-2026-26911",
+      "referencia": "BOE-A-2026-26911",
+      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Máster Universitario en Psicología del Trabajo y Recursos Humanos.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "22/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26911"
     }
   ],
   "noticiasRed": [
     {
       "referencia": "Noticias RED",
-      "titulo": "Regularización de cuotas de autónomos de 2025: inicio en enero - Diario AyE",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONnlSSk1IaVVRWXEyMmRIR3h6ZFpTeGdiWWc1ajZXOXhJZ2s0WXBvUmE3eFNQY1RiZEwxbUFNM2NMOHlvOFhUbDhkckNRdkhXa3ZDNTZZM2RqN1lHUW5vano1anVfUkx2YV8xTGpDaUxIN09JSlozUjgwVDdnTVVmdFlEeWxGRlRhVWtaT0pMdWw1T0FHVTlxQUdrYkxFbUxxVkFiU2dxNDZOWlJUNEJnVVF4MDhLTlZTdUplZDE2Q2dRZjNIZjJxOF9ZMFVKM3BNek5RTzhabHFEZnNHUFFDaFFENTBLajVORU12VUl4M3FlV2lIU2s2aF9KNTjSAYICQVVfeXFMTWdGVXZQWTZ5YU9sam9KXzVtaFoybUlaMWRlOHMzclhULTJLVFJFREdZY3dFSlFFNTZlY0xLOXZTOUlodFNBS256WGNEWGxQbGNfUFNlSUlJaU0yTUVQVjNGUlNRR3I4TjNBOHloSmZaQ3RXazNobFFfM0lWbW1vUXNlOFRoU2lxN0lYUXoyVU50eEpsTllaWXVTRkpPVzFfVnFfLVo5UGNlQWg0Nzl4aDNrLWVZTUtUcTRWeGttZjE0a0k5QlllbHloUUxlOFNCc2tGNEk2OG9rUzVnX0ttcnBwSW83N2EwTUlSQzI2TGc5UUhFRTRsd0FzZW85WW5TeFpR?oc=5",
+      "titulo": "Clubes deportivos: la bonificación del 100 % llega al deporte adaptado sin límite de edad - Cuestiones Laborales",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDFOdWpuWkE4X2thc0w0TUpVY3NMei13NVkxNmtmMXM2WFF6MUxGV1AwSGh0ZE5VQjZrY1RYNlNIWlZwaEhjQUVLdDN1ZlZVUkFZRmNINmR6dlpaMTVfQ2N5Wnl2Mlk4ZWhSUHM1QkpveVNoblRZMzMtdEt0Zjc2Q01sUTVvbU5HR05VSWJkQ1hDTmVBYjN1aU9hTVQ?oc=5",
       "origen": "TGSS / RED",
-      "fecha": "19/12/2026"
+      "fecha": "21/12/2026"
     }
   ],
   "jurisprudencia": [
     {
       "referencia": "",
-      "titulo": "La justicia avala el despido de una empleada de Mercadona por cortar jamón sin el peto de malla obligatorio - Economist & Jurist",
+      "titulo": "De 688 a 12.500 euros de indemnización: una limpiadora gana la batalla judicial tras el cierre de su empresa - Confilegal",
       "temaId": "despido",
       "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObHNnVm56R1FOLTVrdmwyYnlLTThINzhRME1LTUJZWlBGd1Z4aVJFWENpQzE5VkFwZHhlOEtnU2JyVTdEcXh4bHI1MlpORWJjUEhVYUtMeUNuc0RSZXhVUE5zLVFkcmdVTGVBalI1VkI2Mzctd2IwNktuMWs0V0FjV3RWa24yMm1JQ2h5RFJsWXdnNHktell2N2g3UW9GelZrTzBfNERWcV9tSTZCRHdCTUFZNVZ0VkNhNFBlWGZ4b0NWQjhSaUVPRFVZTWpIeWxSUklEYWdQRjl0MU51UGV5U3cwZnNraG9kdC1FOTVBTkY4ZjZvNWhKVkNSWFloeUpPYXlYVQ?oc=5",
-      "fecha": "18/12/2026"
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd0UxakIzUWt0dzVxV09kczdZeXh5QVJWbHZ0aTg5dVZOWGFxNllEalNseTJTWXpvbWNFNk5WOUlFYzZ4RDZELU01S1lWaEJESlNJaVJiSDFVTXpzeWNDdUxzbmFBRm9veDlKX24xNXVNX2FjOUZtQWJqX3g4SVlneV9KclhCX3ZiX3VPRHlWRGphdV9xRDJHeFRyS1ZsREVyVkHSAacBQVVfeXFMUE5IU2VfZmd5M3lhTWZOc0xGZkYzTmZXZWxHRXRFanB1RGlDdmtnYlFKM29wRkhyd0VJQmEzc1RTeVVMUzVqQjVHTFZzbjdQV2FRdlNWU2dPSFVTa00zQXlKbWNBYUU5VWdpajl6WkZ6Y1hnMktzMG5xQzdGSjNVcjBVU0ZYYUgtSlhKMkJ5dGVPcDdyWGVtd1lnaGRjU1JmMjZSRHR3N2M?oc=5",
+      "fecha": "22/12/2026"
     },
     {
       "referencia": "",
-      "titulo": "La besó y la despidió el mismo día en el trabajo: violencia sexual y despido nulo - Confilegal",
-      "temaId": "despido",
-      "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZC1MazRKOVlWVzBNU2tlT1d3Sjk2R2tleU9JOWIxaE1jU2NtbWFSNVpZTjBfaXNObTRYTC1hd2xSVDNaXzZ3OEZEclVIeERXSVdZTHlyQS1qVlNfNklxU2tVNXc0bl9FZmZ2b2hvN2xvU2EycTNHckpicl9JLUt5M0dnZGhGNFNOY2dpSjhscDhhYlBtQ0NNd1ZtQXNnZDNzQjJoM215UV9wVVJPdFdOZDhkNNIBuAFBVV95cUxPczdOMFBPcUtrZVB1ZXl3M2R5aDZwRVp2VDZHWmtQWm1MbzJuVURsblJmUHBWdEtXTXNMRVFzRmJEdWhCbHdvNnJIRGdqdndwa2Q1RGZDS3czaFZnQS1wUmh6SWVrd0hPRkt1VWhuTW8xSFU0Tm5Bc3NYa1hJT1I0cjJiNmEzRENPazdkMUlsRURIV2dhSkc1REZDTkdnS2tsVDl5em1sNVZJYnVTeE91R3pNMldGWTF4?oc=5",
-      "fecha": "19/12/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "El caso de Mutua Universal: 11.876 euros de indemnización por echarse atrás en una contratación - Confilegal",
-      "temaId": "it_545",
-      "tema": "🩺 Incapacidad Temporal, Altas Médicas y 545 Días",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM1hJS095cXBFclpTRTFJWXp1RkRKWFl1Q2dqMEZlMzViT0FBNlBLMWRxYWlSdUdraXZsWXdmcHdBVlBibTNzSTlxS2VBaWZvUzl4dm9vTFg1Uy0xTUQ1ZHNVelRxYVRpRFBjaFpCTWVqNEQ3VFJsVGN4MVhFRlo2NlJQZVZkOGlvSWVGRF9XSXJwNC1wa2pKMWMtUG51Z9IBowFBVV95cUxQUHdyY09YdUxmb3FIclpCQmwxZDNUeW5hY0R1NzJ4bjBqZkZhSTN6UFNSVDFLZkhCOGNrNVg3LS1OcjdNSXo1d1czQ2IyT25iMzcxVXF0V0M1eW1uTmNJQ0xMS1MyTnAzUHNBMGtXNWR3a29Xd0pvc29MQWJSVl82NXFOMnFocDBmeGlpQ1I5WUJSd05KbjBQMlM5RDJwZjlKWi1z?oc=5",
-      "fecha": "20/12/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "Últimas noticias sobre precontrato laboral - Confilegal",
+      "titulo": "Una operación en Zamora de trata de explotación laboral de nepalíes desvela una red de conexiones en Europa - El Confidencial",
       "temaId": "general",
       "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RUk9JdjViVTh1TUFUeExJUVVOOFF1Y0tDc0hkbVY5WHM0ZFNrTi1vY2RhSDFZV2hGeXFzcHVtRFNVUzdDVlR3UG5yNXNGS3FPTDY1eUVwSXVFWWNLSTMtbG1hLVI?oc=5",
-      "fecha": "20/12/2026"
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNbWNvaVlDanpZMjVtMVUxRjhOMVBIdjczQkZhQ3ZJV19VWm8wak9HS0RPZlhlRDZCcTdOaWk3Ri1jVjV6X1NwLTZqMURQUXk2WnhGX1JuZG9XRllEN2xOc3VPRGNMaGhsenhIWjNuckFRMHZ1eDRqeWFCa0o4QXozTzJ3c09RQjNEazhBWUlvdnY2SWdMbGhfb2pUb3N6aG1VR19tU201U0M1SXB3NGRxcTNDd2FYRk9uY0hXU0JZQkRfRHEzOXYzcll1UXIzWE9WSHoyb3d1bGk3NWNuVXdPdnFCRnlWdm5DUXc2V0VuVWhlWlg3N3FJZG0xRG0zOFZNeGZMdlZMQUx6V0NFMlE?oc=5",
+      "fecha": "22/12/2026"
     },
     {
       "referencia": "",
-      "titulo": "La empresa cierra sin pagar las nóminas ni la indemnización: el Estatuto de los Trabajadores obliga al Fogasa a pagarlas, con estos límites - Expansión",
-      "temaId": "despido",
-      "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMUNVNXNhaGlLOFFDbmhIT2xyMzQ1OTk1eXBESjRhTUkyRWNyQUgzQ01vM2EtQ3o1ZllxdDVfbkZGZmx6aDQxLVJOYnRxYzliZXVjaE5NeUJQNWlLU0dGWU1ZelRtOXgzY0RvQjhkc2EydUI2UzloQmlpUTVNRG5WcVV2YkhmUXVZUkpNNHU1R0NjLVJDcWVlWS1qbGg4NDNoZWZ6V3BlSFBCbGktakR0MmM1Nkx3eGstbVpMcVdpQ2Z2dFlMNkdzQU9BLVBHWDZtTDdJM3E5QURkUEMtODV6cDhXZ09JZjlWalHSAeoBQVVfeXFMTzFDVTVzYWhpSzhRQ25oSE9scjM0NTk5NXlwREo0YU1JMkVjckFIM0NNbzNhLUN6NWZZcXQ1X25GRmZsemg0MS1STmJ0cWM5YmV1Y2hOTXlCUDVpS1NHRllNWXpUbTl4M2NEb0I4ZHNhMnVCNlM5aEJpaVE1TURuVnFVdmJIZlF1WVJKTTR1NUdDYy1SQ3FlZVktamxoODQzaGVmeldwZUhQQmxpLWpEdDJjNTZMd3hrLW1aTHFXaUNmdnRZTDZHc0FPQS1QR1g2bUw3STNxOUFEZFBDLTg1enA4V2dPSWY5VmpR?oc=5",
-      "fecha": "19/12/2026"
+      "titulo": "Baraka y la Asociación No Abuso recurren ante el TS la sentencia que anula los derechos de reversión de Madrid Nuevo Norte - El Confidencial",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZUdRRUhVYzZkVXhnR0pRV3c4Y0lEYV9RTmF5ZGU0LWNpUVRHYjR3RUVjVVpYenVBak5wbVZpaUFHVkpjV1ZyUzlSZERXekNKWWtnbXlvZlBhQ0Y0em00N2hRVVBVYjlRQ2FnMDM0WkVfMTJVU0o3U2h5U3ZHRnNLbFplclp3T2drSjlxM3c5Q1RXbkFpUWJCVEotNEdQak42a0xRZmthTC04dUpGc2FKREF3V29ZUQ?oc=5",
+      "fecha": "21/12/2026"
     },
     {
       "referencia": "",
@@ -171,27 +101,11 @@
     },
     {
       "referencia": "",
-      "titulo": "Elisa T. Cardona, abogada laboralista: \"Nunca interrumpas a otra persona o gesticules de forma exagerada en un juicio\" - El Confidencial",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaUMzdnJmZWV1LXo5MGJURjJZV3lxcU0zVjlYTXpMSVdQX3ZYdVRLSjlEa3cxeHdpMnhqOUtqUmU5YWZ1ZHhWWnV3NFQzYnc5UjVvQzFTaFpBV2NyaXZUcUg5YUJQVUpnUF82b2FQeWtuWW44QnctTGJSMGlpYXlzMGpBd3FqNmZzc0Z4MnZoNG1tZ1JtUG9LV3V1SWIzUVVBNkRGQ1hnaTltR1R3aWFrSldrZzJzZ2FjLUp5QzFKeEtJYlpxMTczQmx3eDMtNlpjSVBNNEZaX0c?oc=5",
-      "fecha": "20/12/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "El Tribunal Supremo fija que las comisiones paritarias y las conciliaciones consumen el crédito horario sindical - www.moncloa.com",
-      "temaId": "adaptacion_conciliacion",
-      "tema": "🤝 Adaptación de Puesto, Conciliación y Permisos",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMWltbHYwSGVRczZvamFqX0NUSmJSYmUzcy1KX2xCWTNOaWtOZUVTbkdKQktqcHV2QmRFdGVsWTB4M1Jab3lRcjhkbkJKQVdVSWM5dzlwNDNvTmp5OTZxNnJfcHlRNl91YmFDRVA3XzBrWVpjNWVUelAxdGdlLThPazNMNFJrTEE5NFZBTUln?oc=5",
-      "fecha": "21/12/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "El Tribunal Constitucional celebrará deliberaciones plenarias en medio del juicio político contra el presidente del Tribunal Supremo - Agencia de Noticias Yonhap",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiMFA2UlRMNk5vUFVMekxrb0lONUl1STBKUDVtY21jN3hvQVZnWHpBOHlMaFlGT1h1OWNaeTJTZjJBV3lGNDNWZnYwNnJaaUpyQmZQdnRmX29OUQ?oc=5",
-      "fecha": "21/12/2026"
+      "titulo": "Los tribunales refuerzan las exigencias de audiencia previa y la importancia de la prueba en los despidos disciplinarios - Diario Jurídico",
+      "temaId": "despido",
+      "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMmpGUUlhNWQyMUlvV2k1VW9tbEVzWF92T1JiSG1ReTExWFh2SnhrYUV4ZXk2SnFXOUFjeUdsS0xmdVRuYUlPeTRVY1RwWUozdlhtUEZqVG9YTXhiVTNER3JibjUtcFVPZ21xZThzLVZrSFlvVWhlT0R4SE5wMFppV25HYWl4ZmFhVDRPa0MwQy1CcUtaeG9yNExFZHhvRlFVX2d2N1pGWnF1NGJUWHR0NkZ6MTIxdXJUbWhMb0p6eGRoaDNxVjVRWFJKd1ZranZFSXd0enhDZE1sTlU4c0JqLTZ3S1pOLUE?oc=5",
+      "fecha": "22/12/2026"
     }
   ],
   "sintesisIA": ""
