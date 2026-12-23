@@ -1,69 +1,112 @@
 {
-  "actualizado": "2026-12-22T07:40:36.819Z",
-  "fechaLegible": "22/12/2026",
+  "actualizado": "2026-12-23T07:40:55.106Z",
+  "fechaLegible": "23/12/2026",
   "boe": [
     {
-      "id": "BOE-A-2026-26805",
-      "referencia": "BOE-A-2026-26805",
-      "titulo": "Resolución 430/38489/2026, de 11 de diciembre, de la Subsecretaría, por la que se publica la relación de personas aprobadas en el proceso selectivo de ingreso, por el sistema general de acceso libre, a la condición de personal estatutario fijo, en plazas de las categorías de Ingeniero/a Superior, Técnico/a Titulado Superior, Ingeniero/a Técnico, Técnico/a Titulado Medio, Cocinero/a, Delineante, Técnico/a Especialista de Sistemas y Tecnologías de la Información, Técnico/a Nivel Intermedio Prevención Riesgos Laborales, Técnico/a Superior Oficios y Titulado/a Administrativo Administración Sanitaria, en la Red Sanitaria Militar, convocado por Resolución 430/38551/2025, de 9 de diciembre.",
+      "id": "BOE-A-2026-26953",
+      "referencia": "BOE-A-2026-26953",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "23/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26953"
+    },
+    {
+      "id": "BOE-A-2026-26983",
+      "referencia": "BOE-A-2026-26983",
+      "titulo": "Resolución de 11 de diciembre de 2026, del Organismo Autónomo Mutualidad General Judicial, por la que se convocan Ayudas de los Programas del Plan de Atención Socio-Sanitaria para 2027.",
+      "temaId": "it_545",
+      "tema": "🩺 Incapacidad Temporal, Altas Médicas y 545 Días",
+      "fecha": "23/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26983"
+    },
+    {
+      "id": "BOE-A-2026-27015",
+      "referencia": "BOE-A-2026-27015",
+      "titulo": "Resolución 420/38492/2026, de 15 de diciembre, de la Secretaría General Técnica, por la que se publica la Adenda de modificación y prórroga del Convenio con Ingeniería de Sistemas para la Defensa de España, para la realización de acciones conjuntas que impulsen la incorporación al mundo laboral de personal militar de tropa y marinería que mantienen una relación de servicios de carácter temporal con las Fuerzas Armadas y de los reservistas de especial disponibilidad.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "23/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27015"
+    },
+    {
+      "id": "BOE-A-2026-27022",
+      "referencia": "BOE-A-2026-27022",
+      "titulo": "Real Decreto 1147/2026, de 22 de diciembre, por el que se revoca, a título póstumo, la Medalla al Mérito en el Trabajo, en su categoría de Oro, concedida a don Francisco Bastarreche y Díez de Bulnes.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "23/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27022"
+    },
+    {
+      "id": "BOE-A-2026-27023",
+      "referencia": "BOE-A-2026-27023",
+      "titulo": "Real Decreto 1148/2026, de 22 de diciembre, por el que se revoca, a título póstumo, la Medalla al Mérito en el Trabajo, en su categoría de Oro, concedida a don José Fariña Ferreño.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "23/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27023"
+    },
+    {
+      "id": "BOE-A-2026-27024",
+      "referencia": "BOE-A-2026-27024",
+      "titulo": "Real Decreto 1149/2026, de 22 de diciembre, por el que se revoca la Medalla al Mérito en el Trabajo, en su categoría de Oro, con carácter colectivo, concedida a la Organización Sindical del Movimiento.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "23/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27024"
+    },
+    {
+      "id": "BOE-A-2026-27025",
+      "referencia": "BOE-A-2026-27025",
+      "titulo": "Real Decreto 1150/2026, de 22 de diciembre, por el que se revoca, a título póstumo, la Medalla al Mérito en el Trabajo, en su categoría de Oro, concedida a don Pedro Barrié de la Maza.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "23/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27025"
+    },
+    {
+      "id": "BOE-A-2026-27026",
+      "referencia": "BOE-A-2026-27026",
+      "titulo": "Real Decreto 1151/2026, de 22 de diciembre, por el que se revoca, a título póstumo, la Medalla al Mérito en el Trabajo, en su categoría de Oro, concedida a don Esteban de Bilbao y Eguía.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "23/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27026"
+    },
+    {
+      "id": "BOE-A-2026-27027",
+      "referencia": "BOE-A-2026-27027",
+      "titulo": "Real Decreto 1152/2026, de 22 de diciembre, por el que se revoca, a título póstumo, la Medalla al Mérito en el Trabajo, en su categoría de Oro, concedida a doña Pilar Primo de Rivera y Sáenz de Heredia.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "23/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27027"
+    },
+    {
+      "id": "BOE-A-2026-27031",
+      "referencia": "BOE-A-2026-27031",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Secretaría de la Comisión de Prevención del Blanqueo de Capitales e Infracciones Monetarias, por la que se publica la sanción a Pfs Card Services Ireland Limited, S.E., por infracciones graves de la normativa sobre prevención del blanqueo de capitales.",
       "temaId": "jubilacion_ss",
       "tema": "🏛️ Jubilación Parcial, Cotización y Seguridad Social",
-      "fecha": "22/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26805"
-    },
-    {
-      "id": "BOE-A-2026-26817",
-      "referencia": "BOE-A-2026-26817",
-      "titulo": "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Sant Cugat del Vallès (Barcelona), referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "22/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26817"
-    },
-    {
-      "id": "BOE-A-2026-26818",
-      "referencia": "BOE-A-2026-26818",
-      "titulo": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Alcobendas (Madrid), referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "22/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26818"
-    },
-    {
-      "id": "BOE-A-2026-26819",
-      "referencia": "BOE-A-2026-26819",
-      "titulo": "Resolución de 16 de diciembre de 2026, del Ayuntamiento de Las Gabias (Granada), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "22/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26819"
-    },
-    {
-      "id": "BOE-A-2026-26820",
-      "referencia": "BOE-A-2026-26820",
-      "titulo": "Resolución de 16 de diciembre de 2026, del Ayuntamiento de Boadilla del Monte (Madrid), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "22/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26820"
-    },
-    {
-      "id": "BOE-A-2026-26911",
-      "referencia": "BOE-A-2026-26911",
-      "titulo": "Resolución de 30 de noviembre de 2026, de la Universidad Europea de Madrid, por la que se publica el plan de estudios de Máster Universitario en Psicología del Trabajo y Recursos Humanos.",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "22/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26911"
+      "fecha": "23/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27031"
     }
   ],
   "noticiasRed": [
     {
       "referencia": "Noticias RED",
-      "titulo": "Clubes deportivos: la bonificación del 100 % llega al deporte adaptado sin límite de edad - Cuestiones Laborales",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDFOdWpuWkE4X2thc0w0TUpVY3NMei13NVkxNmtmMXM2WFF6MUxGV1AwSGh0ZE5VQjZrY1RYNlNIWlZwaEhjQUVLdDN1ZlZVUkFZRmNINmR6dlpaMTVfQ2N5Wnl2Mlk4ZWhSUHM1QkpveVNoblRZMzMtdEt0Zjc2Q01sUTVvbU5HR05VSWJkQ1hDTmVBYjN1aU9hTVQ?oc=5",
+      "titulo": "La Seguridad Social empieza a ajustar cuentas con los autónomos: cómo saber si habrá que pagar más por las cotizaciones o se recibirá una devolución - Business Insider España",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVVFQODhDb1Nzbm5rcGpNM2NOU25IbTExR2pxYWdVSEhvTG1kME5OempuNUd0aU41ZW9TS0lCVnppVl94a0Z6R3FQb3N2b0RpT0k0TnBWUGwzQVJiXzZlaEgwT01tenpNM1BnOXE4N0p6MlJNSm9yRnZ3N1RNcWtleEJtTGNQWXpPR2QtWWNOMS1nYWJ0MEd2by15bFFhNkFxVENjbUFjSmg4M3VkVVlJdGhnWmRSM2ZwdlFHcHdsZ0g1a3ppSG11ZNIBzgFBVV95cUxQMFNmT2VQU1g5TWR0emVBNWd5YXNTMkpoNWRkcW9oSVBncjdYTkh5Z18zVWlFeWwwZG82cTdyV1hJZEVfaWhlMXlYaTRFbmdzRjhRMVNaWGV3RFJwQ2E4Zzk0djh3RzZ1aEtxbFVfY2NiNGh6Z2dOTXVIN3owOGE2WXdmaVktS1NybmxGMnVILWtBWlBYMXFMUHhFUUdNaFNoQXpSR21hZGotdExxRHFwQksyNEh2cmtaMGhhWTRvU2EtUERReFIzSWozVzVIQQ?oc=5",
       "origen": "TGSS / RED",
-      "fecha": "21/12/2026"
+      "fecha": "23/12/2026"
+    },
+    {
+      "referencia": "Noticias RED",
+      "titulo": "Regularización de autónomos 2025: cómo consultar el resultado - Diario AyE",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQN3lFNUF4UGtQZHg0M1p0VWlPZ2w3U3dCbnZXcmxhUTJkREFtOFByR1VnWHJqWjdUQVFPbE5vSWwybFJqVTQxUkotZHVKcU1wdEFVRUdteWMxZE5fX1JoRkcxTG50emxuaWxvYmw1OS1kakxhNHllNElLbUN1a3ZDT0RRZV9JTnNSRWdsN2pvaTcyZjhJckJkUkRCLUhTZGtmU3RXQzNvU1dWQ1huYTM2b2VCQkoxRy1oQjJPVXVxT1R6c2tycXlYV1hmNTh0WGJXNEZhM3lPOEZQcVo3XzlUWVJCS0k5WHZ5SVRyemlyWkdsY0kydEttR1AwaU1iQjd5ZHktSFdwdHbSAY4CQVVfeXFMT3JTV0hlT1pGY1QtWktlNWtSaUpZdmw1UFNvNkhtQlIzZjhFcWNhOV85dEFac2FOMThibXhvVDRTY1E3d1h1NVNCU2tOUmtESW92bWFOdE5XSFRLNFo5UEFXX21QemhCM1FxTkJwWENXaXFnYU4walNEZWF6Q1ZhY004R3N0U0phM09kUm5QZk9Eb3F2R3hfaXpYTTRMWUdva21iNElCeVZsa2tKdDhKNG1VSWMtZUlnSWN2X285U1dhWnpuTGtKRExLZkp0NzBKSHpGc21ZM1JGZWpoM0NiUndNRnhHWXZXb0JaRzdiVnRqbFV6dmtkVUxWNFhSajhJVW54ZHc4LWhfWUVqT0tB?oc=5",
+      "origen": "TGSS / RED",
+      "fecha": "22/12/2026"
     }
   ],
   "jurisprudencia": [
@@ -77,34 +120,26 @@
     },
     {
       "referencia": "",
-      "titulo": "Una operación en Zamora de trata de explotación laboral de nepalíes desvela una red de conexiones en Europa - El Confidencial",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNbWNvaVlDanpZMjVtMVUxRjhOMVBIdjczQkZhQ3ZJV19VWm8wak9HS0RPZlhlRDZCcTdOaWk3Ri1jVjV6X1NwLTZqMURQUXk2WnhGX1JuZG9XRllEN2xOc3VPRGNMaGhsenhIWjNuckFRMHZ1eDRqeWFCa0o4QXozTzJ3c09RQjNEazhBWUlvdnY2SWdMbGhfb2pUb3N6aG1VR19tU201U0M1SXB3NGRxcTNDd2FYRk9uY0hXU0JZQkRfRHEzOXYzcll1UXIzWE9WSHoyb3d1bGk3NWNuVXdPdnFCRnlWdm5DUXc2V0VuVWhlWlg3N3FJZG0xRG0zOFZNeGZMdlZMQUx6V0NFMlE?oc=5",
+      "titulo": "Alejandro Aradas, abogado laboralista: “Si tu convenio no pone tope, el complemento de la baja se cobra también pasados los 545 días” - El Confidencial",
+      "temaId": "it_545",
+      "tema": "🩺 Incapacidad Temporal, Altas Médicas y 545 Días",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFl5OTkxTEU5UmF0UHp2LTk3M0hNUWNDZ2NLem8xd3g5YWZCTXFaQjZuU0Z1QnRmSGtqTjNFQVlsMmhhVEJNTzFGbVdNNngyc3oyeTBKZzkxOXJudzBnNzNMMnBBaVNjWkdtcElEbTlUMS1xOHBFVW9GUjg3Q2xHdFZRRS1BYlMtN0ViWXlXaFV6XzA3VGRMdVotTUo?oc=5",
       "fecha": "22/12/2026"
     },
     {
       "referencia": "",
-      "titulo": "Baraka y la Asociación No Abuso recurren ante el TS la sentencia que anula los derechos de reversión de Madrid Nuevo Norte - El Confidencial",
-      "temaId": "general",
-      "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZUdRRUhVYzZkVXhnR0pRV3c4Y0lEYV9RTmF5ZGU0LWNpUVRHYjR3RUVjVVpYenVBak5wbVZpaUFHVkpjV1ZyUzlSZERXekNKWWtnbXlvZlBhQ0Y0em00N2hRVVBVYjlRQ2FnMDM0WkVfMTJVU0o3U2h5U3ZHRnNLbFplclp3T2drSjlxM3c5Q1RXbkFpUWJCVEotNEdQak42a0xRZmthTC04dUpGc2FKREF3V29ZUQ?oc=5",
-      "fecha": "21/12/2026"
-    },
-    {
-      "referencia": "",
-      "titulo": "Juanma Lorente, abogado laboralista: \"Algunas empresas no le dan la cesta de Navidad a los trabajadores que están de baja médica y esto es una ilegalidad\" - El Confidencial",
+      "titulo": "La Seguridad Social lo confirma: si estás de baja y no vas a la revisión médica de la mutua o del INSS, pueden suspenderte la prestación y quitártela - Expansión",
       "temaId": "it_545",
       "tema": "🩺 Incapacidad Temporal, Altas Médicas y 545 Días",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaU9KVm00anhGM2pJOTZ3YW5LWnNXN0JKemtrYl9vUUx4ajlEb1FFM0c4RTRjTEhScGdyU0ZtV2NLZVhvRjJETVA1clctcUU2blVzMDZSUVh1N255SjZxUmlHRm5iUFZlZG53UHhGeUhkQmI3YzQ1cFNESzNnTjFTWkVtX2dNTk0xcWtPc1M2Z0xhb2FVblpyeHdn?oc=5",
-      "fecha": "21/12/2026"
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcGZ4SWkyR0Z6SXBXWnJhcVkyd19oNE15Rk1EM0d3WXc3cGZ2UHJiWWUtRUZRREhROTBSZWtCOHgyaXNDSndGc0RzVTlSbHBOTTBHMFJPZS01a0x4am9hYkVTaFVsZzFDZ1FkbUh5Y0puVFg2WUQ5WHhGNVlxX3RtcTRtaTFMc0xXTnk0dkU0Qm50VXpFMk9DTV9DUVFVV0dTN2FvZVRBSlhVdUMza0Yza0dxc3h4YTlUM2xwbERiZkZwVXNXQWw3aGhIc3pYQlFFWjhSQ1pQWUs4S05hNm04b1ppVHZ2SkJTVlHSAeoBQVVfeXFMTVRBT0VLYXdXeEwtMFRSM25tNjdQNlk0LXRDdlFrNEg5VUtTaEhWLTNfOW1ZQlNJeWZ5dWUwZFNla2tBYWNoT01yYjBVNHQ5NThLUTRqWXowQW9WU3k4Z3E2bHFoVEdLazMzMTJVUUlfZkRHY25HOUdWQ1o4bWFwd1QwQ296NDlGSnVVYVZxYmlHZVlTZ0NBOWdHY2I0Rkx0bUFNdEhPSTZXRjRLMGFtTzNGajgzRVB3RjJOOXBvS0dTaEFpS1NXbUNUbDN2WGVtMHJLMVktdHI3V2c2aF8tU1J0N2tTMjdaSDN3?oc=5",
+      "fecha": "22/12/2026"
     },
     {
       "referencia": "",
-      "titulo": "Los tribunales refuerzan las exigencias de audiencia previa y la importancia de la prueba en los despidos disciplinarios - Diario Jurídico",
-      "temaId": "despido",
-      "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMmpGUUlhNWQyMUlvV2k1VW9tbEVzWF92T1JiSG1ReTExWFh2SnhrYUV4ZXk2SnFXOUFjeUdsS0xmdVRuYUlPeTRVY1RwWUozdlhtUEZqVG9YTXhiVTNER3JibjUtcFVPZ21xZThzLVZrSFlvVWhlT0R4SE5wMFppV25HYWl4ZmFhVDRPa0MwQy1CcUtaeG9yNExFZHhvRlFVX2d2N1pGWnF1NGJUWHR0NkZ6MTIxdXJUbWhMb0p6eGRoaDNxVjVRWFJKd1ZranZFSXd0enhDZE1sTlU4c0JqLTZ3S1pOLUE?oc=5",
+      "titulo": "The Valley Business & Tech School anticipa que en 2027 las empresas empezarán a organizar el trabajo entre personas y agentes de IA - El Confidencial",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSHBNZHdHUEp1WlJ0TmJhQ3J5S3JyaXYwQUZrUldtSmlvanVuRlpwUS1JNmpKVjRVQjBLNW5nMkZIeWtFMFZwWmVWdkxiY1lKZGhYRTcxb1B1SndGN0sydTJyNC1vRENwZUFJZWhOZTZqcUswNDFnOUpLVGVhOGdSLWdSUXdTcWF6dk84SFJLQUVTNHpPVDRvS3k4WXNPbC1T?oc=5",
       "fecha": "22/12/2026"
     }
   ],
