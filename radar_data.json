@@ -1,79 +1,97 @@
 {
-  "actualizado": "2026-12-24T07:40:43.876Z",
-  "fechaLegible": "24/12/2026",
+  "actualizado": "2026-12-25T07:39:58.335Z",
+  "fechaLegible": "25/12/2026",
   "boe": [
     {
-      "id": "BOE-A-2026-27038",
-      "referencia": "BOE-A-2026-27038",
-      "titulo": "Resolución de 22 de diciembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.",
-      "temaId": "jubilacion_ss",
-      "tema": "🏛️ Jubilación Parcial, Cotización y Seguridad Social",
-      "fecha": "24/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27038"
-    },
-    {
-      "id": "BOE-A-2026-27039",
-      "referencia": "BOE-A-2026-27039",
-      "titulo": "Resolución de 22 de diciembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 42/2026, de 24 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, y el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, en materia de adaptación y reducción de jornada, de permisos por duelo en caso de fallecimiento, de prestación de ayuda para morir y de nacimiento y cuidado del menor.",
-      "temaId": "adaptacion_conciliacion",
-      "tema": "🤝 Adaptación de Puesto, Conciliación y Permisos",
-      "fecha": "24/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27039"
-    },
-    {
-      "id": "BOE-A-2026-27056",
-      "referencia": "BOE-A-2026-27056",
-      "titulo": "Resolución de 15 de diciembre de 2026, del Ayuntamiento de Rivas-Vaciamadrid (Madrid), referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
+      "id": "BOE-A-2026-27185",
+      "referencia": "BOE-A-2026-27185",
+      "titulo": "Resolución de 14 de diciembre de 2026, de la Universidad de Oviedo, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de personal laboral de la categoría de Técnico Especialista en Delineación.",
       "temaId": "general",
       "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "24/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27056"
+      "fecha": "25/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27185"
     },
     {
-      "id": "BOE-A-2026-27090",
-      "referencia": "BOE-A-2026-27090",
-      "titulo": "Resolución de 14 de diciembre de 2026, de la Universidad de Oviedo, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de personal laboral de la categoría de Técnico Especialista en Laboratorio.",
+      "id": "BOE-A-2026-27191",
+      "referencia": "BOE-A-2026-27191",
+      "titulo": "Resolución de 9 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación negativa del registrador de la propiedad accidental de Bilbao n.º 6 de una escritura de novación de préstamo hipotecario, por razón de faltar el consentimiento de la entidad acreedora a la subrogación del comprador en la posición jurídica del primitivo prestatario, y por la existencia de un error matemático en el cálculo de la nueva responsabilidad hipotecaria.",
+      "temaId": "convenios_salario",
+      "tema": "📑 Convenios Colectivos, Subrogación y Salarios",
+      "fecha": "25/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27191"
+    },
+    {
+      "id": "BOE-A-2026-27223",
+      "referencia": "BOE-A-2026-27223",
+      "titulo": "Resolución de 14 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo de modificación del III Convenio colectivo profesional entre la Entidad Pública Empresarial ENAIRE y el colectivo de controladores de tránsito aéreo.",
+      "temaId": "convenios_salario",
+      "tema": "📑 Convenios Colectivos, Subrogación y Salarios",
+      "fecha": "25/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27223"
+    },
+    {
+      "id": "BOE-A-2026-27224",
+      "referencia": "BOE-A-2026-27224",
+      "titulo": "Resolución de 14 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica la Sentencia de la Sala de lo Social de la Audiencia Nacional relativa al I Convenio colectivo de Ryanair DAC en España, para el colectivo de tripulantes de cabina de pasajeros.",
+      "temaId": "convenios_salario",
+      "tema": "📑 Convenios Colectivos, Subrogación y Salarios",
+      "fecha": "25/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27224"
+    },
+    {
+      "id": "BOE-A-2026-27225",
+      "referencia": "BOE-A-2026-27225",
+      "titulo": "Resolución de 14 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo Marco de Sidenor Aceros Especiales, SLU, Sidenor Bright Steels, SL, y Sidenor Investigación y Desarrollo, SA.",
       "temaId": "general",
       "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "24/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27090"
+      "fecha": "25/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27225"
     },
     {
-      "id": "BOE-A-2026-27091",
-      "referencia": "BOE-A-2026-27091",
-      "titulo": "Resolución de 14 de diciembre de 2026, de la Universidad de Oviedo, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de personal laboral de la categoría de Técnico Especialista en Laboratorio.",
+      "id": "BOE-A-2026-27226",
+      "referencia": "BOE-A-2026-27226",
+      "titulo": "Resolución de 14 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el V Convenio colectivo de Cash Converters España, SL, y sociedades vinculadas.",
+      "temaId": "convenios_salario",
+      "tema": "📑 Convenios Colectivos, Subrogación y Salarios",
+      "fecha": "25/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27226"
+    },
+    {
+      "id": "BOE-A-2026-27227",
+      "referencia": "BOE-A-2026-27227",
+      "titulo": "Resolución de 14 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo de modificación del II Convenio colectivo de pilotos de Norwegian Air Resources Spain, SL.",
+      "temaId": "convenios_salario",
+      "tema": "📑 Convenios Colectivos, Subrogación y Salarios",
+      "fecha": "25/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27227"
+    },
+    {
+      "id": "BOE-A-2026-27234",
+      "referencia": "BOE-A-2026-27234",
+      "titulo": "Resolución de 21 de diciembre de 2026, de la Secretaría General Técnica, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 459/2026, interpuesto ante la Audiencia Nacional, Sala de lo Contencioso-Administrativo, Sección Octava.",
       "temaId": "general",
       "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "24/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27091"
-    },
-    {
-      "id": "BOE-A-2026-27143",
-      "referencia": "BOE-A-2026-27143",
-      "titulo": "Resolución de 15 de diciembre de 2026, de la Secretaría de la Comisión de Prevención del Blanqueo de Capitales e Infracciones Monetarias, por la que se publica la Orden del Ministro de Economía, Comercio y Empresa de 21 de octubre de 2025, por la que se sanciona a Europound Exchange, SA, por infracciones graves de la normativa sobre prevención del blanqueo de capitales y de la financiación del terrorismo.",
-      "temaId": "jubilacion_ss",
-      "tema": "🏛️ Jubilación Parcial, Cotización y Seguridad Social",
-      "fecha": "24/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27143"
+      "fecha": "25/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27234"
     }
   ],
-  "noticiasRed": [
-    {
-      "referencia": "Noticias RED",
-      "titulo": "Regularización de autónomos 2025: cómo consultar el resultado - Diario AyE",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQN3lFNUF4UGtQZHg0M1p0VWlPZ2w3U3dCbnZXcmxhUTJkREFtOFByR1VnWHJqWjdUQVFPbE5vSWwybFJqVTQxUkotZHVKcU1wdEFVRUdteWMxZE5fX1JoRkcxTG50emxuaWxvYmw1OS1kakxhNHllNElLbUN1a3ZDT0RRZV9JTnNSRWdsN2pvaTcyZjhJckJkUkRCLUhTZGtmU3RXQzNvU1dWQ1huYTM2b2VCQkoxRy1oQjJPVXVxT1R6c2tycXlYV1hmNTh0WGJXNEZhM3lPOEZQcVo3XzlUWVJCS0k5WHZ5SVRyemlyWkdsY0kydEttR1AwaU1iQjd5ZHktSFdwdHbSAY4CQVVfeXFMT3JTV0hlT1pGY1QtWktlNWtSaUpZdmw1UFNvNkhtQlIzZjhFcWNhOV85dEFac2FOMThibXhvVDRTY1E3d1h1NVNCU2tOUmtESW92bWFOdE5XSFRLNFo5UEFXX21QemhCM1FxTkJwWENXaXFnYU4walNEZWF6Q1ZhY004R3N0U0phM09kUm5QZk9Eb3F2R3hfaXpYTTRMWUdva21iNElCeVZsa2tKdDhKNG1VSWMtZUlnSWN2X285U1dhWnpuTGtKRExLZkp0NzBKSHpGc21ZM1JGZWpoM0NiUndNRnhHWXZXb0JaRzdiVnRqbFV6dmtkVUxWNFhSajhJVW54ZHc4LWhfWUVqT0tB?oc=5",
-      "origen": "TGSS / RED",
-      "fecha": "23/12/2026"
-    }
-  ],
+  "noticiasRed": [],
   "jurisprudencia": [
     {
       "referencia": "",
-      "titulo": "La Audiencia Nacional absuelve a Ignacio González por las adjudicaciones del Canal de Isabel II - El Confidencial",
+      "titulo": "Convenio colectivo de trabajo del sector del doblaje y sonorización de la Comunitat Valenciana 2026-2030 - Noticias Jurídicas",
+      "temaId": "convenios_salario",
+      "tema": "📑 Convenios Colectivos, Subrogación y Salarios",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTkRnNUxWY0ZpaTNNUmhGUWpXRWZmcHNSQk03QmtJbHZ0UXJPbmtNTDVMRVBxSVhXcHdYQ2xZUThWMzBoWk9JZDBOUnlxMXZjeWRsZy1COFNQX0o4Z2F3VkctQzVGcGlOV0pwSUNtRzRYRVY5bWhVX0RuM3RhZW10dERPX0hpZy04ek5LTkJjSDJEUENKVFJaN3VCeDBoTkRVcl9ieXY2dndZNEFTLVJjSnNKYnNSMTBiNVVJYmRZWjdCVlFUWTIwSzZlc1pleHZERFoyY2Zaa0w1WlU?oc=5",
+      "fecha": "24/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Una experta en microbiota sentencia: “Lo que comes no importa tanto como cuándo lo comes” - El Confidencial",
       "temaId": "general",
       "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNHc5Tkx0Nnl4UmhGSmpuX1JDcVNHd3l1RjUycjl5cUxPQWZ1VENFOTBYckgzR09vWWpBZHFHQWFwS3N5TGwwWWd5S3RLemZTeEZzWFBkMmJoT09tNERrVUVYQm9OZk9Kb2k4bGlwM2l3RmYzekQ4cU9VRHM2OXZJQXRfNURjLXdLYVJPb2E1NEpLVm8zVXhQNm1mSzM0cXd0MC1HZXFOaDFpRU9IM2F2a0JIOE93QlF5bWdIUTlucDlDTWpwVm5mZ191Y2dQLVk1YnF3aHVXd2hPRWdhQWpKcEIxdVFJZlRO?oc=5",
-      "fecha": "23/12/2026"
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT1l5dWJpSU1ORmdGY1o3RDR0bXkwNXlLQmFQeGlOX3Z2ZlI1dnFoc3d6cUd1ZTRGeXR1TzlQcGNWdlNXMEQ4b0pHSGRHQ2lIRFFOYzlBRHkyTUxsS3dyRGtJSGtkNThROE1GSU52Z0VpLWJyM3FSazFhVUpwdkhzM3NrdlBic1VnSGg2M0NCUEttRDc4MW1Zc3dsRjBEb3JfVGI2d21JQjdwRGNhX3JUaXRYVk1qZE1zMmw3TmFIOTlNek54Tmhhb1p5bmM4NzBtUXp5bGRWcw?oc=5",
+      "fecha": "24/12/2026"
     }
   ],
   "sintesisIA": ""
