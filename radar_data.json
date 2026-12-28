@@ -1,97 +1,196 @@
 {
-  "actualizado": "2026-12-25T07:39:58.335Z",
-  "fechaLegible": "25/12/2026",
+  "actualizado": "2026-12-28T07:56:11.314Z",
+  "fechaLegible": "28/12/2026",
   "boe": [
     {
-      "id": "BOE-A-2026-27185",
-      "referencia": "BOE-A-2026-27185",
-      "titulo": "Resolución de 14 de diciembre de 2026, de la Universidad de Oviedo, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de personal laboral de la categoría de Técnico Especialista en Delineación.",
+      "id": "BOE-A-2026-27349",
+      "referencia": "BOE-A-2026-27349",
+      "titulo": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, como personal laboral fijo de los Grupos Profesionales 1, 2, 3 y 4 de Patrimonio Nacional.",
       "temaId": "general",
       "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "25/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27185"
+      "fecha": "28/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27349"
     },
     {
-      "id": "BOE-A-2026-27191",
-      "referencia": "BOE-A-2026-27191",
-      "titulo": "Resolución de 9 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación negativa del registrador de la propiedad accidental de Bilbao n.º 6 de una escritura de novación de préstamo hipotecario, por razón de faltar el consentimiento de la entidad acreedora a la subrogación del comprador en la posición jurídica del primitivo prestatario, y por la existencia de un error matemático en el cálculo de la nueva responsabilidad hipotecaria.",
-      "temaId": "convenios_salario",
-      "tema": "📑 Convenios Colectivos, Subrogación y Salarios",
-      "fecha": "25/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27191"
-    },
-    {
-      "id": "BOE-A-2026-27223",
-      "referencia": "BOE-A-2026-27223",
-      "titulo": "Resolución de 14 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo de modificación del III Convenio colectivo profesional entre la Entidad Pública Empresarial ENAIRE y el colectivo de controladores de tránsito aéreo.",
-      "temaId": "convenios_salario",
-      "tema": "📑 Convenios Colectivos, Subrogación y Salarios",
-      "fecha": "25/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27223"
-    },
-    {
-      "id": "BOE-A-2026-27224",
-      "referencia": "BOE-A-2026-27224",
-      "titulo": "Resolución de 14 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica la Sentencia de la Sala de lo Social de la Audiencia Nacional relativa al I Convenio colectivo de Ryanair DAC en España, para el colectivo de tripulantes de cabina de pasajeros.",
-      "temaId": "convenios_salario",
-      "tema": "📑 Convenios Colectivos, Subrogación y Salarios",
-      "fecha": "25/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27224"
-    },
-    {
-      "id": "BOE-A-2026-27225",
-      "referencia": "BOE-A-2026-27225",
-      "titulo": "Resolución de 14 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo Marco de Sidenor Aceros Especiales, SLU, Sidenor Bright Steels, SL, y Sidenor Investigación y Desarrollo, SA.",
+      "id": "BOE-A-2026-27350",
+      "referencia": "BOE-A-2026-27350",
+      "titulo": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por promoción interna, como personal laboral fijo de los Grupos Profesionales 1, 3 y 4 de Patrimonio Nacional.",
       "temaId": "general",
       "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "25/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27225"
+      "fecha": "28/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27350"
     },
     {
-      "id": "BOE-A-2026-27226",
-      "referencia": "BOE-A-2026-27226",
-      "titulo": "Resolución de 14 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el V Convenio colectivo de Cash Converters España, SL, y sociedades vinculadas.",
-      "temaId": "convenios_salario",
-      "tema": "📑 Convenios Colectivos, Subrogación y Salarios",
-      "fecha": "25/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27226"
-    },
-    {
-      "id": "BOE-A-2026-27227",
-      "referencia": "BOE-A-2026-27227",
-      "titulo": "Resolución de 14 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo de modificación del II Convenio colectivo de pilotos de Norwegian Air Resources Spain, SL.",
-      "temaId": "convenios_salario",
-      "tema": "📑 Convenios Colectivos, Subrogación y Salarios",
-      "fecha": "25/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27227"
-    },
-    {
-      "id": "BOE-A-2026-27234",
-      "referencia": "BOE-A-2026-27234",
-      "titulo": "Resolución de 21 de diciembre de 2026, de la Secretaría General Técnica, por la que se emplaza a las personas interesadas en el recurso contencioso-administrativo 459/2026, interpuesto ante la Audiencia Nacional, Sala de lo Contencioso-Administrativo, Sección Octava.",
+      "id": "BOE-A-2026-27352",
+      "referencia": "BOE-A-2026-27352",
+      "titulo": "Resolución de 22 de diciembre de 2026, de la Delegación Especial del Estado en el Consorcio de la Zona Franca de Barcelona, por la que se convoca proceso selectivo para la provisión de plazas de personal laboral.",
       "temaId": "general",
       "tema": "📌 Normativa y Doctrina Laboral General",
-      "fecha": "25/12/2026",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27234"
+      "fecha": "28/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27352"
+    },
+    {
+      "id": "BOE-A-2026-27353",
+      "referencia": "BOE-A-2026-27353",
+      "titulo": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se corrigen errores en la de 2 de diciembre de 2026, por la que se convoca concurso general para la provisión de puestos de trabajo.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "28/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27353"
+    },
+    {
+      "id": "BOE-A-2026-27354",
+      "referencia": "BOE-A-2026-27354",
+      "titulo": "Resolución de 22 de diciembre de 2026, de la Subsecretaría, por la que se corrigen errores en la de 2 de diciembre de 2026, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "28/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27354"
+    },
+    {
+      "id": "BOE-A-2026-27355",
+      "referencia": "BOE-A-2026-27355",
+      "titulo": "Resolución de 18 de diciembre de 2026, de la Subsecretaría, por la que se modifica la de 19 de octubre de 2026, por la que se publica la relación definitiva de personas admitidas y excluidas, y se modifica la composición de órganos de selección del proceso selectivo para ingreso, por acceso libre y promoción interna, como personal laboral fijo, en los grupos profesionales M3, M2, M1, E2 y E1 sujetos al IV Convenio Colectivo Único de la Administración General del Estado, convocado por Resolución de 3 de julio de 2026.",
+      "temaId": "convenios_salario",
+      "tema": "📑 Convenios Colectivos, Subrogación y Salarios",
+      "fecha": "28/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27355"
+    },
+    {
+      "id": "BOE-A-2026-27358",
+      "referencia": "BOE-A-2026-27358",
+      "titulo": "Resolución de 15 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala de Titulados de Escuelas Técnicas de Grado Medio de Organismos Autónomos del Ministerio de Agricultura, Pesca y Alimentación.",
+      "temaId": "convenios_salario",
+      "tema": "📑 Convenios Colectivos, Subrogación y Salarios",
+      "fecha": "28/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27358"
+    },
+    {
+      "id": "BOE-A-2026-27370",
+      "referencia": "BOE-A-2026-27370",
+      "titulo": "Resolución de 21 de diciembre de 2026, del Ayuntamiento de Buenavista del Norte (Santa Cruz de Tenerife), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "28/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27370"
+    },
+    {
+      "id": "BOE-A-2026-27385",
+      "referencia": "BOE-A-2026-27385",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Universidad de Oviedo, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de personal laboral de la categoría de Médico.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "28/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27385"
+    },
+    {
+      "id": "BOE-A-2026-27386",
+      "referencia": "BOE-A-2026-27386",
+      "titulo": "Resolución de 16 de diciembre de 2026, de la Universidad de Oviedo, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de personal laboral de la categoría de Programador.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "28/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27386"
+    },
+    {
+      "id": "BOE-A-2026-27390",
+      "referencia": "BOE-A-2026-27390",
+      "titulo": "Resolución de 21 de diciembre de 2026, de la Universidad de Málaga, por la que se convocan pruebas selectivas para la provisión, por el sistema general de acceso libre, de plazas de personal laboral de la categoría de Técnico/a Auxiliar de Servicios de Conserjería.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "28/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27390"
+    },
+    {
+      "id": "BOE-A-2026-27399",
+      "referencia": "BOE-A-2026-27399",
+      "titulo": "Resolución de 21 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre la Secretaría General de Instituciones Penitenciarias y la Federación de Centros Xuvenís Don Bosco de Galicia, para el cumplimiento de las penas de trabajos en beneficio de la comunidad.",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "fecha": "28/12/2026",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27399"
     }
   ],
-  "noticiasRed": [],
+  "noticiasRed": [
+    {
+      "referencia": "Noticias RED",
+      "titulo": "La Seguridad Social utilizará estas casillas de la declaración de la Renta para regularizar las cuotas de los autónomos en 2027 - Pymes y Autonomos",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONzhQVEJ0WG5hcW90U2VpS2pIbWp5alZPM3pPYnEwZkhjYWN5aTJfT2l2MWxvUFlSZkNRM2d6M0NiWHN0WkFUc0EzZmNiZ2d4R0RLNnAzRVRray1rS0M5dDZjZ2pPZEN2azE5dnhQVnNzU0ZCSFE2bUYxUERhZlNTbngtM3YyUGxHWTJTdTVibUc2Mk50cUpRTHhyYkFNSjMtaG9jeUlMeTVXX0tFOGVCRTZmRWQzcEpqQ19mQ0VEdzdlTERzQzBBeEIwS0E1Tmctclgyd3dIX2vSAd4BQVVfeXFMTUVIendaWDlrbWhmQ3hXUko1RmRNYU4yMlhfZ0RpQTVaVlQzZVhjMDF5WFpjV1RpYzZXRTlUZ1MxeXNtNlZaZXBNbjFBLTFlcDk4cUFpMDZ1N2V5dlBNS3hpNlJDS2lRaTdPR0xHSUo2QU1ZbzhUUk5xZVVoeXdlQ0xSM0JpdmpmVWkwYnpEdEdVcmd5UmM3bmx4R2tUTEE2bXZ1MkMyYXF3YWdnT0FnVU1TREI2Q3doZ0RHamhaWk1VdXZYd1NRRUduZFBnbkxBMTFmNmtIc3dTU1pFZTdn?oc=5",
+      "origen": "TGSS / RED",
+      "fecha": "25/12/2026"
+    },
+    {
+      "referencia": "Noticias RED",
+      "titulo": "La Seguridad Social publica nuevas instrucciones que afectan a las nóminas de los trabajadores a tiempo parcial - Talent24h",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTmdNUjZUM181aTNqclN3LTktVUVudHNXOHNRTWlFSC02MVhwTUo2a0Vvbk8yNUhFM1pZZzBNcWNuVmVETzRVOE9OSGhGQ2dtVklKR1F1eUZJay1IN3RNZEpIb1RhRkM1c1BOV3FLdk9tN2VoMlpDdVZ2eXF2dWxCVC0wNG4xemNTcUVxYXBEeXRjSFIwdmREbGExYk11OWNQR2JmLUpqS3ZfR2Nzb2RVV2FiY0hld2d0cVQtbEpEWllveV9FWG1lenNITnZJb1Nwck1CVjVNTXBJbU0?oc=5",
+      "origen": "TGSS / RED",
+      "fecha": "25/12/2026"
+    }
+  ],
   "jurisprudencia": [
     {
       "referencia": "",
-      "titulo": "Convenio colectivo de trabajo del sector del doblaje y sonorización de la Comunitat Valenciana 2026-2030 - Noticias Jurídicas",
-      "temaId": "convenios_salario",
-      "tema": "📑 Convenios Colectivos, Subrogación y Salarios",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTkRnNUxWY0ZpaTNNUmhGUWpXRWZmcHNSQk03QmtJbHZ0UXJPbmtNTDVMRVBxSVhXcHdYQ2xZUThWMzBoWk9JZDBOUnlxMXZjeWRsZy1COFNQX0o4Z2F3VkctQzVGcGlOV0pwSUNtRzRYRVY5bWhVX0RuM3RhZW10dERPX0hpZy04ek5LTkJjSDJEUENKVFJaN3VCeDBoTkRVcl9ieXY2dndZNEFTLVJjSnNKYnNSMTBiNVVJYmRZWjdCVlFUWTIwSzZlc1pleHZERFoyY2Zaa0w1WlU?oc=5",
-      "fecha": "24/12/2026"
+      "titulo": "El TSJ de Madrid avala el despido de una conductora de VTC que superó 16 veces los límites de velocidad en solo 19 días - Confilegal",
+      "temaId": "despido",
+      "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUG14YndnRDdLMEctR0M4Nm94cnhXdXA2ck91Y1MxSVJiWG5ycDVzaFJCQVRzN3lUa0JVeWttSEdzSWEtdU9MbVFFRzN4Q1pib1pZcktsMk5uWHp0aDRlenZYdG9KVXdGbWx4eTh6X19JS3dtemV3TG1idTk3QzgyaGhSRTEtWVpCWXFLaFkxQnd0alXSAZgBQVVfeXFMTWNtc1NaMVgwSjZOREk1OXA1WFJiSVRXa0xEZUtxVFFTQjNVUC0teWhTTFJQSGFBdXhfMF9CNnVkclVrSENydnZkRWJqSjJ1bkJPQkwxaU1YcU9tNU1zUXVjLVN3MVBJV1MtOWdwOGQxRkpBa2VMYmN5R05sMUxXM2dpajV6aVhvLWl0NDdtRTVMdFdxX1lWRmI?oc=5",
+      "fecha": "27/12/2026"
     },
     {
       "referencia": "",
-      "titulo": "Una experta en microbiota sentencia: “Lo que comes no importa tanto como cuándo lo comes” - El Confidencial",
+      "titulo": "El TSJ de Extremadura confirma una indemnización de 1,57 millones € a un joven que perdió una pierna por una deficiente asistencia sanitaria - Confilegal",
+      "temaId": "despido",
+      "tema": "⚖️ Despido Disciplinario, Objetivo, Nulidad e Indemnización",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQelhZeXV4U0lTLTdLYVNNSW80bklKYTVkdnR2MUFpVi1oOUZaazNtcDVMUFd4YUczNGUtLWg0RXZocVk2aXdJX3VWZm96QmhUVl9JeVhvaEY2TFRmT2NfdHhEWmFOQXFXMTlsNk9nV3ZyUl91eEhfV0s0ODJtejYwVUJIbnJKNkNxQThMRy1NUThiUTNueF9kMl9PTdIBoAFBVV95cUxOS21MVkktaWQ2TUJTcmpteUFVRkpQeVExcWNhVms0ZEJiYmhmY1hKaDN3b1lPYW5JNlp0U1RmRTlZV2wtSjZQSG5GSExyREhIamxLaThOT1ZSSW5sWVluMmtzemhBOXFDUl9hbHJRWkZKZTBRU3RmUUVBSnZNU21jc0tBREYtcmpob25rOTNQUGZMSXFYSERuYlZITW1vTlJn?oc=5",
+      "fecha": "28/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "¿Qué nos espera en laboral en 2027?: 10 puntos clave - Economist & Jurist",
       "temaId": "general",
       "tema": "📌 Normativa y Doctrina Laboral General",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT1l5dWJpSU1ORmdGY1o3RDR0bXkwNXlLQmFQeGlOX3Z2ZlI1dnFoc3d6cUd1ZTRGeXR1TzlQcGNWdlNXMEQ4b0pHSGRHQ2lIRFFOYzlBRHkyTUxsS3dyRGtJSGtkNThROE1GSU52Z0VpLWJyM3FSazFhVUpwdkhzM3NrdlBic1VnSGg2M0NCUEttRDc4MW1Zc3dsRjBEb3JfVGI2d21JQjdwRGNhX3JUaXRYVk1qZE1zMmw3TmFIOTlNek54Tmhhb1p5bmM4NzBtUXp5bGRWcw?oc=5",
-      "fecha": "24/12/2026"
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNanRhWDVlaTBZNHViOEVLZDNLNElnLTEwNlZJRTN2VjZWYjl4TmNQOC1TM1A4RHRNc1dVNVpwbU1fOHdFN1lSVTJndzhCREZsWWJVeWlFTkRFZUVMVnFBVHYxRE5nT0swdVhCU1cwTVpvRXhQblpsU1FlZ1NGZUNlQmFnRXNKZk90dGdKTWxNMGUzREZ6a0dTNUt4M0RydktDbFg4cF9iRzhsem9B?oc=5",
+      "fecha": "27/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Confirmado por el Estatuto de los Trabajadores: emborracharse en la cena de empresa de Navidad no basta para despedir, salvo que haya ofensas o sea habitual - Expansión",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSFp2MnQ1RW9sNkc2dVFnYTJtYTR0SVZ2NWJxc19EdWlId1dwN1BpQTRpR0RaMllISTZkZTNvcDlMenZMNkM1bnEzOFJPM3QwajhMaDlIa0YzMTQzMmhGNEEwRi0xcWJrSDFjQ1VlTjdMeDZTS2hZeHF1THhxckp5dldMNlAwRnJIenV0cWlsemVnaTdWNWQzdWU2RmF6dldsY1dvQkczZkszbVJlUG04eUxJczNHZXd5dUttcXl4SGF4d1BoR2Zta0ZtUE5ETEkweHdJbTJjalJieWZoRndnWnhVTERRYmoxMmNDdm5nS29vbGRGUTFVRi1BQVIwNkRwdkd30gGDAkFVX3lxTE9yM0hna3Q4MEFnV2RoSnFKLXZ4ZzBNQlpyZ3ZNUGkyams4ZTJZNUZBZjBGSHZhTlhvYV83QmI5Y2QtcmFBd0tuTGtnSUM4QnIwdDYtZzNobk91ZEFwYm1LRnE1c2RLTk9jdlFGbUQ4a3M4SS05VWYxeUEteHF6UnBMOW5VS09kdWVLZTZSQmZYSFA1SDVGMHJMZDAwdVAzMlVxa240WWkxMmtTUlNPWXNWN01PTFR5ZElTc1dvRmtCWENnMHJxVVk3U09OR3JSZkRJdWdVWnZMV2tDLXRoOHA2V3Rnb1RNTFhfNmMwTkpVVTF5QWswZTJSUWhuTEhfRWFwak0?oc=5",
+      "fecha": "28/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "¿Se pierden las vacaciones no disfrutadas antes del 31 de diciembre? El Estatuto de los Trabajadores y la Justicia lo aclaran - Expansión",
+      "temaId": "jornada_registro",
+      "tema": "⏱️ Tiempo de Trabajo, Jornada y Registro Horario",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTGlNNHptOG1FU0dORlVKZ2pocHFpVEY2bVFkMFBNMzFoTmd5eHdBNG5OaC04cXZIZDBiY1NNZDJ5TkFLbG5xYUFWemdKMWZKbjNXSzFocVBTZUs5SDlKVFZ3eC12Z3RqQ2c5S1A2Z0dvMlVmZ1p6SW83UnlScGNfb0NEYW94X0pPdXAtZE5DWlNSS2ZUZ3RHbGtVeVBGME0yZzlfS0ROU084MHdybFpheXlKNm1GSTBPWmMyS19vVHlScWptT05UemlKc05pRmdwRVBaVFFORVjSAdgBQVVfeXFMUExpTTR6bThtRVNHTkZVSmdqaHBxaVRGNm1RZDBQTTMxaE5neXh3QTRuTmgtOHF2SGQwYmNTTWQyeU5BS2xucWFBVnpnSjFmSm4zV0sxaHFQU2VLOUg5SlRWd3gtdmd0akNnOUtQNmdHbzJVZmdaeklvN1J5UnBjX29DRGFveF9KT3VwLWROQ1pTUktmVGd0R2xrVXlQRjBNMmc5X0tETlNPODB3cmxaYXl5SjZtRkkwT1pjMktfb1R5UnFqbU9OVHppSnNOaUZncEVQWlRRTkVY?oc=5",
+      "fecha": "26/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "Te dan de baja en la Seguridad Social el día de tu baja médica: un Tribunal Superior confirma que es despido nulo - Cuestiones Laborales",
+      "temaId": "it_545",
+      "tema": "🩺 Incapacidad Temporal, Altas Médicas y 545 Días",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcnZnZlQ4YW4wZlhVZDYwb2x1YTBLcmZKNmtCNXdaWjN4VlU1RksyOWY3S2Fvb09MS05Fc2lIbDZPWjVSeklqd3FsbW1WeTRadFVya190aTRlc1pOQm43LWNsYzNEUmRERi1lZk1IdjNVOXNQRHI4ak84NElUcnZHX0syR2trU3ZXeW1FRlB2b3JxMHItcXlUdnpPOHVHZw?oc=5",
+      "fecha": "27/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "El Tribunal Supremo aclara qué reuniones pueden consumir las horas sindicales y cuáles dan derecho a un permiso retribuido adicional - EmpleoJob",
+      "temaId": "adaptacion_conciliacion",
+      "tema": "🤝 Adaptación de Puesto, Conciliación y Permisos",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVEFHTmtyTWpaQS1xaE5JV3ZGRHNrdllpWXBpbW45SjdFU0RDcUFMb0xIdlRHd01vMEJ6TVh1eVVvWXpEUlJwWVJ0bVczNkcwNWhPeHVpekpQNkRHSFlCdGVBYlpieTRHUnZRTS02YmFOTE94VjR5RnNkRUtRbEhtdDhueW51Q2hHNnMtQQ?oc=5",
+      "fecha": "26/12/2026"
+    },
+    {
+      "referencia": "",
+      "titulo": "[Blog Ignasi Beltrán] Popurrí de novedades judiciales (núm. 61, Diciembre)",
+      "temaId": "general",
+      "tema": "📌 Normativa y Doctrina Laboral General",
+      "url": "https://ignasibeltran.com/2026/12/28/popurri-de-novedades-judiciales-num-61-diciembre/",
+      "fecha": "28/12/2026"
     }
   ],
   "sintesisIA": ""
